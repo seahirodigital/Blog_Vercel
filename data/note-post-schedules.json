@@ -13035,7 +13035,7 @@
   },
   {
     "id": "910ca3dc-a021-4ecd-8dde-a764f5bccfd3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scc198408a7334e6a91e4ffb346224dda",
     "title": "Apple(アップル) Apple Watch SE 3（GPSモデル） レビュー比較まとめ",
     "name": "Apple(アップル) Apple Watch SE 3（GPSモデル） レビュー比較まとめ.md",
@@ -13044,10 +13044,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-28T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-28T22:40:33.999946+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "bc2102f3-9cd5-44a4-94f7-3af87edf0193",
