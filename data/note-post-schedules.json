@@ -12931,7 +12931,7 @@
   },
   {
     "id": "28e98982-3ff8-4628-b804-3104b5cc130f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5047de9c766f481c95f1ef0a5397c5f7",
     "title": "HiKOKI(ハイコーキ) DH3628DB レビュー比較まとめ",
     "name": "HiKOKI(ハイコーキ) DH3628DB レビュー比較まとめ.md",
@@ -12940,10 +12940,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-28T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-28T21:40:01.223867+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "d9b23a99-556b-4723-8897-da39952cfb89",
