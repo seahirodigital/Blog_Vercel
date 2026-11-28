@@ -13017,7 +13017,7 @@
   },
   {
     "id": "12e511eb-933c-4727-90a6-ea330cb3fd25",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sb82dd99a3d094b8c850709bed7ec396b",
     "title": "Levoit Core P350 空気清浄機 レビュー比較まとめ",
     "name": "Levoit Core P350 空気清浄機 レビュー比較まとめ.md",
@@ -13027,8 +13027,8 @@
     "publishAt": "2026-11-28T22:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-28T21:55:10.361674+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-28T22:32:33.361346+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n9b21439ca289?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
