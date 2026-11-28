@@ -12809,7 +12809,7 @@
   },
   {
     "id": "355bfe9c-7fc2-4de8-bc73-892fe991c51e",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!se9db8e5f07f446029f99bcca23426e4d",
     "title": "Shark LC900JSLNC スティッククリーナー レビュー比較まとめ",
     "name": "Shark LC900JSLNC スティッククリーナー レビュー比較まとめ.md",
@@ -12819,8 +12819,8 @@
     "publishAt": "2026-11-28T16:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-28T15:55:05.645097+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-28T16:32:33.845577+00:00",
+    "publishedUrl": "https://note.com/startupm/n/ne997afbfdcf3?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
