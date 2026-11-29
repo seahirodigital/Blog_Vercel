@@ -13157,7 +13157,7 @@
   },
   {
     "id": "f0375287-617f-4e2e-827e-cfeb4824b119",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sfe48599e81744997af19cc98c26140d1",
     "title": "Shark CS850JBLAE スティッククリーナー レビュー比較まとめ",
     "name": "Shark CS850JBLAE スティッククリーナー レビュー比較まとめ.md",
@@ -13167,8 +13167,8 @@
     "publishAt": "2026-11-29T02:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-29T01:55:43.537774+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T02:32:28.955411+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n97f83405ed62?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
