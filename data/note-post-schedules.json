@@ -13856,7 +13856,7 @@
   },
   {
     "id": "a175dce9-3752-4a69-9362-7e3a65145564",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sff5fc16bdf80434095f82b10fd46b243",
     "title": "アイリスオーヤマ IRSN-I30A-B レビュー比較まとめ",
     "name": "アイリスオーヤマ IRSN-I30A-B レビュー比較まとめ.md",
@@ -13866,8 +13866,8 @@
     "publishAt": "2026-11-29T12:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-29T11:55:09.971904+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T12:32:32.894088+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n7508c2958caf?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
