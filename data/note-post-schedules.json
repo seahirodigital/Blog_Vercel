@@ -14154,7 +14154,7 @@
   },
   {
     "id": "d5aade4f-5b27-484e-b21a-92e2a1184c10",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s74d6600f2a9b4b4eae753c7c213ac8b9",
     "title": "シャープ KC-S50W-W 空気清浄機 レビュー比較まとめ",
     "name": "シャープ KC-S50W-W 空気清浄機 レビュー比較まとめ.md",
@@ -14163,10 +14163,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T17:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T16:25:21.527885+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "72a135a5-db59-4e3a-a1f0-f02c975365a0",
