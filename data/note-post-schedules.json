@@ -13210,7 +13210,7 @@
   },
   {
     "id": "4b8da956-3d41-44a7-b3e1-1df7b1d93008",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!saf45c00a97084e6293f2c5e45091bd2c",
     "title": "Shark LC751JLVNC EVOPOWER SYSTEM BOOST+ スティッククリーナー レビュー比較まとめ",
     "name": "Shark LC751JLVNC EVOPOWER SYSTEM BOOST+ スティッククリーナー レビュー比較まとめ.md",
@@ -13220,8 +13220,8 @@
     "publishAt": "2026-11-29T03:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-29T02:55:34.817272+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T03:32:27.203852+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n36a0ca5391b4?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
