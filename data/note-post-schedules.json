@@ -13680,7 +13680,7 @@
   },
   {
     "id": "ce6d3803-5fad-4f18-8022-d5a0cc9ffb37",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!seee1df9f82c9466a99509e7a99096442",
     "title": "DJI Mic Mini（2 TX + 1 RX + 充電ケース） レビュー比較まとめ",
     "name": "DJI Mic Mini（2 TX + 1 RX + 充電ケース） レビュー比較まとめ.md",
@@ -13689,10 +13689,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T10:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T09:55:10.111574+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "9519eb05-14e3-4c01-82cf-1e665a86033b",
