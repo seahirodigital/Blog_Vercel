@@ -14380,7 +14380,7 @@
   },
   {
     "id": "6f16c271-11cf-4c7a-b2c0-2fbd2ffc8493",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s1cd52b9e666e4982bd9347a540cabfec",
     "title": "アイリスオーヤマ ITW-80B01-W 洗濯機 レビュー比較まとめ",
     "name": "アイリスオーヤマ ITW-80B01-W 洗濯機 レビュー比較まとめ.md",
@@ -14390,8 +14390,8 @@
     "publishAt": "2026-11-29T22:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-29T21:55:30.399587+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T22:32:20.356415+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n545604bca042?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
