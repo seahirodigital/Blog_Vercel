@@ -14276,7 +14276,7 @@
   },
   {
     "id": "d70b650d-932d-4969-bdd0-0c4881de0c96",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s183614879bab46908a0d1b30a73734ea",
     "title": "Logicool(ロジクール) M575SPd トラックボール レビュー比較まとめ",
     "name": "Logicool(ロジクール) M575SPd トラックボール レビュー比較まとめ.md",
@@ -14285,10 +14285,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T21:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T20:55:30.017904+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "402756a8-45f0-46c5-a3e8-1360bee97a90",
