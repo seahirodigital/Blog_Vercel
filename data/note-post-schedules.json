@@ -13662,7 +13662,7 @@
   },
   {
     "id": "c546111c-25be-46d3-9547-19fcf52a742f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s461ffb2c547640f18977d2204205226b",
     "title": "パナソニック ES-NWPKA-H 脱毛器 レビュー比較まとめ",
     "name": "パナソニック ES-NWPKA-H 脱毛器 レビュー比較まとめ.md",
@@ -13671,10 +13671,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T09:40:02.106577+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "ce6d3803-5fad-4f18-8022-d5a0cc9ffb37",
