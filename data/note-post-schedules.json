@@ -14014,7 +14014,7 @@
   },
   {
     "id": "f9194e79-d844-47c6-b480-3c0abf04a3ac",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s931eb15a0aa348ffae9228e83b67b3c0",
     "title": "Anker Solix オルタネーターチャージャー レビュー比較まとめ",
     "name": "Anker Solix オルタネーターチャージャー レビュー比較まとめ.md",
@@ -14024,8 +14024,8 @@
     "publishAt": "2026-11-29T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-29T13:40:03.649196+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T14:17:47.193516+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nfdbe6f6aa609?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
