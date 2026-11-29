@@ -14032,7 +14032,7 @@
   },
   {
     "id": "af9b9ac9-1ffa-49dc-8f65-900b15c2545b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc7f3b61472d84147b8f5e4d035474b87",
     "title": "T-Fal インジニオ･ネオ フレーズ L16199 フライパンセット レビュー比較まとめ",
     "name": "T-Fal インジニオ･ネオ フレーズ L16199 フライパンセット レビュー比較まとめ.md",
@@ -14041,10 +14041,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T14:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T13:55:11.698598+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "599cd0ac-bbae-47b1-b354-9a4290866670",
