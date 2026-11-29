@@ -13436,7 +13436,7 @@
   },
   {
     "id": "1e8ccf6d-2ada-4439-8081-ffded7c1c944",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s55aa6d05afa04b258bd6b39cd7f02917",
     "title": "Apple(アップル) AirPods Pro 3 ワイヤレスイヤホン レビュー比較まとめ",
     "name": "Apple(アップル) AirPods Pro 3 ワイヤレスイヤホン レビュー比較まとめ.md",
@@ -13446,8 +13446,8 @@
     "publishAt": "2026-11-29T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-29T09:31:50.146856+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T09:34:28.715074+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n46d5ce3db57f?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
