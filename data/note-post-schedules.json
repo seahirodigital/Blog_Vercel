@@ -14118,7 +14118,7 @@
   },
   {
     "id": "12246665-7123-4c7a-add0-fc0346b57813",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s36e05525df5e4a5f857764d0d5f459ca",
     "title": "シャープ KC-J50C-H 空気清浄機 レビュー比較まとめ",
     "name": "シャープ KC-J50C-H 空気清浄機 レビュー比較まとめ.md",
@@ -14128,8 +14128,8 @@
     "publishAt": "2026-11-29T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-29T15:54:00.709461+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T15:56:46.929594+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nfc1b45952e49?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
