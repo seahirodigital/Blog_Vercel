@@ -13698,7 +13698,7 @@
   },
   {
     "id": "9519eb05-14e3-4c01-82cf-1e665a86033b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7d76bd68aa0c4337b689996de91b37b9",
     "title": "Shark LC600JGYNC スティッククリーナー レビュー比較まとめ",
     "name": "Shark LC600JGYNC スティッククリーナー レビュー比較まとめ.md",
@@ -13707,10 +13707,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T11:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T10:25:25.074981+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "8fe2712e-5298-4d9e-8101-9ba7297e361d",
