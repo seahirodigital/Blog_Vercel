@@ -14416,7 +14416,7 @@
   },
   {
     "id": "ef7a02c6-dee1-412d-b62c-6efcd99b96d1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb73c785833a1490a9e37593a7ca16aaf",
     "title": "BLUEAIR Classic Pro CP7i 空気清浄機 レビュー比較まとめ",
     "name": "BLUEAIR Classic Pro CP7i 空気清浄機 レビュー比較まとめ.md",
@@ -14425,10 +14425,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T23:40:44.914554+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "30a1131b-83f8-4dfa-8a65-66b4906237d9",
