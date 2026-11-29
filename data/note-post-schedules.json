@@ -13892,7 +13892,7 @@
   },
   {
     "id": "287126b4-b431-4f2e-baee-3c069108a114",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4d83d88ee9474fc28765d447caae6eaa",
     "title": "Dyson Dyson Purifier Hot+Cool Gen1 (HP10 WW AM) 空気清浄ファンヒーター",
     "name": "Dyson Dyson Purifier Hot+Cool Gen1 (HP10 WW AM) 空気清浄ファンヒーター.md",
@@ -13901,10 +13901,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T12:40:32.535204+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "7313a7ea-87fb-4d88-8cf7-5c79a11feaa2",
