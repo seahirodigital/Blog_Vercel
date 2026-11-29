@@ -14294,7 +14294,7 @@
   },
   {
     "id": "402756a8-45f0-46c5-a3e8-1360bee97a90",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s10953717d503403cb7bfc878b25b2731",
     "title": "HiKOKI DH3628DA (2WPZ) レビュー比較まとめ",
     "name": "HiKOKI DH3628DA (2WPZ) レビュー比較まとめ.md",
@@ -14303,10 +14303,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T21:40:18.255455+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "0c6b3243-ba88-4754-9bc1-f2da230cc319",
