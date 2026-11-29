@@ -14136,7 +14136,7 @@
   },
   {
     "id": "7728cf78-1926-4754-8c78-7bbabd98bbaf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4154a327365c4050b0b4b90695cdf99f",
     "title": "【速報】iPhone Duoが『顔認証』に対応！試してみた・iOS 27.3ベータ2",
     "name": "20261118_0028_【速報】iPhone Duoが『顔認証』に対応！試してみた・iOS 27.3ベータ2.md",
@@ -14145,10 +14145,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T16:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T15:55:04.152722+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "d5aade4f-5b27-484e-b21a-92e2a1184c10",
