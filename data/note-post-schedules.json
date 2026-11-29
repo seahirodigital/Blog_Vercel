@@ -13838,7 +13838,7 @@
   },
   {
     "id": "600043a4-46c9-467f-be6b-d5ead11d37a8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf38c1d735bda4c0ab7a6de3fbde719f5",
     "title": "HiKOKI DN18DSL レビュー比較まとめ",
     "name": "HiKOKI DN18DSL レビュー比較まとめ.md",
@@ -13847,10 +13847,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T11:40:02.607923+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "a175dce9-3752-4a69-9362-7e3a65145564",
