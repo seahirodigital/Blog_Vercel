@@ -13716,7 +13716,7 @@
   },
   {
     "id": "8fe2712e-5298-4d9e-8101-9ba7297e361d",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s442763f7c9094ceab4735b654fc3008a",
     "title": "ベンキュージャパン BenQ RD280U プログラミングモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ RD280U プログラミングモニター レビュー比較まとめ.md",
@@ -13726,8 +13726,8 @@
     "publishAt": "2026-11-29T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-29T10:40:32.911106+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T11:17:40.159715+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n344eed67d1fe?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
