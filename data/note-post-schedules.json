@@ -13071,7 +13071,7 @@
   },
   {
     "id": "42df98d2-b097-49f4-b0b3-50d368569f3c",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sfccd091ee6104ace804115d4a5709392",
     "title": "Anker Solix BP2000 拡張バッテリー (2048Wh) レビュー比較まとめ",
     "name": "Anker Solix BP2000 拡張バッテリー (2048Wh) レビュー比較まとめ.md",
@@ -13081,8 +13081,8 @@
     "publishAt": "2026-11-29T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-29T01:43:31.993574+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T02:17:35.534002+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n8b05ce1ac939?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
