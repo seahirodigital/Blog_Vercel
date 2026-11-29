@@ -14172,7 +14172,7 @@
   },
   {
     "id": "72a135a5-db59-4e3a-a1f0-f02c975365a0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa87d18ee6f68495aa5dc8eaa5b7ef27f",
     "title": "リファ ReFa FINE BUBBLE U+ ショッパーセット ( ) 止水モデル レビュー比較まとめ",
     "name": "リファ ReFa FINE BUBBLE U+ ショッパーセット ( ) 止水モデル レビュー比較まとめ.md",
@@ -14181,10 +14181,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T16:40:30.740040+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "1755c0c3-34ae-41f0-818c-b76af919577e",
