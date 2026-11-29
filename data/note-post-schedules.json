@@ -13246,7 +13246,7 @@
   },
   {
     "id": "1eaed12a-f5e8-48cc-a134-ee055fd01260",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s8912223d8cd54086a519d902b7c53e4e",
     "title": "EF ECOFLOW EcoFlow DELTA 3 Plus ポータブル電源 と 600W走行充電器 レビュー比較まと",
     "name": "EF ECOFLOW EcoFlow DELTA 3 Plus ポータブル電源 と 600W走行充電器 レビュー比較まと.md",
@@ -13256,8 +13256,8 @@
     "publishAt": "2026-11-29T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-29T09:31:50.146856+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T09:34:32.053921+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nb59ade35c46b?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
