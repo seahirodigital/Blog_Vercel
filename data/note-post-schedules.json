@@ -13053,7 +13053,7 @@
   },
   {
     "id": "bc2102f3-9cd5-44a4-94f7-3af87edf0193",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sa12fe81573414f9bb15878cfa6993835",
     "title": "アイリスオーヤマ オートフィードシュレッダー 28L 業務用シュレッダー マイクロクロスカット レビュー比較まとめ",
     "name": "アイリスオーヤマ オートフィードシュレッダー 28L 業務用シュレッダー マイクロクロスカット レビュー比較まとめ.md",
@@ -13063,8 +13063,8 @@
     "publishAt": "2026-11-29T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-28T23:40:09.089291+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T00:17:42.940747+00:00",
+    "publishedUrl": "https://note.com/startupm/n/na46fa4982586?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
