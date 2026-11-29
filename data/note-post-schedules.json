@@ -14190,7 +14190,7 @@
   },
   {
     "id": "1755c0c3-34ae-41f0-818c-b76af919577e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se8d19649cc2240f0a2b1b518d0549605",
     "title": "HiKOKI(ハイコーキ) SP18VB ポリッシャー レビュー比較まとめ",
     "name": "HiKOKI(ハイコーキ) SP18VB ポリッシャー レビュー比較まとめ.md",
@@ -14199,10 +14199,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T20:40:20.281180+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "fe700680-d589-4949-bc76-75f6a55e9c0c",
