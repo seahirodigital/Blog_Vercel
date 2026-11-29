@@ -13522,7 +13522,7 @@
   },
   {
     "id": "3a0b94c7-4122-4b7f-89e3-92cdd474b4d2",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!seef4e895d9a94dc9ad25a5a70ef9eb31",
     "title": "Braun シリーズ9 PRO+ レビュー比較まとめ",
     "name": "Braun シリーズ9 PRO+ レビュー比較まとめ.md",
@@ -13532,8 +13532,8 @@
     "publishAt": "2026-11-29T09:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-29T09:31:50.146856+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-29T09:34:41.006482+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n03db0d6e10af?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
