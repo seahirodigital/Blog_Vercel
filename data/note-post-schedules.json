@@ -13175,7 +13175,7 @@
   },
   {
     "id": "a56a5a92-c4be-4f68-9bfd-03e91e2746ad",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf8969097060e47e69ba8ceac7c1a375e",
     "title": "アイリスオーヤマ MagiCaleena(マジカリーナ) サイクロン式 コードレス掃除機 レビュー比較まとめ",
     "name": "アイリスオーヤマ MagiCaleena(マジカリーナ) サイクロン式 コードレス掃除機 レビュー比較まとめ.md",
@@ -13184,10 +13184,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T02:40:20.494503+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "4c7615cf-05c0-44de-995a-c01837544511",
