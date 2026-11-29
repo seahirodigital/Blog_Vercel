@@ -13996,7 +13996,7 @@
   },
   {
     "id": "791bc544-ce57-461b-9569-e4b20ccdd435",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sad9b269af04f4470b26b2bb013d8254e",
     "title": "三菱電機 TC-FJ2BA-C 掃除機 レビュー比較まとめ",
     "name": "三菱電機 TC-FJ2BA-C 掃除機 レビュー比較まとめ.md",
@@ -14005,10 +14005,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-29T14:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-29T13:25:55.927579+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "f9194e79-d844-47c6-b480-3c0abf04a3ac",
