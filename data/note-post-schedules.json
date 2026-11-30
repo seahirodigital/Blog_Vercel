@@ -14646,7 +14646,7 @@
   },
   {
     "id": "c25d68c8-1262-4b39-b1da-a7823480f7bc",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!saf383aa52d114e12b6cf5d80c3245b72",
     "title": "シャープ CV-TH150-W 除湿機 レビュー比較まとめ",
     "name": "シャープ CV-TH150-W 除湿機 レビュー比較まとめ.md",
@@ -14656,8 +14656,8 @@
     "publishAt": "2026-11-30T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-30T07:40:20.274495+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-30T08:17:37.005130+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n822f0416abe4?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
