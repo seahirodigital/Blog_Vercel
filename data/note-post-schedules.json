@@ -14574,7 +14574,7 @@
   },
   {
     "id": "829573ca-dd2e-410c-84cc-0c7384383302",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3b82abcf4e0649c1b0eefc6c2e45d40c",
     "title": "HiKOKI(ハイコーキ) 36V 充電式 草刈り機 刈払い機 両手ハンドル仕様 CG36DC(NN) レビュー比較まと",
     "name": "HiKOKI(ハイコーキ) 36V 充電式 草刈り機 刈払い機 両手ハンドル仕様 CG36DC(NN) レビュー比較まと.md",
@@ -14583,10 +14583,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T03:40:31.022543+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "52e2e5ff-1072-4d0f-ae9f-966f0716163a",
