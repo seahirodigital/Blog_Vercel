@@ -14844,7 +14844,7 @@
   },
   {
     "id": "7d66251b-f4c8-4bcc-9d7d-8da57419963d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2296baae5eb14e628069bff36cf742c5",
     "title": "Dyson(ダイソン) Supersonic r™ (HD17 VLP AM) + コーム 2点セット ヘアドライヤー",
     "name": "Dyson(ダイソン) Supersonic r™ (HD17 VLP AM) + コーム 2点セット ヘアドライヤー.md",
@@ -14853,10 +14853,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T11:40:49.934946+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "7ad2c9ff-c53c-42b5-8429-3adcc590c2a5",
