@@ -15006,7 +15006,7 @@
   },
   {
     "id": "2191752a-c6c4-4055-93c0-47bcdf784a3c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sff6c6a7529ec4aeb9c4d23db232007a2",
     "title": "Shark IW4175JBK スティッククリーナー レビュー比較まとめ",
     "name": "Shark IW4175JBK スティッククリーナー レビュー比較まとめ.md",
@@ -15015,14 +15015,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T16:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T19:41:58.071817+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "db852f33-f2c5-41d3-8559-38a15f8c2c41",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s92b1b10bbac1434d98a7a28452b87cb3",
     "title": "SALONIA エアトリートメント ドライヤー レビュー比較まとめ",
     "name": "SALONIA エアトリートメント ドライヤー レビュー比較まとめ.md",
@@ -15031,14 +15033,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T17:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T19:41:58.071817+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "8f62836d-4ce7-4c51-a306-3385bcefbec9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa34c4c402f5f476d895cafbb60eb8a22",
     "title": "Anker Prime (14-in-1, 8K, Thunderbolt 5) ドッキングステーション レビュー比較ま",
     "name": "Anker Prime (14-in-1, 8K, Thunderbolt 5) ドッキングステーション レビュー比較ま.md",
@@ -15047,10 +15051,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T19:41:58.071817+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "79941de5-8843-43ea-9af4-d844778b00d3",
