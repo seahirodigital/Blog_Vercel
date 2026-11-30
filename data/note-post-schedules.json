@@ -15150,7 +15150,7 @@
   },
   {
     "id": "cca13c2c-ec46-490f-b1fa-0b232bc91854",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc0d8a3fbdd164e1891999b54b847ed0c",
     "title": "Anker Solix PS200 Dual レビュー比較まとめ",
     "name": "Anker Solix PS200 Dual レビュー比較まとめ.md",
@@ -15159,10 +15159,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T23:40:15.366257+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "2924f651-bd78-4c5d-801e-ff05042a3f82",
