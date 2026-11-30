@@ -14434,7 +14434,7 @@
   },
   {
     "id": "30a1131b-83f8-4dfa-8a65-66b4906237d9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6d1cb6576f0a4609acccfea97c37a134",
     "title": "HiKOKI セーバソーブレード レシプロソーブレード 湾曲タイプ No.145(S) 0000-4421 レビュー比較",
     "name": "HiKOKI セーバソーブレード レシプロソーブレード 湾曲タイプ No.145(S) 0000-4421 レビュー比較.md",
@@ -14443,10 +14443,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T01:40:04.598777+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "dd37b949-cfa0-4060-851e-81716be58933",
