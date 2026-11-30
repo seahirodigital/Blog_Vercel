@@ -15132,7 +15132,7 @@
   },
   {
     "id": "8531708a-3ff1-4d6a-bf5b-c7e94585b7c2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc042a412e1784612a5673681017e0216",
     "title": "東芝 AW-700Z2(K) 洗濯機 レビュー比較まとめ",
     "name": "東芝 AW-700Z2(K) 洗濯機 レビュー比較まとめ.md",
@@ -15141,10 +15141,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T22:40:44.209461+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "cca13c2c-ec46-490f-b1fa-0b232bc91854",
