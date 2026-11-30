@@ -14745,12 +14745,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
+    "queuedAt": "2026-11-30T12:04:11.843873+00:00",
     "publishedAt": "",
     "publishedUrl": "",
     "error": "",
     "queuedBy": "github-reservation-monitor",
-    "dispatchAttempts": 1
+    "dispatchAttempts": 2
   },
   {
     "id": "42826edf-bc57-4c9a-9955-78cf5311a1f6",
