@@ -14952,7 +14952,7 @@
   },
   {
     "id": "a979e366-64af-413b-9f17-290be22a684a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s11ec634b25064229b2cf87f963db05a2",
     "title": "De'Longhi EC890J-M エスプレッソメーカー デディカ デュオ カプチーノ ラテアート コールドブリュー",
     "name": "De'Longhi EC890J-M エスプレッソメーカー デディカ デュオ カプチーノ ラテアート コールドブリュー.md",
@@ -14961,10 +14961,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T13:40:41.806707+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "e03c2c8f-91a6-48ff-ac6a-1a35a1f5ccef",
