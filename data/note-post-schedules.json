@@ -14898,7 +14898,7 @@
   },
   {
     "id": "66761f3b-fcf8-40db-8000-92abbb2bb8f8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s85c7f51de57b44d297e05cd9d9c27245",
     "title": "東芝 GR-Y460FZ(UC) レビュー比較まとめ",
     "name": "東芝 GR-Y460FZ(UC) レビュー比較まとめ.md",
@@ -14907,10 +14907,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T12:40:47.675871+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "78fb9471-5c04-425f-90fd-da9085961091",
