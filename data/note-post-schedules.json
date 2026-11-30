@@ -14538,7 +14538,7 @@
   },
   {
     "id": "6b9b6b30-959a-4315-b44c-befba80f975e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s984582006ef24f299eae2271d7818c1b",
     "title": "HiKOKI CS3630DB(NN) レビュー比較まとめ",
     "name": "HiKOKI CS3630DB(NN) レビュー比較まとめ.md",
@@ -14547,10 +14547,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T02:40:02.457871+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "3dee609d-297c-4382-9fa0-96dd7b97282f",
