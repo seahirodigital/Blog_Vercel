@@ -14664,7 +14664,7 @@
   },
   {
     "id": "613b4847-9a1b-4921-a998-506789f1d51f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s42673926022f49cfb8b061b1c9dd0fb8",
     "title": "パナソニック ラムダッシュPRO ES-NLV5X-K 電気シェーバー レビュー比較まとめ",
     "name": "パナソニック ラムダッシュPRO ES-NLV5X-K 電気シェーバー レビュー比較まとめ.md",
@@ -14673,14 +14673,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T09:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "016df131-ca64-40e8-957f-a60dd8d9c686",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf8fe53be0c634c36a5622f82358bc34d",
     "title": "HiKOKI N5004HMF レビュー比較まとめ",
     "name": "HiKOKI N5004HMF レビュー比較まとめ.md",
@@ -14689,14 +14691,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "fb8d83ce-c1ef-4424-af92-5e6b1a53f4fe",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb1e6408e98ae4aeb962bed8f726d62b3",
     "title": "Shark HP062JGNNC Breathe Clear 空気清浄機 レビュー比較まとめ",
     "name": "Shark HP062JGNNC Breathe Clear 空気清浄機 レビュー比較まとめ.md",
@@ -14705,14 +14709,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T09:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "7810d880-e561-4443-bde5-8021e2647734",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6f71884ac4484c0fa057e29d5fac77ba",
     "title": "Shark LC950JSNNC スティッククリーナー レビュー比較まとめ",
     "name": "Shark LC950JSNNC スティッククリーナー レビュー比較まとめ.md",
@@ -14721,14 +14727,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T10:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "2e4cb642-395d-4235-a249-403184e782ad",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s57a4149bd0474b5d969f6b6a979aa823",
     "title": "アイリスオーヤマ OSH TNI-80A2-B 洗濯機 レビュー比較まとめ",
     "name": "アイリスオーヤマ OSH TNI-80A2-B 洗濯機 レビュー比較まとめ.md",
@@ -14737,14 +14745,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "42826edf-bc57-4c9a-9955-78cf5311a1f6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb6e7215adfc34a0fa3cdade59de3410d",
     "title": "アイリスオーヤマ ITW-80B01-B 洗濯機 レビュー比較まとめ",
     "name": "アイリスオーヤマ ITW-80B01-B 洗濯機 レビュー比較まとめ.md",
@@ -14753,14 +14763,16 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T10:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "d5357cab-27e7-47d5-9864-0550cf488971",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2924c2e4810f4067a9a16e865efdc9bb",
     "title": "Plaud Note Pro Flow Edition AI 文字起こし プロ仕様マイク データ自動転送 最大50時間録",
     "name": "Plaud Note Pro Flow Edition AI 文字起こし プロ仕様マイク データ自動転送 最大50時間録.md",
@@ -14769,10 +14781,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T11:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:33:42.926132+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "28175fbe-b385-4be6-88c0-3b320969b7c0",
