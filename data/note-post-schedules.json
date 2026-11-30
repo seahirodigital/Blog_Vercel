@@ -15060,7 +15060,7 @@
   },
   {
     "id": "79941de5-8843-43ea-9af4-d844778b00d3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb8093b2c96cf439381e59d156a2eb79d",
     "title": "Braun 3-in-1 Facespa Pro 洗顔ブラシヘッド トーニングヘッド ヘッド 911 脱毛器 レビュー比",
     "name": "Braun 3-in-1 Facespa Pro 洗顔ブラシヘッド トーニングヘッド ヘッド 911 脱毛器 レビュー比.md",
@@ -15069,10 +15069,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T20:40:34.722840+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "18ca7ca7-c4e5-401d-89ad-02a7cef23d44",
