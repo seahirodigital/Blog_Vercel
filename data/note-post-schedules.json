@@ -14790,7 +14790,7 @@
   },
   {
     "id": "28175fbe-b385-4be6-88c0-3b320969b7c0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s569e439b9b964f8f9b8d914e873dade9",
     "title": "Dyson Airstrait™ストレイトナー HT01 KP AM レビュー比較まとめ",
     "name": "Dyson Airstrait™ストレイトナー HT01 KP AM レビュー比較まとめ.md",
@@ -14799,10 +14799,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T10:40:59.547033+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "00382789-c952-42a4-8f74-a8cd9da4ed3b",
