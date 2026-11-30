@@ -15042,7 +15042,7 @@
   },
   {
     "id": "8f62836d-4ce7-4c51-a306-3385bcefbec9",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sa34c4c402f5f476d895cafbb60eb8a22",
     "title": "Anker Prime (14-in-1, 8K, Thunderbolt 5) ドッキングステーション レビュー比較ま",
     "name": "Anker Prime (14-in-1, 8K, Thunderbolt 5) ドッキングステーション レビュー比較ま.md",
@@ -15052,8 +15052,8 @@
     "publishAt": "2026-11-30T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-11-30T19:41:58.071817+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-30T19:44:55.176893+00:00",
+    "publishedUrl": "https://note.com/startupm/n/ned5a82a7c02b?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
