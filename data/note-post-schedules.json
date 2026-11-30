@@ -14592,7 +14592,7 @@
   },
   {
     "id": "52e2e5ff-1072-4d0f-ae9f-966f0716163a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbffb7988a2a84bc5a29c050390eae058",
     "title": "Sony HT-A8 BRAVIA Theatre Trio テレビ レビュー比較まとめ",
     "name": "Sony HT-A8 BRAVIA Theatre Trio テレビ レビュー比較まとめ.md",
@@ -14601,10 +14601,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T06:40:47.559552+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "376bc1f9-eca8-4cd8-8a5b-dcbb472cdb0c",
