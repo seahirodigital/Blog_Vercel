@@ -15096,7 +15096,7 @@
   },
   {
     "id": "f470b888-2bf5-44d3-9c93-dbfe5117e62c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8eb3078f42974dee864d46f481045980",
     "title": "Dyson(ダイソン) Dyson Digital Slim Fluffy ( ) コードレススティック掃除機 レビュー",
     "name": "Dyson(ダイソン) Dyson Digital Slim Fluffy ( ) コードレススティック掃除機 レビュー.md",
@@ -15105,10 +15105,12 @@
     "noTopImage": false,
     "publishAt": "2026-11-30T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-11-30T21:40:10.560154+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "aff8beab-57c4-452b-ab38-45724b6c7c45",
