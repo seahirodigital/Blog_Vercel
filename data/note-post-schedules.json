@@ -14880,7 +14880,7 @@
   },
   {
     "id": "5c6cb652-3951-4359-a0f2-eaf345a34e75",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s73cd033bedc341f68a63785c9cad1020",
     "title": "Braun シリーズ9 SPORT 9360cc レビュー比較まとめ",
     "name": "Braun シリーズ9 SPORT 9360cc レビュー比較まとめ.md",
@@ -14890,8 +14890,8 @@
     "publishAt": "2026-11-30T13:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-30T12:25:34.467087+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-11-30T13:02:29.430402+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n0ebffbf39f8d?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
