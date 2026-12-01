@@ -15636,7 +15636,7 @@
   },
   {
     "id": "80ff8108-67b2-4b9a-afdd-65ed6fb17526",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd50d5542fc7c45a39283a699b6032952",
     "title": "アイリスオーヤマ SWHP-011-B ホットプレート レビュー比較まとめ",
     "name": "アイリスオーヤマ SWHP-011-B ホットプレート レビュー比較まとめ.md",
@@ -15645,10 +15645,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T14:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T13:55:35.138074+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "ce24906e-3657-4f27-a3a7-3b027747198e",
