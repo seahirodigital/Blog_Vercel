@@ -15510,7 +15510,7 @@
   },
   {
     "id": "5ef67651-549c-4cc9-93cf-48a72c920c2b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sea42e0424e9f49edb759d1a07724bd03",
     "title": "Audio Technica ATH-M50xSTS-WL レビュー比較まとめ",
     "name": "Audio Technica ATH-M50xSTS-WL レビュー比較まとめ.md",
@@ -15519,10 +15519,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T11:40:26.975693+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "1826ed7a-f073-4953-9242-ee96bba50901",
