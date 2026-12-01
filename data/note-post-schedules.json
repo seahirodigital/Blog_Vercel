@@ -15276,7 +15276,7 @@
   },
   {
     "id": "1c13c2cf-87ff-403c-9f43-a9c38df6fd07",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s30d386f1ad5f4d06ba18901c3775d06c",
     "title": "Logicool C920n レビュー比較まとめ",
     "name": "Logicool C920n レビュー比較まとめ.md",
@@ -15286,8 +15286,8 @@
     "publishAt": "2026-12-01T07:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-12-01T07:14:28.292981+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T07:32:29.239941+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nfb46015b6a9a?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
