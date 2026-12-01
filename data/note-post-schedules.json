@@ -15654,7 +15654,7 @@
   },
   {
     "id": "ce24906e-3657-4f27-a3a7-3b027747198e",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sf533bbd660e3430ab2c6de3cc67ca935",
     "title": "Dyson V8 Slim Fluffy コードレススティック掃除機 レビュー比較まとめ",
     "name": "Dyson V8 Slim Fluffy コードレススティック掃除機 レビュー比較まとめ.md",
@@ -15664,8 +15664,8 @@
     "publishAt": "2026-12-01T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-01T14:40:12.300290+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T15:17:31.662496+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nc3adc2ac3806?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
