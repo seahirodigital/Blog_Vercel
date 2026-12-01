@@ -15492,7 +15492,7 @@
   },
   {
     "id": "bc688f2c-d604-40c5-b8da-ca8f8bb2c0fe",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s42a4d701ce134d57a75b2824a4eb407b",
     "title": "Dell SE2426H モニター レビュー比較まとめ",
     "name": "Dell SE2426H モニター レビュー比較まとめ.md",
@@ -15501,10 +15501,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T12:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T11:25:12.970036+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "5ef67651-549c-4cc9-93cf-48a72c920c2b",
