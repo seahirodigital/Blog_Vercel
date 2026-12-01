@@ -15726,7 +15726,7 @@
   },
   {
     "id": "406b0380-f4b8-48b3-ae48-bd8aad45c0b0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8049772ea4fa43fd82165138ae30e50b",
     "title": "De'Longhi デロンギ マグニフィカ スタート 全4メニュー 豆挽き エスプレッソマシン ECAM22062B コ",
     "name": "De'Longhi デロンギ マグニフィカ スタート 全4メニュー 豆挽き エスプレッソマシン ECAM22062B コ.md",
@@ -15735,10 +15735,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T20:40:29.873541+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "d159d3a7-fc07-4e5a-955c-2572ae2c19a6",
