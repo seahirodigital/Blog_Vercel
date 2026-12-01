@@ -15402,7 +15402,7 @@
   },
   {
     "id": "9d2510c0-8f6f-48f5-a065-f3d1d20df6dc",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2f74fc5274fd492091bf4e0babccc2d6",
     "title": "Dyson Supersonic r™ HD17 CPATO AM レビュー比較まとめ",
     "name": "Dyson Supersonic r™ HD17 CPATO AM レビュー比較まとめ.md",
@@ -15411,10 +15411,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T09:40:38.115153+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "978a5c6c-145f-44d9-89b8-ac4216d34ad0",
