@@ -15168,7 +15168,7 @@
   },
   {
     "id": "2924f651-bd78-4c5d-801e-ff05042a3f82",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s884036fc220b4eff8487bcd21dcda33d",
     "title": "シャープ RE-WF232-B 過熱水蒸気 オーブンレンジ レビュー比較まとめ",
     "name": "シャープ RE-WF232-B 過熱水蒸気 オーブンレンジ レビュー比較まとめ.md",
@@ -15177,10 +15177,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T01:40:29.689158+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "6c092060-a345-426a-a7c3-4dac99f97652",
