@@ -15312,7 +15312,7 @@
   },
   {
     "id": "d78dbd8e-5044-41a9-9ae3-1c639f2a03de",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sadc66a3fb9fd4d2b931c735333665e37",
     "title": "Dyson Spot+Scrub Ai (RB05 AM) + コーム 2点セット ロボット掃除機 レビュー比較まとめ",
     "name": "Dyson Spot+Scrub Ai (RB05 AM) + コーム 2点セット ロボット掃除機 レビュー比較まとめ.md",
@@ -15321,10 +15321,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T07:40:52.899138+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "8065f03b-9b74-481c-8f47-8d6bcb865f8f",
