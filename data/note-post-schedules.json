@@ -15546,7 +15546,7 @@
   },
   {
     "id": "5864ba69-a21d-4329-9b1d-0eb6f0efac04",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sae0cc0845b3740e4bcd8f901e6628539",
     "title": "Xiaomi 18 Pro 発表！実機見てきた！18 Pro MaxはFelica搭載へ！背面ディスプレイなど新機能どう",
     "name": "20261118_0021_Xiaomi 18 Pro 発表！実機見てきた！18 Pro MaxはFelica搭載へ！背面ディスプレイなど新機能どう.md",
@@ -15555,10 +15555,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T13:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T12:25:12.324840+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "b11c3d14-e830-45f9-a93c-6405d1727f13",
