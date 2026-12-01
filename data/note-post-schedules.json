@@ -15186,7 +15186,7 @@
   },
   {
     "id": "6c092060-a345-426a-a7c3-4dac99f97652",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sc2753d3047954a4da021a02a8363df56",
     "title": "ついにAppleのあれ買ったぞ！届いた箱を開封します",
     "name": "20261118_0023_ついにAppleのあれ買ったぞ！届いた箱を開封します.md",
@@ -15196,8 +15196,8 @@
     "publishAt": "2026-12-01T02:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-12-01T01:55:41.954865+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T02:32:44.382438+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n72d3a32df405?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
