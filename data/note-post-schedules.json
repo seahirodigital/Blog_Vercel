@@ -15258,7 +15258,7 @@
   },
   {
     "id": "15ca54cc-4915-4cf5-8319-9560740c7dca",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s175e035123f24a03af288496c47c3867",
     "title": "ベンキュージャパン BenQ GW2790P フルHD IPS アイケアモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ GW2790P フルHD IPS アイケアモニター レビュー比較まとめ.md",
@@ -15267,14 +15267,16 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T07:14:28.292981+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "1c13c2cf-87ff-403c-9f43-a9c38df6fd07",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s30d386f1ad5f4d06ba18901c3775d06c",
     "title": "Logicool C920n レビュー比較まとめ",
     "name": "Logicool C920n レビュー比較まとめ.md",
@@ -15283,10 +15285,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T07:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T07:14:28.292981+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "7b6902bb-3750-481a-9693-3d9e20d66a01",
