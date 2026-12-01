@@ -15294,7 +15294,7 @@
   },
   {
     "id": "7b6902bb-3750-481a-9693-3d9e20d66a01",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s7ee54fb0267d4047a386a4b3a2b546e2",
     "title": "オーディオテクニカの3代目フラッグシップ完全ワイヤレス「ATH-TWX9MK3」を試す！",
     "name": "20261117_1222_オーディオテクニカの3代目フラッグシップ完全ワイヤレス「ATH-TWX9MK3」を試す！.md",
@@ -15304,8 +15304,8 @@
     "publishAt": "2026-12-01T08:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-12-01T07:25:39.790965+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T08:02:34.898946+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n0851c94c0503?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
