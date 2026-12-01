@@ -15348,7 +15348,7 @@
   },
   {
     "id": "c10d0a9b-cc8c-448a-8c71-305a7e3bb4b2",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s1658fe20b0e441d0aef93eeec78c3380",
     "title": "Dyson(ダイソン) Supersonic r™ セラミックパティーナ／トパーズ HD17 CPATO AM ヘアドラ",
     "name": "Dyson(ダイソン) Supersonic r™ セラミックパティーナ／トパーズ HD17 CPATO AM ヘアドラ.md",
@@ -15358,8 +15358,8 @@
     "publishAt": "2026-12-01T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-01T08:40:42.553564+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T09:17:50.377403+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n9689b39c3eb8?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
