@@ -15204,7 +15204,7 @@
   },
   {
     "id": "43e51fec-1ad1-4382-8229-4772ebb2b9b2",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!scd1a5ea9905043e0887a16c0cd1abb38",
     "title": "TWINBIRD(ツインバード) TC-E124SPB 掃除機 レビュー比較まとめ",
     "name": "TWINBIRD(ツインバード) TC-E124SPB 掃除機 レビュー比較まとめ.md",
@@ -15214,8 +15214,8 @@
     "publishAt": "2026-12-01T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-01T02:40:13.054560+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T03:17:54.399930+00:00",
+    "publishedUrl": "https://note.com/startupm/n/ndda1ac001897?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
