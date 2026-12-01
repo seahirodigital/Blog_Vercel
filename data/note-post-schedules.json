@@ -15456,7 +15456,7 @@
   },
   {
     "id": "547f3e27-1a91-49ad-9906-5a391a06f327",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s968159ad57f2429ebea42594bebda6a2",
     "title": "東芝 TOSHIBA(東芝) トルネオ VC-CL21Z(W) 掃除機 レビュー比較まとめ",
     "name": "東芝 TOSHIBA(東芝) トルネオ VC-CL21Z(W) 掃除機 レビュー比較まとめ.md",
@@ -15465,10 +15465,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T10:40:33.977539+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "30e24768-2986-4f8d-87cd-3761b0c4735d",
