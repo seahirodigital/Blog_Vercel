@@ -15240,7 +15240,7 @@
   },
   {
     "id": "0f9ed16a-af9a-4ab1-a663-7c99aff4e977",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sade9c8854e734b76a63efc8463bb3206",
     "title": "KINUJO シルクプレミアム HP001-BR ドライヤー レビュー比較まとめ",
     "name": "KINUJO シルクプレミアム HP001-BR ドライヤー レビュー比較まとめ.md",
@@ -15249,10 +15249,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T03:40:58.863461+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "15ca54cc-4915-4cf5-8319-9560740c7dca",
