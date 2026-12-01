@@ -15564,7 +15564,7 @@
   },
   {
     "id": "b11c3d14-e830-45f9-a93c-6405d1727f13",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se2534b5969884dc9982b5aabaf3d1da7",
     "title": "Dyson(ダイソン) Airstrait™ストレイトナー HT01 VLP AM レビュー比較まとめ",
     "name": "Dyson(ダイソン) Airstrait™ストレイトナー HT01 VLP AM レビュー比較まとめ.md",
@@ -15573,10 +15573,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T12:40:41.359563+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "31518e4c-5aa7-4015-9bc9-3619f6fc8220",
