@@ -15528,7 +15528,7 @@
   },
   {
     "id": "1826ed7a-f073-4953-9242-ee96bba50901",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8581cf7050f74ed4b89c47e37e018b3c",
     "title": "アイリスオーヤマ AMO-F1811-B オーブンレンジ レビュー比較まとめ",
     "name": "アイリスオーヤマ AMO-F1811-B オーブンレンジ レビュー比較まとめ.md",
@@ -15537,10 +15537,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T12:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T11:55:46.309334+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "5864ba69-a21d-4329-9b1d-0eb6f0efac04",
