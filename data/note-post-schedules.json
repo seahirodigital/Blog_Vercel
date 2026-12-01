@@ -15438,7 +15438,7 @@
   },
   {
     "id": "6c9c9ed2-f66e-4a8f-ad5e-c3f0749c212e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s12bb81122a554fc6be11ccab9046fac9",
     "title": "Braun シリーズ9 9455cc-V レビュー比較まとめ",
     "name": "Braun シリーズ9 9455cc-V レビュー比較まとめ.md",
@@ -15447,10 +15447,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T11:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T10:25:19.052453+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "547f3e27-1a91-49ad-9906-5a391a06f327",
