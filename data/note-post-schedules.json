@@ -15222,7 +15222,7 @@
   },
   {
     "id": "8850ae29-56ce-4ca6-83d5-83fd36291018",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s8bc5fe787375456faff382430fedeaed",
     "title": "De'Longhi マグニフィカ スタート ECAM22062B コーヒーメーカー レビュー比較まとめ",
     "name": "De'Longhi マグニフィカ スタート ECAM22062B コーヒーメーカー レビュー比較まとめ.md",
@@ -15232,8 +15232,8 @@
     "publishAt": "2026-12-01T03:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-12-01T02:55:26.942988+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T03:32:34.189246+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n9e29902b799c?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
