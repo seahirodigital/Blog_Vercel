@@ -15762,7 +15762,7 @@
   },
   {
     "id": "157b5623-f952-4aa8-b73d-e74f61b6af8d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3bd5e5eeb2114c1195c8f48bfda55e27",
     "title": "Anker Solix C300 レビュー比較まとめ",
     "name": "Anker Solix C300 レビュー比較まとめ.md",
@@ -15771,10 +15771,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T22:41:00.458278+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "eb417753-1209-4f49-9480-e310b653fa93",
