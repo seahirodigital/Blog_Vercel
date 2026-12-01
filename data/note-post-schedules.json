@@ -15744,7 +15744,7 @@
   },
   {
     "id": "d159d3a7-fc07-4e5a-955c-2572ae2c19a6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s587eb6b4ecd141008a448ed4b8d009e4",
     "title": "De'Longhi デロンギ 全自動コーヒーマシン マグニフィカS スマート ECAM25023SB レビュー比較まとめ",
     "name": "De'Longhi デロンギ 全自動コーヒーマシン マグニフィカS スマート ECAM25023SB レビュー比較まとめ.md",
@@ -15753,10 +15753,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T21:40:14.580377+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "157b5623-f952-4aa8-b73d-e74f61b6af8d",
