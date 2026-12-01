@@ -15618,7 +15618,7 @@
   },
   {
     "id": "d3ca2184-2d5d-4ebd-8ab2-01b0c353d254",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se59488a380284b37bbf726c06d6ccf41",
     "title": "EcoFlow DELTA 3 Max ソーラーパネル レビュー比較まとめ",
     "name": "EcoFlow DELTA 3 Max ソーラーパネル レビュー比較まとめ.md",
@@ -15627,10 +15627,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T13:40:23.843307+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "80ff8108-67b2-4b9a-afdd-65ed6fb17526",
