@@ -15258,7 +15258,7 @@
   },
   {
     "id": "15ca54cc-4915-4cf5-8319-9560740c7dca",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s175e035123f24a03af288496c47c3867",
     "title": "ベンキュージャパン BenQ GW2790P フルHD IPS アイケアモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ GW2790P フルHD IPS アイケアモニター レビュー比較まとめ.md",
@@ -15268,8 +15268,8 @@
     "publishAt": "2026-12-01T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-01T07:14:28.292981+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-01T07:17:37.748828+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n55cda66edacc?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
