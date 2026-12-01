@@ -15600,7 +15600,7 @@
   },
   {
     "id": "f69e403f-7139-45a8-9456-a61416edcd63",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s90b2cf2a8dc04092bb648fa7e08a4e8a",
     "title": "Braun シリーズ9 SPORT 9360cc-BSP 電気シェーバー レビュー比較まとめ",
     "name": "Braun シリーズ9 SPORT 9360cc-BSP 電気シェーバー レビュー比較まとめ.md",
@@ -15609,10 +15609,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-01T14:00:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-01T13:25:11.647443+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "d3ca2184-2d5d-4ebd-8ab2-01b0c353d254",
