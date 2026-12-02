@@ -15798,7 +15798,7 @@
   },
   {
     "id": "7f0926c5-bfb6-42a1-9d84-919e928bdf21",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s519a16511a534454813098a3093154fa",
     "title": "アイリスオーヤマ(IRIS OHYAMA) 国産 防草 3m×7m 人工芝 レビュー比較まとめ",
     "name": "アイリスオーヤマ(IRIS OHYAMA) 国産 防草 3m×7m 人工芝 レビュー比較まとめ.md",
@@ -15808,8 +15808,8 @@
     "publishAt": "2026-12-02T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-02T04:59:53.879824+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-02T05:02:45.889343+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nc70159d3551b?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
