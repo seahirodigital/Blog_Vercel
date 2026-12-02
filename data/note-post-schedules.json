@@ -16014,7 +16014,7 @@
   },
   {
     "id": "e288d310-5e2e-4c7b-8154-aff0edde98a1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s18b320c0226f4047aaae892a1d869641",
     "title": "シャープ EC-MS330-N 掃除機 レビュー比較まとめ",
     "name": "シャープ EC-MS330-N 掃除機 レビュー比較まとめ.md",
@@ -16023,10 +16023,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T16:40:10.541293+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "80da079a-681f-436f-9f5b-54c6f03b043a",
