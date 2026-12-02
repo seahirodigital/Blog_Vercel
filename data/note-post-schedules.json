@@ -15906,7 +15906,7 @@
   },
   {
     "id": "ae86f6a2-2529-4bb6-b097-4971bd3cd55e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s20de19f43f254dc6bdab7ee6a0bf908d",
     "title": "EF ECOFLOW EcoFlow 600W Alternator Charger 走行充電器 レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow 600W Alternator Charger 走行充電器 レビュー比較まとめ.md",
@@ -15915,10 +15915,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T09:40:37.442682+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "351234d1-74c4-4d96-9255-3d0954819ad7",
