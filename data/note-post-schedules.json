@@ -15852,7 +15852,7 @@
   },
   {
     "id": "c164dd8a-5f93-4be7-a6f5-acb9b665751b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb4010bfb7c64423595a378b770612e43",
     "title": "パナソニック EZ1PD1J18D-R インパクトドライバー レビュー比較まとめ",
     "name": "パナソニック EZ1PD1J18D-R インパクトドライバー レビュー比較まとめ.md",
@@ -15861,10 +15861,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T06:40:34.017557+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "ef6e8597-9e96-4490-bf7a-47f762b7d7f2",
