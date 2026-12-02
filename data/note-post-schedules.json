@@ -16032,7 +16032,7 @@
   },
   {
     "id": "80da079a-681f-436f-9f5b-54c6f03b043a",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s67d1c2d9fb4e4cc09ca78b96071bf5a9",
     "title": "HiKOKI CG36DC(WPZ) レビュー比較まとめ",
     "name": "HiKOKI CG36DC(WPZ) レビュー比較まとめ.md",
@@ -16042,8 +16042,8 @@
     "publishAt": "2026-12-02T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-02T20:40:52.585377+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-02T21:17:26.702351+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n1366cb02f943?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
