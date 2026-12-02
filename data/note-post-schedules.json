@@ -16050,7 +16050,7 @@
   },
   {
     "id": "b6737259-cfe4-4d2d-b824-12c2260ff4fd",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2e1eb8943f034251aad2069a6982dbdf",
     "title": "アイリスオーヤマ MagiCaleena(マジカリーナ) ハイパワーモデル コードレス掃除機 レビュー比較まとめ",
     "name": "アイリスオーヤマ MagiCaleena(マジカリーナ) ハイパワーモデル コードレス掃除機 レビュー比較まとめ.md",
@@ -16059,14 +16059,16 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T23:21:21.768282+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "028d0b92-8f79-4ff2-b7c1-1f0168075a06",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc5a12d1b96d6452e9cea1e64bb927f32",
     "title": "パナソニック MC-PJ -C 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-PJ -C 掃除機 レビュー比較まとめ.md",
@@ -16075,10 +16077,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T23:21:21.768282+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "be20882b-a589-41f3-84b0-5b9b8696ed49",
