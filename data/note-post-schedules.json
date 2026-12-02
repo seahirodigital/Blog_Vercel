@@ -15960,7 +15960,7 @@
   },
   {
     "id": "f18ecabc-43b9-460b-8706-53a55997f988",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s7ae701a8d0364f7bb13b794d2fcb7483",
     "title": "日立 PKV-BK3K V 紙パック式 コードレスクリーナー レビュー比較まとめ",
     "name": "日立 PKV-BK3K V 紙パック式 コードレスクリーナー レビュー比較まとめ.md",
@@ -15970,8 +15970,8 @@
     "publishAt": "2026-12-02T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-02T12:40:38.290148+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-02T13:24:59.479466+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n49d2fcbecadf?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
