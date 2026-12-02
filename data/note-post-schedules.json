@@ -15780,7 +15780,7 @@
   },
   {
     "id": "eb417753-1209-4f49-9480-e310b653fa93",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sf189a0ed722c4c669844aa752f8f58cf",
     "title": "Jackery Solar Generator 3000 New レビュー比較まとめ",
     "name": "Jackery Solar Generator 3000 New レビュー比較まとめ.md",
@@ -15790,8 +15790,8 @@
     "publishAt": "2026-12-02T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-01T23:40:44.539015+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-02T00:17:34.957812+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n6ba40ae6dde0?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
