@@ -15870,7 +15870,7 @@
   },
   {
     "id": "ef6e8597-9e96-4490-bf7a-47f762b7d7f2",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sb60e84840f35409a9530eb56d95dd4fe",
     "title": "Audio Technica(オーディオテクニカ) AT-VM95ML Hムービングマグネットフォノセル付属セルホルダー",
     "name": "Audio Technica(オーディオテクニカ) AT-VM95ML Hムービングマグネットフォノセル付属セルホルダー.md",
@@ -15880,8 +15880,8 @@
     "publishAt": "2026-12-02T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-02T07:40:34.200980+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-02T08:17:48.173178+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n7252bb43de41?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
