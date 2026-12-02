@@ -15924,7 +15924,7 @@
   },
   {
     "id": "351234d1-74c4-4d96-9255-3d0954819ad7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3328875475ff49f19d312c2b249a0e23",
     "title": "HiKOKI(ハイコーキ) ボード用ドライバ AC100V ブラシレスモーター 多板クラッチ搭載 ドライウォールねじ W",
     "name": "HiKOKI(ハイコーキ) ボード用ドライバ AC100V ブラシレスモーター 多板クラッチ搭載 ドライウォールねじ W.md",
@@ -15933,10 +15933,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T11:19:20.914682+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "75a58da5-565c-49d0-9794-8a285edbc971",
