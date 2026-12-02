@@ -15888,7 +15888,7 @@
   },
   {
     "id": "49ec02e4-ab95-4e79-b788-8314fa5ed414",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s78cc20226f9c4a509d3802e4c261032c",
     "title": "Elgato Stream Deck + レビュー比較まとめ",
     "name": "Elgato Stream Deck + レビュー比較まとめ.md",
@@ -15897,10 +15897,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T08:40:36.461169+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "ae86f6a2-2529-4bb6-b097-4971bd3cd55e",
