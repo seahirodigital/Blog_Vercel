@@ -15996,7 +15996,7 @@
   },
   {
     "id": "292d6213-21a7-4b22-8b61-33e711547815",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s97614d4ff17943229bfcbbd7ea013411",
     "title": "EF ECOFLOW EcoFlow DELTA 3 Classic ポータブル電源 大容量 レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow DELTA 3 Classic ポータブル電源 大容量 レビュー比較まとめ.md",
@@ -16006,8 +16006,8 @@
     "publishAt": "2026-12-02T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-02T14:40:38.490298+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-02T15:17:54.698895+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n495ab5599568?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
