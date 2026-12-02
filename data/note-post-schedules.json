@@ -15798,7 +15798,7 @@
   },
   {
     "id": "7f0926c5-bfb6-42a1-9d84-919e928bdf21",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s519a16511a534454813098a3093154fa",
     "title": "アイリスオーヤマ(IRIS OHYAMA) 国産 防草 3m×7m 人工芝 レビュー比較まとめ",
     "name": "アイリスオーヤマ(IRIS OHYAMA) 国産 防草 3m×7m 人工芝 レビュー比較まとめ.md",
@@ -15807,14 +15807,16 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T04:59:53.879824+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "b9fdaf1a-474e-41e3-9c73-dc36613ea886",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s42cd1f4c9fb441668124f6833a188748",
     "title": "東芝 GR-Y550FZ(UC) レビュー比較まとめ",
     "name": "東芝 GR-Y550FZ(UC) レビュー比較まとめ.md",
@@ -15823,14 +15825,16 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T04:59:53.879824+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "83a9c300-4624-4025-971c-42cb13de15d4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s594d667770bc425eae04d738ecd3e886",
     "title": "アイリスオーヤマ 折りたたみ電動リクライニングベッド 幅97.2×奥行200×高さ OTB-KDH-R レビュー比較まと",
     "name": "アイリスオーヤマ 折りたたみ電動リクライニングベッド 幅97.2×奥行200×高さ OTB-KDH-R レビュー比較まと.md",
@@ -15839,10 +15843,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T04:59:53.879824+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "c164dd8a-5f93-4be7-a6f5-acb9b665751b",
