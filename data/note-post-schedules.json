@@ -15978,7 +15978,7 @@
   },
   {
     "id": "09862cd0-00e3-462f-86e4-a720ed528ea3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc5de42726281475999300b9a10903c01",
     "title": "ベンキュージャパン BenQ GW2790Q WQHD IPS アイケアモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ GW2790Q WQHD IPS アイケアモニター レビュー比較まとめ.md",
@@ -15987,10 +15987,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-02T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-02T13:40:37.887535+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "292d6213-21a7-4b22-8b61-33e711547815",
