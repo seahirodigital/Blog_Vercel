@@ -16321,7 +16321,7 @@
   },
   {
     "id": "d1e73ee2-8b26-4f5f-aab2-18d0faf6c43c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6b07573920e941469fa8a7db074c4ccd",
     "title": "Audio Technica AT-VM95SH VM型 ステレオカートリッジ シバタ針 レビュー比較まとめ",
     "name": "Audio Technica AT-VM95SH VM型 ステレオカートリッジ シバタ針 レビュー比較まとめ.md",
@@ -16330,10 +16330,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T12:40:22.134001+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "7ad200f1-43af-4631-802b-0608749ed6a0",
