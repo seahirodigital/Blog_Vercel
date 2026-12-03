@@ -1865,10 +1865,12 @@ def _click_final_post_button(page, dry_run: bool = False) -> str:
         print("   🧪 dry-run のため「投稿する」はクリックしません")
         return "dry_run"
 
+    publish_errors = []
     def report_publish_error(response):
         parsed = urlparse(response.url)
         if parsed.hostname and (parsed.hostname == "note.com" or parsed.hostname.endswith(".note.com")) and response.status >= 400 and response.request.method in ("POST", "PUT", "PATCH"):
             print(f"   ⚠️ note投稿応答: HTTP {response.status} {response.request.method} {parsed.path}")
+            publish_errors.append(response)
 
     page.on("response", report_publish_error)
     strategy = ""
@@ -1892,6 +1894,14 @@ def _click_final_post_button(page, dry_run: bool = False) -> str:
             # 確認モーダルなどで同名ボタンが残る場合だけ、もう一度押せるようにする。
             continue
         break
+    for response in publish_errors:
+        try:
+            payload = response.json()
+            messages = payload.get("errors") or payload.get("error") or payload.get("message") or payload.get("messages")
+            if messages:
+                print(f"   ⚠️ noteのエラー詳細: {str(messages)[:500]}")
+        except Exception:
+            pass
     return strategy
 
 
