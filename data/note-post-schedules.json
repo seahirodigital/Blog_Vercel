@@ -16140,7 +16140,7 @@
   },
   {
     "id": "2bd2b876-107d-42a4-b2e5-41762fdee971",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf99ea852768441019ea508db7e6b8189",
     "title": "Anker EverFrost 2 ポータブル冷蔵庫 レビュー比較まとめ",
     "name": "Anker EverFrost 2 ポータブル冷蔵庫 レビュー比較まとめ.md",
@@ -16149,10 +16149,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T03:40:54.008435+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "923f7d52-3f4f-4c6c-8fcb-7f39a97ab620",
