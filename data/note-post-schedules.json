@@ -16357,7 +16357,7 @@
   },
   {
     "id": "a4982c54-c449-448d-ba08-eccad69e8043",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sf163d38d96a24d74a811c5a68526b2c5",
     "title": "Audio Technica ATH-R70xa レビュー比較まとめ",
     "name": "Audio Technica ATH-R70xa レビュー比較まとめ.md",
@@ -16367,8 +16367,8 @@
     "publishAt": "2026-12-03T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-03T13:40:59.220995+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-03T14:17:47.586040+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n0fa597d4ac70?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
