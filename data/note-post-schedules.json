@@ -16194,7 +16194,7 @@
   },
   {
     "id": "b02a1fef-3a4a-495e-b048-19dc8efdce50",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s63ab53a1c7bb4789a4070f7380b238d1",
     "title": "Anker Solix C en 2 &PS200 Dual 両面発電 レビュー比較まとめ",
     "name": "Anker Solix C en 2 &PS200 Dual 両面発電 レビュー比較まとめ.md",
@@ -16203,10 +16203,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T08:40:00.793786+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "f2e919bb-8463-4488-bee5-ad2074c843e2",
