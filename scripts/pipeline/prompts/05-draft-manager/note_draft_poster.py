@@ -1920,7 +1920,9 @@ def _publish_editor_page(page, tags: str = NOTE_POST_TAGS, dry_run: bool = False
     result["publish_settings_ready_strategy"] = _wait_for_publish_settings_ready(page)
     if os.getenv("NOTE_TARGET") == "taishi" and tags == NOTE_POST_TAGS:
         tags = TAISHI_NOTE_POST_TAGS
-    tags = " ".join(tags.split()[:30])
+    import random
+    tag_candidates = list(dict.fromkeys(tags.split()))
+    tags = " ".join(random.sample(tag_candidates, min(30, len(tag_candidates))))
     tag_buttons = page.locator('section:has(#hashtag) button:has([aria-label="削除"])')
     for _ in range(200):
         if tag_buttons.count() == 0:
@@ -1933,7 +1935,7 @@ def _publish_editor_page(page, tags: str = NOTE_POST_TAGS, dry_run: bool = False
     tag_count = tag_buttons.count()
     if tag_count > 30:
         raise RuntimeError(f"ハッシュタグが30個を超えています: {tag_count}件")
-    print(f"   ✅ ハッシュタグ数を確認: {tag_count}件（既存リストの上位30個）")
+    print(f"   ✅ ハッシュタグ数を確認: {tag_count}件（既存リストからランダムに選択）")
     magazine_name = "新規事業開発ナレッジ" if os.getenv("NOTE_TARGET") == "taishi" else "ガジェット"
     result["magazine_strategy"] = _add_gadget_magazine(page, magazine_name)
     result["post_strategy"] = _click_final_post_button(page, dry_run=dry_run)
