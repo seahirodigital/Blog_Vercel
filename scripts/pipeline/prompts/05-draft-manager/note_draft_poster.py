@@ -1910,6 +1910,11 @@ def _publish_editor_page(page, tags: str = NOTE_POST_TAGS, dry_run: bool = False
     result["post_strategy"] = _click_final_post_button(page, dry_run=dry_run)
     page.wait_for_timeout(5000)
     result["final_url"] = page.url
+    if not dry_run and re.fullmatch(r"/notes/[^/]+/publish/?", urlparse(page.url).path):
+        if NOTE_TOP_IMAGE_DEBUG:
+            _dump_page_artifacts(page, NOTE_TOP_IMAGE_ARTIFACTS_DIR, "publish_not_completed")
+            _write_json(NOTE_TOP_IMAGE_ARTIFACTS_DIR / "publish_not_completed_controls.json", _collect_control_snapshot(page))
+        raise RuntimeError(f"公開設定画面のままのため公開完了を確認できません: {page.url}")
     result["success"] = True
     print(f"   ✅ 公開投稿フロー完了: {result['final_url']}")
     return result
