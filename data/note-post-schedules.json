@@ -16303,7 +16303,7 @@
   },
   {
     "id": "e07269a7-d220-447e-a1be-fdb3d5e1dc07",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sce9ed0d7cabc45d0be268cc146ba31be",
     "title": "Amazon ブラックフライデー チョコレート 2026",
     "name": "Amazon ブラックフライデー チョコレート 2026.md",
@@ -16313,8 +16313,8 @@
     "publishAt": "2026-12-03T12:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
     "queuedAt": "2026-12-03T12:10:05.247279+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-03T12:49:23.303985+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nea16f6e42c3e?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
