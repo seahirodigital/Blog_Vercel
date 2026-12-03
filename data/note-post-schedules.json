@@ -16086,7 +16086,7 @@
   },
   {
     "id": "be20882b-a589-41f3-84b0-5b9b8696ed49",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sea221aab1fc6473ea6f15bb1bbd6ec0d",
     "title": "HiKOKI C3605DYB レビュー比較まとめ",
     "name": "HiKOKI C3605DYB レビュー比較まとめ.md",
@@ -16096,8 +16096,8 @@
     "publishAt": "2026-12-03T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-02T23:40:50.411666+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-03T00:17:38.810686+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n0bfbd9efd9f6?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
