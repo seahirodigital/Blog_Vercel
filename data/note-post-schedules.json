@@ -16339,7 +16339,7 @@
   },
   {
     "id": "7ad200f1-43af-4631-802b-0608749ed6a0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3ae3307b5c0c4bc9a74015491e390219",
     "title": "Amazon ブラックフライデー iPad 売り切れ 2026│売り切れ時の確認方法と選び方まとめ",
     "name": "Amazon ブラックフライデー iPad 売り切れ 2026.md",
@@ -16348,10 +16348,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T13:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T13:10:40.178086+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "a4982c54-c449-448d-ba08-eccad69e8043",
