@@ -601,6 +601,14 @@ jobs:
                       return json.loads(body) if body else {}
               except urllib.error.HTTPError as error:
                   body = error.read().decode('utf-8')
+                  if method == 'PATCH' and error.code == 409:
+                      try:
+                          error_code = json.loads(body).get('error', {}).get('code')
+                      except (ValueError, AttributeError):
+                          error_code = ''
+                      if error_code == 'nameAlreadyExists':
+                          print('同名ファイルが存在するため移動を省略します。noteへの公開は完了しています。')
+                          return {'move_skipped': True}
                   raise RuntimeError(f'{method} {url} failed: {error.code} {body[:500]}')
 
           token_body = urllib.parse.urlencode({
@@ -633,5 +641,6 @@ jobs:
               token,
               {'parentReference': {'id': folder['id']}},
           )
-          print(f"✅ noteアップ済へ移動しました: {moved.get('name', file_id)}")
+          if not moved.get('move_skipped'):
+              print(f"✅ noteアップ済へ移動しました: {moved.get('name', file_id)}")
           PY
