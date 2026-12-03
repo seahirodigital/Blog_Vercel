@@ -1865,6 +1865,12 @@ def _click_final_post_button(page, dry_run: bool = False) -> str:
         print("   🧪 dry-run のため「投稿する」はクリックしません")
         return "dry_run"
 
+    def report_publish_error(response):
+        parsed = urlparse(response.url)
+        if parsed.hostname and (parsed.hostname == "note.com" or parsed.hostname.endswith(".note.com")) and response.status >= 400 and response.request.method in ("POST", "PUT", "PATCH"):
+            print(f"   ⚠️ note投稿応答: HTTP {response.status} {response.request.method} {parsed.path}")
+
+    page.on("response", report_publish_error)
     strategy = ""
     for attempt in range(2):
         try:
