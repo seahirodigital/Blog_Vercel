@@ -16176,7 +16176,7 @@
   },
   {
     "id": "5d93dc2c-19e6-4e5a-a957-8e4b7aff1321",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s96e8c8359bbd4e56a2be1bc8ad5ffa2d",
     "title": "HiKOKI(ハイコーキ) G3613DC レビュー比較まとめ",
     "name": "HiKOKI(ハイコーキ) G3613DC レビュー比較まとめ.md",
@@ -16186,8 +16186,8 @@
     "publishAt": "2026-12-03T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-03T08:16:43.134598+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-03T08:19:36.562285+00:00",
+    "publishedUrl": "https://editor.note.com/notes/n43ce30a2d2eb/publish/",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
