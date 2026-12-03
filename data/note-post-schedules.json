@@ -16158,7 +16158,7 @@
   },
   {
     "id": "923f7d52-3f4f-4c6c-8fcb-7f39a97ab620",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s8fe762741b44439c8611ac3e179ab119",
     "title": "TOSHIBA(東芝) 石窯ドーム 26L ER-D80A(W) スチームオーブン・レンジ レビュー比較まとめ",
     "name": "TOSHIBA(東芝) 石窯ドーム 26L ER-D80A(W) スチームオーブン・レンジ レビュー比較まとめ.md",
@@ -16168,8 +16168,8 @@
     "publishAt": "2026-12-03T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-03T08:16:43.134598+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-03T08:19:39.352441+00:00",
+    "publishedUrl": "https://editor.note.com/notes/n7f6b4ec42c00/publish/",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
