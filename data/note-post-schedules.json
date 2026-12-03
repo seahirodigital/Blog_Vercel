@@ -16285,7 +16285,7 @@
   },
   {
     "id": "740ae160-4489-4f49-94c9-fe448e362824",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s30554315d9b445d9a2d1cf6687e99e53",
     "title": "シャープ SJ-PD31K-W レビュー比較まとめ",
     "name": "シャープ SJ-PD31K-W レビュー比較まとめ.md",
@@ -16294,10 +16294,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T11:40:47.808089+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "e07269a7-d220-447e-a1be-fdb3d5e1dc07",
