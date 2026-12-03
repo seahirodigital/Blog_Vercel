@@ -16212,7 +16212,7 @@
   },
   {
     "id": "f2e919bb-8463-4488-bee5-ad2074c843e2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3a6941428fa1437096ac8dffa4ba7f93",
     "title": "シャープ プラズマクラスター イオン発生機 車載用 カップ型 最高濃度 NEXT(50000) 消臭 IG-MX15-B",
     "name": "シャープ プラズマクラスター イオン発生機 車載用 カップ型 最高濃度 NEXT(50000) 消臭 IG-MX15-B.md",
@@ -16221,10 +16221,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T09:40:36.176427+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "bd7c9139-d287-41d3-b31d-17cd7b9c0f3c",
