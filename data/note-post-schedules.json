@@ -16267,7 +16267,7 @@
   },
   {
     "id": "40eee908-c20e-4601-be9a-2b4c1bc5fde6",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sbf62e7cf3b4d4be5b44220a0cb9a4154",
     "title": "Amazon ブラックフライデー 売れ筋ランキング 2026",
     "name": "Amazon ブラックフライデー 売れ筋ランキング 2026.md",
@@ -16277,8 +16277,8 @@
     "publishAt": "2026-12-03T11:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
     "queuedAt": "2026-12-03T11:10:28.355053+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-03T11:49:32.624441+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n1418ab894a33?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
