@@ -16158,7 +16158,7 @@
   },
   {
     "id": "923f7d52-3f4f-4c6c-8fcb-7f39a97ab620",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8fe762741b44439c8611ac3e179ab119",
     "title": "TOSHIBA(東芝) 石窯ドーム 26L ER-D80A(W) スチームオーブン・レンジ レビュー比較まとめ",
     "name": "TOSHIBA(東芝) 石窯ドーム 26L ER-D80A(W) スチームオーブン・レンジ レビュー比較まとめ.md",
@@ -16167,14 +16167,16 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T08:16:43.134598+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "5d93dc2c-19e6-4e5a-a957-8e4b7aff1321",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s96e8c8359bbd4e56a2be1bc8ad5ffa2d",
     "title": "HiKOKI(ハイコーキ) G3613DC レビュー比較まとめ",
     "name": "HiKOKI(ハイコーキ) G3613DC レビュー比較まとめ.md",
@@ -16183,10 +16185,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-03T08:16:43.134598+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "b02a1fef-3a4a-495e-b048-19dc8efdce50",
