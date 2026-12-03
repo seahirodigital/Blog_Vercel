@@ -11621,7 +11621,7 @@
   },
   {
     "id": "e12b59e4-1e5f-4de3-97be-7a125d491d9d",
-    "status": "published",
+    "status": "error",
     "fileId": "FFCC26DEDBBA4E70!s1b111b6a4ef74b5fb2f9f55cc164ab56",
     "title": "アイリスオーヤマ 減煙 IHU-A10-B ホットプレート レビュー比較まとめ",
     "name": "アイリスオーヤマ 減煙 IHU-A10-B ホットプレート レビュー比較まとめ.md",
@@ -11631,11 +11631,12 @@
     "publishAt": "2026-11-27T21:30:00.000Z",
     "createdAt": "2026-11-20T06:28:38.055Z",
     "queuedAt": "2026-11-27T20:55:32.522393+00:00",
-    "publishedAt": "2026-12-03T10:04:58.383402+00:00",
-    "publishedUrl": "https://editor.note.com/notes/ne646f929434a/publish/",
-    "error": "",
+    "publishedAt": "",
+    "publishedUrl": "",
+    "error": "note公開設定画面から遷移せず公開未確認。既存下書きから再開が必要。",
     "queuedBy": "github-reservation-monitor",
-    "dispatchAttempts": 1
+    "dispatchAttempts": 1,
+    "editorUrl": "https://editor.note.com/notes/ne646f929434a/edit/"
   },
   {
     "id": "5d3be335-486f-492e-b9c9-cc8867754b92",
