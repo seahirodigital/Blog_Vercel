@@ -16231,7 +16231,7 @@
   },
   {
     "id": "f639e0ef-1984-46d8-b163-8d3dd077705d",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s35e3eb179151444480b263ff385e3ecc",
     "title": "Amazon ブラックフライデー オススメ商品 2026",
     "name": "Amazon ブラックフライデー オススメ商品 2026.md",
@@ -16241,8 +16241,8 @@
     "publishAt": "2026-12-03T10:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
     "queuedAt": "2026-12-03T10:41:48.914Z",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-03T11:41:47.372186+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n97e55113772e?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-direct",
     "dispatchAttempts": 1
