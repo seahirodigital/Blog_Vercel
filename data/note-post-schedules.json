@@ -16447,7 +16447,7 @@
   },
   {
     "id": "f7bc598f-c482-4d26-8b97-80a378095d03",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sb233a8a9ca4c4d7a99d706bbc33d911c",
     "title": "ANKER 675 USB-C (12-in-1, Monitor Stand, Wireless) ドッキングステーシ",
     "name": "ANKER 675 USB-C (12-in-1, Monitor Stand, Wireless) ドッキングステーシ.md",
@@ -16457,8 +16457,8 @@
     "publishAt": "2026-12-03T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
     "queuedAt": "2026-12-04T00:59:16.781656+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-04T01:02:45.742465+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n17329f90027b?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
