@@ -16628,7 +16628,7 @@
   },
   {
     "id": "6652dc62-a54e-4cef-b7a1-5134128ba6b7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5dc6c7b77d8840e7917e5600d42de487",
     "title": "Amazon ブラックフライデー タブレット 2026",
     "name": "Amazon ブラックフライデー タブレット 2026.md",
@@ -16637,10 +16637,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T01:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T02:11:31.958945+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "90918bc7-23b6-4827-9675-c76fa3c6c1e3",
