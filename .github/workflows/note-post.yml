@@ -500,7 +500,7 @@ jobs:
           import urllib.error
           import urllib.parse
           import urllib.request
-          from datetime import datetime, timezone
+          from datetime import datetime, timezone, timedelta
           from pathlib import Path
 
           token = os.environ.get('GH_PAT', '')
@@ -533,6 +533,7 @@ jobs:
                   item.update({'status': 'error', 'error': '投稿失敗。Actionsログを確認し、下書きがあれば既存下書きから再開してください。'})
                   if editor_url.startswith('https://editor.note.com/notes/'):
                       item['editorUrl'] = editor_url
+                      item['retryAfter'] = (datetime.now(timezone.utc) + timedelta(minutes=30)).isoformat()
               payload = {'message': 'Record note post outcome', 'sha': file_data['sha'], 'content': base64.b64encode((json.dumps(schedules, ensure_ascii=False, indent=2) + '\n').encode('utf-8')).decode('ascii')}
               req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers=headers, method='PUT')
               try:
