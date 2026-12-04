@@ -16465,7 +16465,7 @@
   },
   {
     "id": "cc5a4beb-e282-416b-983f-2372cea79963",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9a0963e229b84a3585afceeab8681e43",
     "title": "Sony INZONE BudsWF-G700N イヤホン レビュー比較まとめ",
     "name": "Sony INZONE BudsWF-G700N イヤホン レビュー比較まとめ.md",
@@ -16474,10 +16474,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T01:04:09.347648+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "c8d7fbf0-8e22-48ca-88fd-b90e9f5f67b9",
