@@ -16845,7 +16845,7 @@
   },
   {
     "id": "5c8ec0e9-d385-467f-8b14-7d4f39461b27",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s53213dd17ae04ae2bd4907f0eafa195b",
     "title": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 Max Plus +160W軽量両面ソーラーパネル",
     "name": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 Max Plus +160W軽量両面ソーラーパネル.md",
@@ -16854,10 +16854,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T07:40:17.501673+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ae6b3aaa-1b75-47a5-80c5-e1debc088b86",
