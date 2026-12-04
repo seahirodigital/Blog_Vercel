@@ -16525,7 +16525,7 @@
   },
   {
     "id": "501f7d31-c7e5-4c1e-9c4e-77b3ee4e017a",
-    "status": "error",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1a6f57e2e678477789649ae392009d2a",
     "title": "Amazon ブラックフライデー PS5ソフト 2026",
     "name": "Amazon ブラックフライデー PS5ソフト 2026.md",
@@ -16534,15 +16534,15 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T22:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "2026-12-04T01:12:06.550686+00:00",
+    "queuedAt": "2026-12-04T01:39:34.535912+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": "noteがHTTP 422を返し公開不可。時間をおいて既存下書きから再開が必要。",
+    "error": "",
     "queuedBy": "github-reservation-monitor",
-    "dispatchAttempts": 1,
+    "dispatchAttempts": 2,
     "editorUrl": "https://editor.note.com/notes/n5828b6ecc9a8/edit/",
     "retryAfter": "2026-12-04T01:35:51.401566+00:00",
-    "autoRetryCount": 0
+    "autoRetryCount": 1
   },
   {
     "id": "fc13c522-e8c5-4acd-9c92-617bfda86ada",
