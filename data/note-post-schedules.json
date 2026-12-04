@@ -16712,7 +16712,7 @@
   },
   {
     "id": "b866bb41-a72c-4230-b6e8-dd24275739a5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s32e933c0c52345bb82cf04f6d97ad37d",
     "title": "Amazon ブラックフライデー UGG 2026",
     "name": "Amazon ブラックフライデー UGG 2026.md",
@@ -16721,10 +16721,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T03:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T03:13:44.790014+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "dec84341-831a-4b5d-8d14-8f230896ff44",
