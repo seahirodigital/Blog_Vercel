@@ -17225,7 +17225,7 @@
   },
   {
     "id": "fae50427-971b-4acf-a2c3-9c23c022d1ed",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s786a89bd5b094449aa41d2a78d7a22dc",
     "title": "ECOVACS DEEBOT mini2 ロボット掃除機 水拭き両用 レビュー比較まとめ",
     "name": "ECOVACS DEEBOT mini2 ロボット掃除機 水拭き両用 レビュー比較まとめ.md",
@@ -17234,10 +17234,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T21:40:07.485326+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "707abe3b-5a5e-428e-9ed6-683e17bf900a",
