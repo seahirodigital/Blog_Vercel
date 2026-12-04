@@ -16501,7 +16501,7 @@
   },
   {
     "id": "2d2576e3-e03c-4a5e-a845-7665db7133f1",
-    "status": "queued",
+    "status": "error",
     "fileId": "FFCC26DEDBBA4E70!s9f51ae19fed041e7bd4ff0b9fb8fd3ce",
     "title": "ベンキュージャパン BenQ RD270Q プログラミングモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ RD270Q プログラミングモニター レビュー比較まとめ.md",
@@ -16513,9 +16513,10 @@
     "queuedAt": "2026-12-04T01:08:29.353903+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": "",
+    "error": "noteがHTTP 422を返し公開不可。時間をおいて既存下書きから再開が必要。",
     "queuedBy": "github-reservation-watchdog",
-    "dispatchAttempts": 1
+    "dispatchAttempts": 1,
+    "editorUrl": "https://editor.note.com/notes/nf0c7bed5e223/edit/"
   },
   {
     "id": "501f7d31-c7e5-4c1e-9c4e-77b3ee4e017a",
