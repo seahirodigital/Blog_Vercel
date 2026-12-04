@@ -17263,7 +17263,7 @@
   },
   {
     "id": "432e6cdc-7f09-4472-ab61-b3425199dffc",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s22b5ae33c9e64653b89a6e4491682874",
     "title": "HiKOKI H41SE レビュー比較まとめ",
     "name": "HiKOKI H41SE レビュー比較まとめ.md",
@@ -17272,10 +17272,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T22:40:41.916984+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ae05613b-1663-4727-93fc-9d7be5006836",
