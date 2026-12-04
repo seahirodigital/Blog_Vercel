@@ -17111,7 +17111,7 @@
   },
   {
     "id": "61630988-c50b-4956-91ce-4d8b54b4c626",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s61ec1358a4be4e35bb6c0eff446c819b",
     "title": "EF ECOFLOW EcoFlow DELTA 3 Max ポータブル電源 ( ）+ レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow DELTA 3 Max ポータブル電源 ( ）+ レビュー比較まとめ.md",
@@ -17120,10 +17120,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T14:40:12.209181+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f7bd401a-8d12-4b30-9d8d-5641b8f102b5",
