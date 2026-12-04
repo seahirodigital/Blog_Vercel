@@ -147,7 +147,7 @@ def should_claim(
 ) -> bool:
     publish_at = parse_publish_at(item)
 
-    if item.get("status") == "error" and item.get("editorUrl") and int(item.get("autoRetryCount") or 0) < 3:
+    if item.get("status") == "error" and item.get("editorUrl"):
         try:
             retry_at = datetime.fromisoformat(str(item.get("retryAfter") or "").replace("Z", "+00:00"))
             if retry_at.tzinfo is None:
@@ -323,18 +323,6 @@ def run_once_from_env() -> int:
 
     schedules, _ = load_schedules(repo, token)
     now = datetime.now(timezone.utc)
-    for item in schedules:
-        if item.get("status") != "error" or not item.get("editorUrl") or int(item.get("autoRetryCount") or 0) >= 3:
-            continue
-        try:
-            retry_at = datetime.fromisoformat(str(item.get("retryAfter") or "").replace("Z", "+00:00"))
-            if retry_at.tzinfo is None:
-                retry_at = retry_at.replace(tzinfo=timezone.utc)
-            if now < retry_at:
-                log(f"note投稿エラーのため再試行待機中: {retry_at.isoformat()}")
-                return 0
-        except (ValueError, TypeError):
-            continue
     active_count = 0
     for item in schedules:
         if item.get("status") != "queued" or item.get("publishedAt"):
@@ -404,6 +392,16 @@ def count_pending_before_deadline(repo: str, token: str, deadline: datetime, lat
 
     for item in schedules:
         if item.get("publishedAt"):
+            continue
+        if item.get("status") == "error" and item.get("editorUrl"):
+            try:
+                retry_at = datetime.fromisoformat(str(item.get("retryAfter") or "").replace("Z", "+00:00"))
+                if retry_at.tzinfo is None:
+                    retry_at = retry_at.replace(tzinfo=timezone.utc)
+                if retry_at <= deadline:
+                    pending += 1
+            except (ValueError, TypeError):
+                pass
             continue
         if item.get("status") not in {"scheduled", "queued"}:
             continue
