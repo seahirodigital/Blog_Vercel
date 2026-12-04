@@ -16483,7 +16483,7 @@
   },
   {
     "id": "c8d7fbf0-8e22-48ca-88fd-b90e9f5f67b9",
-    "status": "error",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc50d2ee20a2d495f8de90b936ebd51e8",
     "title": "Amazon ブラックフライデー Pixel watch 2026",
     "name": "Amazon ブラックフライデー Pixel watch 2026.md",
@@ -16492,15 +16492,15 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T21:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "2026-12-04T01:36:26.903241+00:00",
+    "queuedAt": "2026-12-04T01:44:48.001791+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": "投稿失敗。Actionsログを確認し、下書きがあれば既存下書きから再開してください。",
+    "error": "",
     "queuedBy": "github-reservation-monitor",
-    "dispatchAttempts": 2,
+    "dispatchAttempts": 3,
     "editorUrl": "https://editor.note.com/notes/nd9cdb7b141a8/edit/",
     "retryAfter": "2026-12-04T01:44:00.561011+00:00",
-    "autoRetryCount": 1
+    "autoRetryCount": 2
   },
   {
     "id": "2d2576e3-e03c-4a5e-a845-7665db7133f1",
