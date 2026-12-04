@@ -495,6 +495,7 @@ jobs:
           import base64
           import json
           import os
+          import time
           import urllib.error
           import urllib.parse
           import urllib.request
@@ -536,34 +537,43 @@ jobs:
                   body = error.read().decode('utf-8')
                   if accept_404 and error.code == 404:
                       return 404, {}
+                  if method == 'PUT' and error.code == 409:
+                      return 409, {}
                   raise RuntimeError(f'{method} {url} failed: {error.code} {body[:300]}')
 
-          status, file_data = request_json('GET', schedule_url, accept_404=True)
-          if status != 200:
-              raise SystemExit(0)
-          schedules = json.loads(base64.b64decode((file_data.get('content') or '').replace('\n', '')).decode('utf-8') or '[]')
-          if not isinstance(schedules, list):
-              schedules = []
-          now = datetime.now(timezone.utc).isoformat()
-          for item in schedules:
-              if isinstance(item, dict) and item.get('id') == schedule_id:
-                  item['status'] = 'published'
-                  item['publishedAt'] = now
-                  item['publishedUrl'] = result.get('published_url') or result.get('url') or ''
-                  item['error'] = ''
+          for attempt in range(8):
+              status, file_data = request_json('GET', schedule_url, accept_404=True)
+              if status != 200:
+                  raise SystemExit(0)
+              schedules = json.loads(base64.b64decode((file_data.get('content') or '').replace('\n', '')).decode('utf-8') or '[]')
+              if not isinstance(schedules, list):
+                  schedules = []
+              now = datetime.now(timezone.utc).isoformat()
+              for item in schedules:
+                  if isinstance(item, dict) and item.get('id') == schedule_id:
+                      item['status'] = 'published'
+                      item['publishedAt'] = now
+                      item['publishedUrl'] = result.get('published_url') or result.get('url') or ''
+                      item['error'] = ''
 
-          request_json(
-              'PUT',
-              schedule_url,
-              {
-                  'message': 'Update note post schedule status',
-                  'sha': file_data.get('sha') or '',
-                  'content': base64.b64encode(
-                      (json.dumps(schedules, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
-                  ).decode('ascii'),
-              },
-          )
-          print(f'予約状態をpublishedへ更新しました: {schedule_id}')
+              save_status, _ = request_json(
+                  'PUT',
+                  schedule_url,
+                  {
+                      'message': 'Update note post schedule status',
+                      'sha': file_data.get('sha') or '',
+                      'content': base64.b64encode(
+                          (json.dumps(schedules, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+                      ).decode('ascii'),
+                  },
+              )
+              if save_status != 409:
+                  print(f'予約状態をpublishedへ更新しました: {schedule_id}')
+                  break
+              print(f'予約一覧の更新が競合したため再試行します: {attempt + 1}/8')
+              time.sleep(2 * (attempt + 1))
+          else:
+              raise RuntimeError('予約一覧の更新競合を解消できませんでした')
           PY
 
       - name: 公開完了後に記事をnoteアップ済へ移動
