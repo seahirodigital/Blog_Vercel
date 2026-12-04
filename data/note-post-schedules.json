@@ -16978,7 +16978,7 @@
   },
   {
     "id": "c8cd1ad9-263f-42e1-9f26-570e887b8056",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scd9275061b5f416a820af931634b937d",
     "title": "Amazon ブラックフライデー Xiaomi タブレット 2026",
     "name": "Amazon ブラックフライデー Xiaomi タブレット 2026.md",
@@ -16987,10 +16987,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T11:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T11:10:47.647937+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "025e6378-8623-40be-a18c-744199f26491",
