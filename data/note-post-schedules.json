@@ -16649,7 +16649,7 @@
   },
   {
     "id": "90918bc7-23b6-4827-9675-c76fa3c6c1e3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s20dae15bc7e64c8eac8ed2ee0cf89b76",
     "title": "アイリスオーヤマ スキマックス IUSN-S8C-B レビュー比較まとめ",
     "name": "アイリスオーヤマ スキマックス IUSN-S8C-B レビュー比較まとめ.md",
@@ -16658,10 +16658,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T02:15:37.079722+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fe989027-8205-4250-a919-d3f40099c1ea",
