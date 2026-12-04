@@ -3665,6 +3665,12 @@ def post_draft_to_note(
 
     result["success"] = True
     result["url"] = draft.get("url", "")
+    if publish and os.getenv("SCHEDULE_ID") and result["url"]:
+        # 本文保存後に例外が起きても同じ下書きから再開できるよう先に記録する。
+        Path("/tmp/note_post_result.json").write_text(
+            json.dumps({"success": False, "url": result["url"]}, ensure_ascii=False),
+            encoding="utf-8",
+        )
 
     # Phase 3: セッション更新
     print("\n── Phase 3: セッション更新 ──")
