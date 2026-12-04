@@ -16750,7 +16750,7 @@
   },
   {
     "id": "c93be0ec-1eb3-48a5-90f1-93a7f558d31b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb77f6017204740a3afcf5de5ce91da15",
     "title": "Amazon ブラックフライデー PS5 本体 2026",
     "name": "Amazon ブラックフライデー PS5 本体 2026.md",
@@ -16759,10 +16759,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T04:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T04:10:28.173899+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ef0da898-5169-4900-884f-bf01aa0583b4",
