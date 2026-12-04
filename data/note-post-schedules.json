@@ -17244,7 +17244,7 @@
   },
   {
     "id": "707abe3b-5a5e-428e-9ed6-683e17bf900a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s946b1da367f94b37955193abc8d103de",
     "title": "Amazon ブラックフライデー 最終日 安くなる 2026",
     "name": "Amazon ブラックフライデー 最終日 安くなる 2026.md",
@@ -17253,10 +17253,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T22:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T22:10:18.754045+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "432e6cdc-7f09-4472-ab61-b3425199dffc",
