@@ -17092,7 +17092,7 @@
   },
   {
     "id": "48551d18-5557-4853-ab9d-bcf6ec6d0021",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s86250a4e9a1b4c3bb2c821d9be094a23",
     "title": "Amazon ブラックフライデー iPad air 13インチ 2026",
     "name": "Amazon ブラックフライデー iPad air 13インチ 2026.md",
@@ -17101,10 +17101,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T14:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T14:10:39.763721+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "61630988-c50b-4956-91ce-4d8b54b4c626",
