@@ -16429,7 +16429,7 @@
   },
   {
     "id": "79b295f3-bb2a-4452-b765-f744da38303e",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!s0ca19732c77e4797a8c8dacd5ee324cb",
     "title": "Amazon ブラックフライデー Lenovo 2026",
     "name": "Amazon ブラックフライデー Lenovo 2026.md",
@@ -16439,8 +16439,8 @@
     "publishAt": "2026-12-03T16:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
     "queuedAt": "2026-12-04T00:58:13.672007+00:00",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-04T01:02:56.391226+00:00",
+    "publishedUrl": "https://note.com/startupm/n/n4a8cacdde175?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1
