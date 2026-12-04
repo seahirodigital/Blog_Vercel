@@ -147,6 +147,15 @@ def should_claim(
 ) -> bool:
     publish_at = parse_publish_at(item)
 
+    if item.get("status") == "error" and item.get("editorUrl") and int(item.get("autoRetryCount") or 0) < 3:
+        try:
+            retry_at = datetime.fromisoformat(str(item.get("retryAfter") or "").replace("Z", "+00:00"))
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=timezone.utc)
+            return now >= retry_at
+        except (ValueError, TypeError):
+            return False
+
     if item.get("status") == "scheduled":
         if publish_at is None:
             return True
@@ -223,6 +232,7 @@ def claim_due_schedules(
                 "queuedAt": now_iso,
                 "queuedBy": source,
                 "dispatchAttempts": int(item.get("dispatchAttempts") or 0) + 1,
+                "autoRetryCount": int(item.get("autoRetryCount") or 0) + (1 if item.get("status") == "error" else 0),
                 "error": "",
             }
             claimed.append(claimed_item)
@@ -253,6 +263,10 @@ def dispatch_note_post(repo: str, token: str, item: dict[str, Any]) -> tuple[boo
         "schedule_id": str(item.get("id") or ""),
         "article_title": str(item.get("title") or item.get("name") or ""),
     }
+    editor_url = str(item.get("editorUrl") or "")
+    if editor_url.startswith("https://editor.note.com/notes/"):
+        inputs["editor_url"] = editor_url
+        inputs["no_top_image"] = "true"
     try:
         request_json(
             "POST",
@@ -309,6 +323,18 @@ def run_once_from_env() -> int:
 
     schedules, _ = load_schedules(repo, token)
     now = datetime.now(timezone.utc)
+    for item in schedules:
+        if item.get("status") != "error" or not item.get("editorUrl") or int(item.get("autoRetryCount") or 0) >= 3:
+            continue
+        try:
+            retry_at = datetime.fromisoformat(str(item.get("retryAfter") or "").replace("Z", "+00:00"))
+            if retry_at.tzinfo is None:
+                retry_at = retry_at.replace(tzinfo=timezone.utc)
+            if now < retry_at:
+                log(f"note投稿エラーのため再試行待機中: {retry_at.isoformat()}")
+                return 0
+        except (ValueError, TypeError):
+            continue
     active_count = 0
     for item in schedules:
         if item.get("status") != "queued" or item.get("publishedAt"):
