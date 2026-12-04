@@ -24,8 +24,8 @@ jobs:
           REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
-          running=$(gh api "repos/${REPOSITORY}/actions/workflows/note-post-reservations.yml/runs?status=in_progress&per_page=1" --jq .total_count)
-          queued=$(gh api "repos/${REPOSITORY}/actions/workflows/note-post-reservations.yml/runs?status=queued&per_page=1" --jq .total_count)
+          running=$(gh api "repos/${REPOSITORY}/actions/workflows/note-post-reservations.yml/runs?status=in_progress&per_page=100" --jq '.workflow_runs | length')
+          queued=$(gh api "repos/${REPOSITORY}/actions/workflows/note-post-reservations.yml/runs?status=queued&per_page=100" --jq '.workflow_runs | length')
           if [ "$running" -gt 0 ] || [ "$queued" -gt 0 ]; then
             echo "予約監視は実行中または待機中です"
           else
