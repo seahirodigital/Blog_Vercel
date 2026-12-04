@@ -16411,7 +16411,7 @@
   },
   {
     "id": "17c22543-7331-45ca-b9fb-f2d65231cb7d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s131c3d9a50214942be57441d2de8245e",
     "title": "Amazon ブラックフライデー PS5 ssd 2026",
     "name": "Amazon ブラックフライデー PS5 ssd 2026.md",
@@ -16420,10 +16420,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T15:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T00:57:10.487510+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "79b295f3-bb2a-4452-b765-f744da38303e",
