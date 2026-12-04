@@ -16375,7 +16375,7 @@
   },
   {
     "id": "765bf383-c7b2-4cb3-9d08-885ec1f8e98e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s55d94f1aadb446e3a2cf9b4174c54a0d",
     "title": "Amazon ブラックフライデー 2026 目玉商品│目玉商品の探し方とお得な買い方まとめ",
     "name": "Amazon ブラックフライデー 2026 目玉商品.md",
@@ -16384,10 +16384,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T14:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T00:55:05.128459+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "be1c1150-b375-4153-b986-ec6b3db1370f",
