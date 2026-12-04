@@ -17130,7 +17130,7 @@
   },
   {
     "id": "f7bd401a-8d12-4b30-9d8d-5641b8f102b5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd425b29fdc224c05bb4227c3a1f6d594",
     "title": "Amazon ブラックフライデー 4000ポイント 2026",
     "name": "Amazon ブラックフライデー 4000ポイント 2026.md",
@@ -17139,10 +17139,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T15:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T15:10:45.222604+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7f88c61d-de66-4e8b-8539-18dc43049303",
