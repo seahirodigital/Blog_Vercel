@@ -16577,7 +16577,7 @@
   },
   {
     "id": "7b815875-b5c0-4b07-9058-251b4fda3b2e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sde3a8ee57af745f19dd897893790d3f9",
     "title": "東芝 GR-Y600FH(EW) レビュー比較まとめ",
     "name": "東芝 GR-Y600FH(EW) レビュー比較まとめ.md",
@@ -16586,10 +16586,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T01:19:36.775945+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1
   },
   {
     "id": "207d40ea-62d3-4e8d-9880-f643f0afecb8",
