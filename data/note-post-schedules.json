@@ -17282,7 +17282,7 @@
   },
   {
     "id": "ae05613b-1663-4727-93fc-9d7be5006836",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s03f10594db004171b1f91b0f18268f9d",
     "title": "Amazon ブラックフライデー PS5 コントローラー 2026",
     "name": "Amazon ブラックフライデー PS5 コントローラー 2026.md",
@@ -17291,10 +17291,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T23:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T23:10:02.997328+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5a26901e-111f-474d-ac29-7644cff15b6f",
