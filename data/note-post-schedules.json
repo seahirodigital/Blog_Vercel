@@ -16672,7 +16672,7 @@
   },
   {
     "id": "fe989027-8205-4250-a919-d3f40099c1ea",
-    "status": "queued",
+    "status": "error",
     "fileId": "FFCC26DEDBBA4E70!sfe819ad20d69436199e84f563d0cbe0d",
     "title": "Amazon ブラックフライデー 絵本 2026",
     "name": "Amazon ブラックフライデー 絵本 2026.md",
@@ -16684,10 +16684,12 @@
     "queuedAt": "2026-12-04T02:16:39.992307+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": "",
+    "error": "投稿失敗。Actionsログを確認し、下書きがあれば既存下書きから再開してください。",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1,
-    "autoRetryCount": 0
+    "autoRetryCount": 0,
+    "editorUrl": "https://editor.note.com/notes/n03080f83c904/edit/",
+    "retryAfter": "2026-12-04T03:06:44.238335+00:00"
   },
   {
     "id": "e3be5f90-652d-4546-8543-1e091b2acf51",
