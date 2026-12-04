@@ -16864,7 +16864,7 @@
   },
   {
     "id": "ae6b3aaa-1b75-47a5-80c5-e1debc088b86",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6711a2e336fa4cb383ec0651294e6c55",
     "title": "Amazon ブラックフライデー iPad 価格 2026",
     "name": "Amazon ブラックフライデー iPad 価格 2026.md",
@@ -16873,10 +16873,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T08:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T08:10:56.401068+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "278a3e93-4ea8-4ca1-93a0-f8132f2b2b6c",
