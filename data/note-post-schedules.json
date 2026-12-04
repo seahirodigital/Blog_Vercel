@@ -16902,7 +16902,7 @@
   },
   {
     "id": "ea22bdda-190a-460c-8f44-e74996befbf9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdb5fcbaa47f749328fc2843b5df60201",
     "title": "Amazon ブラックフライデー 4k モニター 2026",
     "name": "Amazon ブラックフライデー 4k モニター 2026.md",
@@ -16911,10 +16911,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T09:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T09:10:14.097306+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "38ee3945-177c-4213-95bf-906986b52687",
