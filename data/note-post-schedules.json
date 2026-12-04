@@ -17035,7 +17035,7 @@
   },
   {
     "id": "3934b99a-003c-4e5a-adaa-31a2efefed58",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7824bfeb62dc4284b8061b344a2277d1",
     "title": "Elgato 4K X レビュー比較まとめ",
     "name": "Elgato 4K X レビュー比較まとめ.md",
@@ -17044,10 +17044,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T12:40:44.524021+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5bcd9d05-3014-486c-9db4-d6829f1fb545",
