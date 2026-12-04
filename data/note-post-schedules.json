@@ -17073,7 +17073,7 @@
   },
   {
     "id": "bdd4f2c2-7db3-4533-b121-f5082c2c648c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s889a3d3f793b48eea4994e242d99d101",
     "title": "パナソニック 65V型 FireTV搭載 TV-65A90B テレビ レビュー比較まとめ",
     "name": "パナソニック 65V型 FireTV搭載 TV-65A90B テレビ レビュー比較まとめ.md",
@@ -17082,10 +17082,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T13:40:06.316194+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "48551d18-5557-4853-ab9d-bcf6ec6d0021",
