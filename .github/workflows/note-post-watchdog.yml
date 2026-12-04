@@ -1,4 +1,4 @@
-name: Note 予約監視の再起動確認
+name: Note 予約監視の補助セッション
 
 on:
   workflow_dispatch:
@@ -14,21 +14,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check-monitor:
+  monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 340
     steps:
-      - name: 予約監視が動いていなければ起動
+      - name: リポジトリをチェックアウト
+        uses: actions/checkout@v4
+      - name: 予約一覧を監視して投稿を起動
         env:
-          GH_TOKEN: ${{ github.token }}
-          REPOSITORY: ${{ github.repository }}
-        run: |
-          set -euo pipefail
-          running=$(gh api "repos/${REPOSITORY}/actions/workflows/note-post-reservations.yml/runs?status=in_progress&per_page=100" --jq '.workflow_runs | length')
-          queued=$(gh api "repos/${REPOSITORY}/actions/workflows/note-post-reservations.yml/runs?status=queued&per_page=100" --jq '.workflow_runs | length')
-          if [ "$running" -gt 0 ] || [ "$queued" -gt 0 ]; then
-            echo "予約監視は実行中または待機中です"
-          else
-            echo "予約監視が停止しているため起動します"
-            gh workflow run note-post-reservations.yml --repo "$REPOSITORY" --ref main
-          fi
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ github.token }}
+          NOTE_POST_SCHEDULE_SOURCE: github-reservation-watchdog
+          NOTE_POST_QUEUE_STALE_MINUTES: "90"
+          NOTE_POST_PRESTART_WINDOW_MINUTES: "35"
+          NOTE_POST_LATE_GRACE_MINUTES: "720"
+          NOTE_POST_MONITOR_MODE: "true"
+          NOTE_POST_MONITOR_DURATION_MINUTES: "330"
+          NOTE_POST_MONITOR_POLL_SECONDS: "60"
+        run: python .github/scripts/note_post_schedule_dispatch.py
