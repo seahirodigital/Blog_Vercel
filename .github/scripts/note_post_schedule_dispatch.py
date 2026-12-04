@@ -307,14 +307,22 @@ def run_once_from_env() -> int:
         f"checkedAt={checked_at}"
     )
 
-    _, active_runs = request_json(
-        "GET",
-        f"{api_base(repo)}/actions/workflows/{WORKFLOW_FILE}/runs?status=in_progress&per_page=100",
-        token,
-    )
-    active_count = sum(1 for run in active_runs.get("workflow_runs", []) if run.get("status") == "in_progress")
+    schedules, _ = load_schedules(repo, token)
+    now = datetime.now(timezone.utc)
+    active_count = 0
+    for item in schedules:
+        if item.get("status") != "queued" or item.get("publishedAt"):
+            continue
+        try:
+            queued_at = datetime.fromisoformat(str(item.get("queuedAt") or "").replace("Z", "+00:00"))
+            if queued_at.tzinfo is None:
+                queued_at = queued_at.replace(tzinfo=timezone.utc)
+            if 0 <= (now - queued_at).total_seconds() < queue_stale_minutes * 60:
+                active_count += 1
+        except (ValueError, TypeError):
+            continue
     if active_count >= 2:
-        log(f"投稿ジョブが{active_count}件実行中のため、次の監視サイクルで再確認します。")
+        log(f"予約処理が{active_count}件進行中のため、次の監視サイクルで再確認します。")
         return 0
 
     claimed, checked = claim_due_schedules(
