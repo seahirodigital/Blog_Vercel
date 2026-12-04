@@ -16883,7 +16883,7 @@
   },
   {
     "id": "278a3e93-4ea8-4ca1-93a0-f8132f2b2b6c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s15afe23d9b1f431f8c3fa1cb27b4f06e",
     "title": "パナソニック MC-SR42K-A 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-SR42K-A 掃除機 レビュー比較まとめ.md",
@@ -16892,10 +16892,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T08:40:35.562869+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ea22bdda-190a-460c-8f44-e74996befbf9",
