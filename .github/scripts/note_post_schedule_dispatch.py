@@ -203,6 +203,11 @@ def claim_due_schedules(
                 next_schedules.append(item)
                 continue
 
+            # 遅延分が集中した場合も同時起動を抑え、次の監視サイクルで順次処理する。
+            if claimed:
+                next_schedules.append(item)
+                continue
+
             changed = True
             if not item.get("fileId") or not item.get("id"):
                 next_schedules.append({
