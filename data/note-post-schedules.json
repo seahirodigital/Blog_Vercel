@@ -16921,7 +16921,7 @@
   },
   {
     "id": "38ee3945-177c-4213-95bf-906986b52687",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1053fad978174733b6fe64fe38c89a73",
     "title": "Dyson WashG1™ (WR01 AM) スティッククリーナー レビュー比較まとめ",
     "name": "Dyson WashG1™ (WR01 AM) スティッククリーナー レビュー比較まとめ.md",
@@ -16930,10 +16930,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T09:40:53.764004+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "73bb3531-2982-4ca5-97c4-bde1a111268a",
