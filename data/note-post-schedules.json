@@ -16519,7 +16519,7 @@
   },
   {
     "id": "501f7d31-c7e5-4c1e-9c4e-77b3ee4e017a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1a6f57e2e678477789649ae392009d2a",
     "title": "Amazon ブラックフライデー PS5ソフト 2026",
     "name": "Amazon ブラックフライデー PS5ソフト 2026.md",
@@ -16528,10 +16528,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T22:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T01:12:06.550686+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "fc13c522-e8c5-4acd-9c92-617bfda86ada",
