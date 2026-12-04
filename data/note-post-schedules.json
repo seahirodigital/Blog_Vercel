@@ -17149,7 +17149,7 @@
   },
   {
     "id": "7f88c61d-de66-4e8b-8539-18dc43049303",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5094f2ecffc9459f84861c735f7b54d3",
     "title": "Amazon ブラックフライデー 最大割引 2026",
     "name": "Amazon ブラックフライデー 最大割引 2026.md",
@@ -17158,10 +17158,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T16:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T16:10:15.562021+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "68997255-ec64-4dcc-8841-fc65305f6897",
