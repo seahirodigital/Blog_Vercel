@@ -16788,7 +16788,7 @@
   },
   {
     "id": "a981974d-a66e-498a-9ac6-aa3ba1e9a6ee",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scd61de9f1b0c455aae2c2cb9c57ec4c3",
     "title": "Amazon ブラックフライデー 化粧品 2026",
     "name": "Amazon ブラックフライデー 化粧品 2026.md",
@@ -16797,10 +16797,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T06:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T06:10:58.657427+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1e70f7c7-16a8-4111-a49c-83808e7904f2",
