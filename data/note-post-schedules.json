@@ -16504,7 +16504,7 @@
   },
   {
     "id": "2d2576e3-e03c-4a5e-a845-7665db7133f1",
-    "status": "queued",
+    "status": "error",
     "fileId": "FFCC26DEDBBA4E70!s9f51ae19fed041e7bd4ff0b9fb8fd3ce",
     "title": "ベンキュージャパン BenQ RD270Q プログラミングモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ RD270Q プログラミングモニター レビュー比較まとめ.md",
@@ -16516,11 +16516,11 @@
     "queuedAt": "2026-12-04T01:46:51.646922+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": "",
+    "error": "投稿失敗。Actionsログを確認し、下書きがあれば既存下書きから再開してください。",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 3,
     "editorUrl": "https://editor.note.com/notes/nf0c7bed5e223/edit/",
-    "retryAfter": "2026-12-04T01:44:37.687168+00:00",
+    "retryAfter": "2026-12-04T01:53:30.914315+00:00",
     "autoRetryCount": 2
   },
   {
