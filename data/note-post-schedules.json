@@ -16997,7 +16997,7 @@
   },
   {
     "id": "025e6378-8623-40be-a18c-744199f26491",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s22eaf908e865430d80a085b2bc22f1cd",
     "title": "Braun シリーズ9 PRO+ 電動 髭剃り メンズ 9555cc レビュー比較まとめ",
     "name": "Braun シリーズ9 PRO+ 電動 髭剃り メンズ 9555cc レビュー比較まとめ.md",
@@ -17006,10 +17006,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T11:40:26.719325+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "11d8b501-9e30-41d9-8299-df560f5f24f5",
