@@ -307,6 +307,16 @@ def run_once_from_env() -> int:
         f"checkedAt={checked_at}"
     )
 
+    _, active_runs = request_json(
+        "GET",
+        f"{api_base(repo)}/actions/workflows/{WORKFLOW_FILE}/runs?status=in_progress&per_page=1",
+        token,
+    )
+    active_count = int(active_runs.get("total_count") or 0)
+    if active_count >= 2:
+        log(f"投稿ジョブが{active_count}件実行中のため、次の監視サイクルで再確認します。")
+        return 0
+
     claimed, checked = claim_due_schedules(
         repo,
         token,
