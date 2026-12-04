@@ -16559,7 +16559,7 @@
   },
   {
     "id": "24e64b9c-c4fc-46b9-a53c-4dcd4120702c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8e6fe3085b414dc4baf72208074af855",
     "title": "Amazon ブラックフライデー ニューバランス 996 2026",
     "name": "Amazon ブラックフライデー ニューバランス 996 2026.md",
@@ -16568,10 +16568,12 @@
     "noTopImage": false,
     "publishAt": "2026-12-03T23:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T01:19:17.066161+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1
   },
   {
     "id": "7b815875-b5c0-4b07-9058-251b4fda3b2e",
