@@ -16499,7 +16499,7 @@
     "queuedBy": "github-reservation-watchdog",
     "dispatchAttempts": 1,
     "editorUrl": "https://editor.note.com/notes/nd9cdb7b141a8/edit/",
-    "retryAfter": "2026-12-04T01:50:55.912558+00:00",
+    "retryAfter": "2026-12-04T01:35:51.401566+00:00",
     "autoRetryCount": 0
   },
   {
@@ -16520,7 +16520,7 @@
     "queuedBy": "github-reservation-watchdog",
     "dispatchAttempts": 1,
     "editorUrl": "https://editor.note.com/notes/nf0c7bed5e223/edit/",
-    "retryAfter": "2026-12-04T01:50:55.912558+00:00",
+    "retryAfter": "2026-12-04T01:35:51.401566+00:00",
     "autoRetryCount": 0
   },
   {
@@ -16541,7 +16541,7 @@
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1,
     "editorUrl": "https://editor.note.com/notes/n5828b6ecc9a8/edit/",
-    "retryAfter": "2026-12-04T01:50:55.912558+00:00",
+    "retryAfter": "2026-12-04T01:35:51.401566+00:00",
     "autoRetryCount": 0
   },
   {
@@ -16562,7 +16562,7 @@
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1,
     "editorUrl": "https://editor.note.com/notes/nf553cb3ce181/edit/",
-    "retryAfter": "2026-12-04T01:50:55.912558+00:00",
+    "retryAfter": "2026-12-04T01:35:51.401566+00:00",
     "autoRetryCount": 0
   },
   {
@@ -16582,7 +16582,8 @@
     "error": "投稿失敗。Actionsログを確認し、下書きがあれば既存下書きから再開してください。",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 1,
-    "editorUrl": "https://editor.note.com/notes/n4cbc1fb974c6/edit/"
+    "editorUrl": "https://editor.note.com/notes/n4cbc1fb974c6/edit/",
+    "retryAfter": "2026-12-04T01:35:51.401566+00:00"
   },
   {
     "id": "7b815875-b5c0-4b07-9058-251b4fda3b2e",
@@ -16601,7 +16602,8 @@
     "error": "投稿失敗。Actionsログを確認し、下書きがあれば既存下書きから再開してください。",
     "queuedBy": "github-reservation-watchdog",
     "dispatchAttempts": 1,
-    "editorUrl": "https://editor.note.com/notes/nf9c4d0a36bb6/edit/"
+    "editorUrl": "https://editor.note.com/notes/nf9c4d0a36bb6/edit/",
+    "retryAfter": "2026-12-04T01:35:51.401566+00:00"
   },
   {
     "id": "207d40ea-62d3-4e8d-9880-f643f0afecb8",
