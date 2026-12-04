@@ -16691,7 +16691,7 @@
   },
   {
     "id": "e3be5f90-652d-4546-8543-1e091b2acf51",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s576ad350cfb94885b7a70bf6b658274d",
     "title": "Dyson(ダイソン) Dyson Micro Plus (SV33 FF PL) スティック ハンディクリーナー レビ",
     "name": "Dyson(ダイソン) Dyson Micro Plus (SV33 FF PL) スティック ハンディクリーナー レビ.md",
@@ -16700,10 +16700,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T02:59:24.099822+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b866bb41-a72c-4230-b6e8-dd24275739a5",
