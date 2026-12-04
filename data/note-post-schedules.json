@@ -17301,7 +17301,7 @@
   },
   {
     "id": "5a26901e-111f-474d-ac29-7644cff15b6f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2492ab4f721949948169ea2f33cfe2c1",
     "title": "アイリスオーヤマ 軽量 サイクロン式 スタンダードシリーズ【壁際のゴミも取り逃さない】【 】 コードレス掃除機 レビュー",
     "name": "アイリスオーヤマ 軽量 サイクロン式 スタンダードシリーズ【壁際のゴミも取り逃さない】【 】 コードレス掃除機 レビュー.md",
@@ -17310,10 +17310,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T23:40:25.081603+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7eb47ebf-1d48-48e5-927e-c45d708c9b74",
