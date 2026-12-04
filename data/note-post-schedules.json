@@ -16609,7 +16609,7 @@
   },
   {
     "id": "207d40ea-62d3-4e8d-9880-f643f0afecb8",
-    "status": "queued",
+    "status": "error",
     "fileId": "FFCC26DEDBBA4E70!s53150159b9c84bd28e4e4c44ebe8d0f8",
     "title": "Amazon ブラックフライデー 対象商品 2026",
     "name": "Amazon ブラックフライデー 対象商品 2026.md",
@@ -16621,12 +16621,12 @@
     "queuedAt": "2026-12-04T02:55:16.793721+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": "",
+    "error": "投稿失敗。Actionsログを確認し、下書きがあれば既存下書きから再開してください。",
     "queuedBy": "github-reservation-monitor",
     "dispatchAttempts": 4,
     "autoRetryCount": 3,
     "editorUrl": "https://editor.note.com/notes/na20b79768e10/edit/",
-    "retryAfter": "2026-12-04T02:54:33.042918+00:00"
+    "retryAfter": "2026-12-04T03:01:57.050103+00:00"
   },
   {
     "id": "6652dc62-a54e-4cef-b7a1-5134128ba6b7",
