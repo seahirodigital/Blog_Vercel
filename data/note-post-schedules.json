@@ -16731,7 +16731,7 @@
   },
   {
     "id": "dec84341-831a-4b5d-8d14-8f230896ff44",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6253ff9bb32243bb9537b16997b235e5",
     "title": "HiKOKI C3606DRB レビュー比較まとめ",
     "name": "HiKOKI C3606DRB レビュー比較まとめ.md",
@@ -16740,10 +16740,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T03:40:05.068155+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c93be0ec-1eb3-48a5-90f1-93a7f558d31b",
