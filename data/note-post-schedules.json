@@ -16826,7 +16826,7 @@
   },
   {
     "id": "51a458ab-2753-47c4-b7b0-b0512ca9afd3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd0bb9889e23c408f91de57d709addca2",
     "title": "Amazon ブラックフライデー 3dプリンター 2026│3Dプリンターの選び方まとめ",
     "name": "Amazon ブラックフライデー 3dプリンター 2026.md",
@@ -16835,10 +16835,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T07:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T07:19:48.261489+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5c8ec0e9-d385-467f-8b14-7d4f39461b27",
