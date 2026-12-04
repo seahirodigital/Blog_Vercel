@@ -16940,7 +16940,7 @@
   },
   {
     "id": "73bb3531-2982-4ca5-97c4-bde1a111268a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s60546ce4a9d64610869468e9ea912409",
     "title": "Amazon ブラックフライデー 血圧計 2026",
     "name": "Amazon ブラックフライデー 血圧計 2026.md",
@@ -16949,10 +16949,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T10:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T10:10:31.135631+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "308165e4-cba2-4b05-b2cf-0243b2a67a94",
