@@ -16609,7 +16609,7 @@
   },
   {
     "id": "207d40ea-62d3-4e8d-9880-f643f0afecb8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s53150159b9c84bd28e4e4c44ebe8d0f8",
     "title": "Amazon ブラックフライデー 対象商品 2026",
     "name": "Amazon ブラックフライデー 対象商品 2026.md",
@@ -16618,10 +16618,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-04T00:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-04T02:10:28.622134+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6652dc62-a54e-4cef-b7a1-5134128ba6b7",
