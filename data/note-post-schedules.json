@@ -17890,7 +17890,7 @@
   },
   {
     "id": "ec652db8-642f-4cf0-adb3-390a7b1e7e88",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s91341eea980a4ec2bc36baa4b5b80fff",
     "title": "東芝 GR-Y TM(WS) レビュー比較まとめ",
     "name": "東芝 GR-Y TM(WS) レビュー比較まとめ.md",
@@ -17899,10 +17899,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T20:40:50.303275+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "422a665c-05e0-44fb-9e47-2410df62f0d3",
