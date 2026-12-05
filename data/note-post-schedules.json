@@ -17738,7 +17738,7 @@
   },
   {
     "id": "aff31ea6-682e-4944-b61b-6c5444ad3db3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s30d42e772b6b48d28009da779340b46e",
     "title": "Dyson V8 Slim Fluffy ra コードレス掃除機 レビュー比較まとめ",
     "name": "Dyson V8 Slim Fluffy ra コードレス掃除機 レビュー比較まとめ.md",
@@ -17747,10 +17747,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T12:40:05.604443+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "26d513f8-9e26-4425-920f-b55c9233ef86",
