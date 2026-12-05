@@ -17529,7 +17529,7 @@
   },
   {
     "id": "2e87024b-e205-4f40-801a-b45a5e7037b5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7290d120ef0047d8bae6c4f118ae0b33",
     "title": "Amazon ブラックフライデー エントリー方法 2026",
     "name": "Amazon ブラックフライデー エントリー方法 2026.md",
@@ -17538,10 +17538,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T07:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T07:10:51.573538+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "961062f2-46e9-4e2e-92f2-31222c9567ad",
