@@ -17643,7 +17643,7 @@
   },
   {
     "id": "ae8db908-b26f-4598-964e-07e7754874e9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s83dde47a941948058425180f606a6b2c",
     "title": "Amazon ブラックフライデー Kindle 端末 2026",
     "name": "Amazon ブラックフライデー Kindle 端末 2026.md",
@@ -17652,10 +17652,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T10:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T10:10:27.431060+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c17a4401-e8ae-47f8-ba4f-a4577aeeaad3",
