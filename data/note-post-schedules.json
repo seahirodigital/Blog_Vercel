@@ -17396,7 +17396,7 @@
   },
   {
     "id": "fe5eefad-b4a7-4629-8cca-e272d8773bc4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s45894b073efe4b8aa28d32bbb3c6fd3e",
     "title": "パナソニック EH-NA0K-W ヘアドライヤー レビュー比較まとめ",
     "name": "パナソニック EH-NA0K-W ヘアドライヤー レビュー比較まとめ.md",
@@ -17405,10 +17405,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T02:40:29.997832+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4c097267-4d78-4f72-86c6-4b6fc725dc86",
