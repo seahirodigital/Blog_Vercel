@@ -17624,7 +17624,7 @@
   },
   {
     "id": "10c59466-fb3c-4417-b12c-9c3188865b0f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se5ae93870fcd407eba77f34b28dce4be",
     "title": "EF ECOFLOW EcoFlow DELTA 3 1500 レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow DELTA 3 1500 レビュー比較まとめ.md",
@@ -17633,10 +17633,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T09:40:16.878278+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ae8db908-b26f-4598-964e-07e7754874e9",
