@@ -17510,7 +17510,7 @@
   },
   {
     "id": "52a68776-1d3c-44f3-b881-cb4bf44f6756",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se28265b60d0047ff8891ca2b5de7feb8",
     "title": "Audio Technica AT-VM530xEN VM型 ステレオ カートリッジ レビュー比較まとめ",
     "name": "Audio Technica AT-VM530xEN VM型 ステレオ カートリッジ レビュー比較まとめ.md",
@@ -17519,10 +17519,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T06:40:21.329385+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2e87024b-e205-4f40-801a-b45a5e7037b5",
