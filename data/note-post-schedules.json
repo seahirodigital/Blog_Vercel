@@ -17491,7 +17491,7 @@
   },
   {
     "id": "7f45be3a-5de1-4e27-abc7-30378ecbcc6d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdc66abbe3ee845f284fbcb08c0f47e3d",
     "title": "Amazon ブラックフライデー Logicool 2026",
     "name": "Amazon ブラックフライデー Logicool 2026.md",
@@ -17500,10 +17500,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T06:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T06:10:15.697003+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "52a68776-1d3c-44f3-b881-cb4bf44f6756",
