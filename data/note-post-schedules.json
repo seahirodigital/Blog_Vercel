@@ -17567,7 +17567,7 @@
   },
   {
     "id": "b03b8d77-aa69-457a-bfa0-a8cd0b34579d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa4b393a23fae4bd2a230f9c683a4287d",
     "title": "Amazon ブラックフライデー 1000円以下 2026│1000円以下の商品を探す方法まとめ",
     "name": "Amazon ブラックフライデー 1000円以下 2026.md",
@@ -17576,10 +17576,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T08:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T08:10:27.803675+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d0eca383-8800-437a-8fa9-a6801401c228",
