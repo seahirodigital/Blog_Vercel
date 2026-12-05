@@ -17776,7 +17776,7 @@
   },
   {
     "id": "5a619dec-b9bf-4028-8047-8b8a271f3b37",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s368dc2863f3b4addb5186bd731e5116f",
     "title": "アイリスオーヤマ LED小型バルーンライト レビュー比較まとめ",
     "name": "アイリスオーヤマ LED小型バルーンライト レビュー比較まとめ.md",
@@ -17785,10 +17785,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T13:40:24.823820+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "732a5ee5-508d-4b0a-bc37-bd2676b62e01",
