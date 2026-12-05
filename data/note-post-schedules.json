@@ -17947,7 +17947,7 @@
   },
   {
     "id": "f95b6427-1b27-4a52-ae77-e968bf2962d0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5de9f995b0414f558d47611c6d785e89",
     "title": "ベンキュージャパン BenQ MA320UG レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ MA320UG レビュー比較まとめ.md",
@@ -17956,10 +17956,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T23:40:46.809590+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "929e18a9-b871-4fe1-863d-b5a0d2d166ae",
