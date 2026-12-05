@@ -17377,7 +17377,7 @@
   },
   {
     "id": "3f8daf6b-b8ad-4c11-a1bd-2f9a4efb3a06",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s34e65bca9d4a493b9886e158b9f1bbb1",
     "title": "Amazon ブラックフライデー 再入荷 2026",
     "name": "Amazon ブラックフライデー 再入荷 2026.md",
@@ -17386,10 +17386,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T02:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T02:10:09.593145+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fe5eefad-b4a7-4629-8cca-e272d8773bc4",
