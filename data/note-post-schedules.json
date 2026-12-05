@@ -17434,7 +17434,7 @@
   },
   {
     "id": "0803d47e-7bf2-44a9-949b-56cc395191d7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf624efb18a38486a9cf587e0352ab58e",
     "title": "アイリスオーヤマ ウッディキャットケージ３段 猫 ケージ ゲージ レビュー比較まとめ",
     "name": "アイリスオーヤマ ウッディキャットケージ３段 猫 ケージ ゲージ レビュー比較まとめ.md",
@@ -17443,10 +17443,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T03:40:11.756812+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "48a622d1-29b0-41d2-9767-14181aa6e7cb",
