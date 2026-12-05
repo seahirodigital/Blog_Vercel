@@ -17453,7 +17453,7 @@
   },
   {
     "id": "48a622d1-29b0-41d2-9767-14181aa6e7cb",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s063164cbeb6b48baac0815ad23caabfd",
     "title": "Amazon ブラックフライデー アイフォン 2026",
     "name": "Amazon ブラックフライデー アイフォン 2026.md",
@@ -17462,10 +17462,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T04:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T04:10:02.239978+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ea256b2b-1ed4-428a-95d4-f2f8d0af4ecf",
