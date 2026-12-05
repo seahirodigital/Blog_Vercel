@@ -17757,7 +17757,7 @@
   },
   {
     "id": "26d513f8-9e26-4425-920f-b55c9233ef86",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd222750e3dee40cd981197b67527820d",
     "title": "Amazon ブラックフライデー iPad 割引率 2026",
     "name": "Amazon ブラックフライデー iPad 割引率 2026.md",
@@ -17766,10 +17766,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T13:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T13:10:27.279698+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5a619dec-b9bf-4028-8047-8b8a271f3b37",
