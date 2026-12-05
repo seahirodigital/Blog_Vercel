@@ -17928,7 +17928,7 @@
   },
   {
     "id": "e6761d5f-028c-4fa0-82b6-c26ea5187cb8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc07175c1e6f84adbaf078a352d49fb10",
     "title": "シャープ AX-AJ1-B ヘルシオ エントリーモデル レビュー比較まとめ",
     "name": "シャープ AX-AJ1-B ヘルシオ エントリーモデル レビュー比較まとめ.md",
@@ -17937,10 +17937,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T22:40:00.527893+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f95b6427-1b27-4a52-ae77-e968bf2962d0",
