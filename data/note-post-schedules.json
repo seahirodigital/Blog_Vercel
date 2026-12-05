@@ -17795,7 +17795,7 @@
   },
   {
     "id": "732a5ee5-508d-4b0a-bc37-bd2676b62e01",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf29d1fe9bbf44c0aa67c6059c455ddf0",
     "title": "Amazon ブラックフライデー 映画 2026",
     "name": "Amazon ブラックフライデー 映画 2026.md",
@@ -17804,10 +17804,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T14:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T14:10:04.962587+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ff70251f-804f-45f1-a708-584d7efbf6f1",
