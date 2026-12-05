@@ -17681,7 +17681,7 @@
   },
   {
     "id": "fd373d5e-3e45-45f9-9fef-fab8603a3276",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1d9f2a105d124246958ffbe3ee1c70e9",
     "title": "Amazon ブラックフライデー AirPods4 2026",
     "name": "Amazon ブラックフライデー AirPods4 2026.md",
@@ -17690,10 +17690,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T11:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T11:10:07.070012+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "aa033fee-e4c9-4aeb-a716-928dba242c91",
