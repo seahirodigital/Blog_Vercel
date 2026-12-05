@@ -17548,7 +17548,7 @@
   },
   {
     "id": "961062f2-46e9-4e2e-92f2-31222c9567ad",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s58a301b04586443f930042b991e06e9e",
     "title": "ベンキュージャパン 【 】BenQ EW270Q WQHD IPS ゲーミングモニター レビュー比較まとめ",
     "name": "ベンキュージャパン 【 】BenQ EW270Q WQHD IPS ゲーミングモニター レビュー比較まとめ.md",
@@ -17557,10 +17557,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T07:40:09.695244+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b03b8d77-aa69-457a-bfa0-a8cd0b34579d",
