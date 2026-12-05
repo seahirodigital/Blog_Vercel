@@ -17814,7 +17814,7 @@
   },
   {
     "id": "ff70251f-804f-45f1-a708-584d7efbf6f1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s853ef6e92077490fa37a6c2257e00004",
     "title": "HiKOKI CC14SF 切断機 レビュー比較まとめ",
     "name": "HiKOKI CC14SF 切断機 レビュー比較まとめ.md",
@@ -17823,10 +17823,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T14:40:26.110175+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "165db794-3e6a-4858-8fdc-1e8de153bb23",
