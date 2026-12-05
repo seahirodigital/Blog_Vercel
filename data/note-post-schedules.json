@@ -17852,7 +17852,7 @@
   },
   {
     "id": "550eeb63-718a-4fa1-a0a8-2047444519b7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!safaf6fc03b144a45bcc5eb807e386213",
     "title": "Amazon ブラックフライデー 食品 おすすめ 2026│食品のおすすめと選び方まとめ",
     "name": "Amazon ブラックフライデー 食品 おすすめ 2026.md",
@@ -17861,10 +17861,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T16:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T16:10:17.671382+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2a34251c-de81-4183-b603-982b3f35af44",
