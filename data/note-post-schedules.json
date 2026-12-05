@@ -17358,7 +17358,7 @@
   },
   {
     "id": "6e0764cf-ea5b-4ab8-ac03-8bcbc4db3ecf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saedfa44e80cd4bb6bb7ec72fbe77208e",
     "title": "EF ECOFLOW EcoFlow DELTA 3 Classic ポータブル電源 と 220W軽量両面ソーラーパネル",
     "name": "EF ECOFLOW EcoFlow DELTA 3 Classic ポータブル電源 と 220W軽量両面ソーラーパネル.md",
@@ -17367,10 +17367,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T01:40:49.429424+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3f8daf6b-b8ad-4c11-a1bd-2f9a4efb3a06",
