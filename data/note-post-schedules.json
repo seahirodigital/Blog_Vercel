@@ -17871,7 +17871,7 @@
   },
   {
     "id": "2a34251c-de81-4183-b603-982b3f35af44",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5af4d002aef24d2d8dd72fec00e5d80a",
     "title": "Dyson PencilVac Fluffycones (SV50 FC EX) 掃除機 レビュー比較まとめ",
     "name": "Dyson PencilVac Fluffycones (SV50 FC EX) 掃除機 レビュー比較まとめ.md",
@@ -17880,10 +17880,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T16:40:24.642183+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ec652db8-642f-4cf0-adb3-390a7b1e7e88",
