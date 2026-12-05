@@ -17909,7 +17909,7 @@
   },
   {
     "id": "422a665c-05e0-44fb-9e47-2410df62f0d3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7927bfd7667c4d1db2795dfe01d76b99",
     "title": "リンナイ RC-K402P-WH/13A ガスファンヒーター レビュー比較まとめ",
     "name": "リンナイ RC-K402P-WH13A ガスファンヒーター レビュー比較まとめ.md",
@@ -17918,10 +17918,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T21:40:14.688759+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e6761d5f-028c-4fa0-82b6-c26ea5187cb8",
