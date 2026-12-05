@@ -17662,7 +17662,7 @@
   },
   {
     "id": "c17a4401-e8ae-47f8-ba4f-a4577aeeaad3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0e5c427b4f2d4ba99172283446acb82c",
     "title": "リファ リファビューテックドライヤーBX ドライヤー レビュー比較まとめ",
     "name": "リファ リファビューテックドライヤーBX ドライヤー レビュー比較まとめ.md",
@@ -17671,10 +17671,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T10:40:47.676548+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fd373d5e-3e45-45f9-9fef-fab8603a3276",
