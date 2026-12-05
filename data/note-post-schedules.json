@@ -17833,7 +17833,7 @@
   },
   {
     "id": "165db794-3e6a-4858-8fdc-1e8de153bb23",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s473eb4344dc0401caf8bf99a1fc394d5",
     "title": "Amazon ブラックフライデー VRゴーグル 2026",
     "name": "Amazon ブラックフライデー VRゴーグル 2026.md",
@@ -17842,10 +17842,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T15:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T15:10:04.879115+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "550eeb63-718a-4fa1-a0a8-2047444519b7",
