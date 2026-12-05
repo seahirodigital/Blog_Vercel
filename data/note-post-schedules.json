@@ -17605,7 +17605,7 @@
   },
   {
     "id": "baeac5b5-f945-4440-8929-efbd52fd2d2c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1c9443187f7045cd9cb577b6474b3b8a",
     "title": "Amazon ブラックフライデー AirPodsmax 2026",
     "name": "Amazon ブラックフライデー AirPodsmax 2026.md",
@@ -17614,10 +17614,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T09:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T09:10:46.857092+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "10c59466-fb3c-4417-b12c-9c3188865b0f",
