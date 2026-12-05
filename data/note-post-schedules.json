@@ -17472,7 +17472,7 @@
   },
   {
     "id": "ea256b2b-1ed4-428a-95d4-f2f8d0af4ecf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s63d312a93edd4562be4ad7885f6d1a61",
     "title": "Amazon ブラックフライデー FLEXISPOT 2026",
     "name": "Amazon ブラックフライデー FLEXISPOT 2026.md",
@@ -17481,10 +17481,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-05T05:45:00.000Z",
     "createdAt": "2026-12-03T10:41:48.913Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-05T05:10:39.040056+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7f45be3a-5de1-4e27-abc7-30378ecbcc6d",
