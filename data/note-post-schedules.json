@@ -18270,7 +18270,7 @@
   },
   {
     "id": "15566bbb-e5af-4103-9cda-68b303bcd2e6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s62ac17dc74c1496a896bc31cf82f45dd",
     "title": "HiKOKI DH36DPE(2XPZ) レビュー比較まとめ",
     "name": "HiKOKI DH36DPE(2XPZ) レビュー比較まとめ.md",
@@ -18279,10 +18279,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T23:40:02.152049+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8718e203-10df-4133-814b-b3dd1406dd3e",
