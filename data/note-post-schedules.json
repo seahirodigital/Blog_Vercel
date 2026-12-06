@@ -18156,7 +18156,7 @@
   },
   {
     "id": "3eb64e70-ba15-4455-8fa6-dd8cd52cc548",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa1fcb763c058475b969a5a9ff30a1137",
     "title": "アイリスオーヤマ MagiCaleena ハイパワーモデル コードレス掃除機 レビュー比較まとめ",
     "name": "アイリスオーヤマ MagiCaleena ハイパワーモデル コードレス掃除機 レビュー比較まとめ.md",
@@ -18165,10 +18165,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T13:40:32.960020+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "74725e1d-c8ed-4093-8ffb-08e5d3c1a1a9",
