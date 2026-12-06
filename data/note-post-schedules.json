@@ -18118,7 +18118,7 @@
   },
   {
     "id": "273c15f5-726e-4bc2-8d10-c18f26614134",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2119442817e243e890483588ec441c52",
     "title": "ECOVACS WINBOT mini2 レビュー比較まとめ",
     "name": "ECOVACS WINBOT mini2 レビュー比較まとめ.md",
@@ -18127,10 +18127,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T11:40:27.592280+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7fe84292-67c7-45b4-9d22-87a5169de1f0",
