@@ -18175,7 +18175,7 @@
   },
   {
     "id": "74725e1d-c8ed-4093-8ffb-08e5d3c1a1a9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scb379a0211f748dab83c61a71e5124df",
     "title": "シャープ 過熱水蒸気 26L コンベクション 2段調理 RE-SS26B-W オーブンレンジ レビュー比較まとめ",
     "name": "シャープ 過熱水蒸気 26L コンベクション 2段調理 RE-SS26B-W オーブンレンジ レビュー比較まとめ.md",
@@ -18184,10 +18184,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T14:40:41.548504+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "53a7f929-88d1-49c4-a2e2-aed33ea628c4",
