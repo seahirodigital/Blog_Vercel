@@ -18232,7 +18232,7 @@
   },
   {
     "id": "ea661edb-9abd-47cf-9336-0a2587ffea73",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd4430dded2604e14879cf9577d2a7880",
     "title": "東芝 TW-127XP5R(W) ドラム式洗濯乾燥機 レビュー比較まとめ",
     "name": "東芝 TW-127XP5R(W) ドラム式洗濯乾燥機 レビュー比較まとめ.md",
@@ -18241,10 +18241,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T21:40:13.019836+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1e4c5a0f-08b0-42de-a5d9-04be6ae5fa40",
