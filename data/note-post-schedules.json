@@ -18004,7 +18004,7 @@
   },
   {
     "id": "03cc4d8d-33b9-4202-ade2-e40666b2ea82",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc54de2ac67244498854b4b4e8375b67c",
     "title": "東芝 AW-10DPB5(W) 洗濯機 レビュー比較まとめ",
     "name": "東芝 AW-10DPB5(W) 洗濯機 レビュー比較まとめ.md",
@@ -18013,10 +18013,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T03:40:50.547056+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c2bf4666-8ca5-4289-a1c5-5d9ae6d782ac",
