@@ -18194,7 +18194,7 @@
   },
   {
     "id": "53a7f929-88d1-49c4-a2e2-aed33ea628c4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa4db7120b3ed4efaad9df36748a939f0",
     "title": "シャープ KI-TS50-W レビュー比較まとめ",
     "name": "シャープ KI-TS50-W レビュー比較まとめ.md",
@@ -18203,10 +18203,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T16:40:13.454244+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8c6c94fb-785e-407e-9126-49301ed0497b",
