@@ -17966,7 +17966,7 @@
   },
   {
     "id": "929e18a9-b871-4fe1-863d-b5a0d2d166ae",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s755675bb384c4ba2a03a57adae6bd209",
     "title": "De'Longhi KHD410812-GC オイルヒーター レビュー比較まとめ",
     "name": "De'Longhi KHD410812-GC オイルヒーター レビュー比較まとめ.md",
@@ -17975,10 +17975,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T01:40:12.978523+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5f55d57b-81c4-4510-88ce-91387a1e1df3",
