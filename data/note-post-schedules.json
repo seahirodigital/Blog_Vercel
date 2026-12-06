@@ -18023,7 +18023,7 @@
   },
   {
     "id": "c2bf4666-8ca5-4289-a1c5-5d9ae6d782ac",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1a622f879f294184950e1faf188f6d22",
     "title": "アイリスオーヤマ 軽量 サイクロン式 スタンダードシリーズ コードレス掃除機 レビュー比較まとめ",
     "name": "アイリスオーヤマ 軽量 サイクロン式 スタンダードシリーズ コードレス掃除機 レビュー比較まとめ.md",
@@ -18032,10 +18032,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T06:40:35.429021+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8cce7239-a295-4533-8488-6c95d170382d",
