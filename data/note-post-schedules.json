@@ -18061,7 +18061,7 @@
   },
   {
     "id": "f05c1a2c-a78f-47e1-b62e-5d7a94af1fe4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s54c6f4dcb22a4d2dab7cb830909c9716",
     "title": "Jackery ポータブル電源 3000 New レビュー比較まとめ",
     "name": "Jackery ポータブル電源 3000 New レビュー比較まとめ.md",
@@ -18070,10 +18070,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T08:40:33.612105+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d294a373-43b3-4070-afe0-1fc6f14fbdd9",
