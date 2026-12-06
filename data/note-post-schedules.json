@@ -18080,7 +18080,7 @@
   },
   {
     "id": "d294a373-43b3-4070-afe0-1fc6f14fbdd9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfa6e7d64cf614bc28ffad0f069c3fdba",
     "title": "パナソニック EH-HN50-W レビュー比較まとめ",
     "name": "パナソニック EH-HN50-W レビュー比較まとめ.md",
@@ -18089,10 +18089,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-06T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-06T09:40:12.836942+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6a3e30e2-6904-46d2-9d53-c34c153297f1",
