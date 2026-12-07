@@ -18517,7 +18517,7 @@
   },
   {
     "id": "9b63d14f-e549-45fd-b14f-36ee8df0ee4f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6fd4b31cb19f4b51a6729d83c7275f9b",
     "title": "Dyson Airstrait™ シャンパンロゼ (HT01 AS G) ストレイトナー レビュー比較まとめ",
     "name": "Dyson Airstrait™ シャンパンロゼ (HT01 AS G) ストレイトナー レビュー比較まとめ.md",
@@ -18526,10 +18526,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T20:09:36.952218+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3820aa83-15de-4f5a-a8a2-f2579cd3c4a1",
