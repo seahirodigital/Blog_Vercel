@@ -18536,7 +18536,7 @@
   },
   {
     "id": "3820aa83-15de-4f5a-a8a2-f2579cd3c4a1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s49baf43056b54bf7b4fdcf26bcce439c",
     "title": "シャープ KI-TX100-H 空気清浄機 レビュー比較まとめ",
     "name": "シャープ KI-TX100-H 空気清浄機 レビュー比較まとめ.md",
@@ -18545,10 +18545,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T20:40:46.159977+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8b9c5a55-a727-4a01-99ff-3130a58760c8",
