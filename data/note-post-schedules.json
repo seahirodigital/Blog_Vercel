@@ -18403,7 +18403,7 @@
   },
   {
     "id": "1b101ab5-3d95-49ba-aeab-607838cb3ec1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s117079627c884c07b847a90eadb4fd13",
     "title": "EF ECOFLOW EcoFlow RIVER 3 ポータブル電源+45w ソーラーパネル 2点セット レビュー比較ま",
     "name": "EF ECOFLOW EcoFlow RIVER 3 ポータブル電源+45w ソーラーパネル 2点セット レビュー比較ま.md",
@@ -18412,10 +18412,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T09:57:41.396473+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "08ebd5b1-f78a-4b05-a7f4-716a0511a8e3",
