@@ -18289,7 +18289,7 @@
   },
   {
     "id": "8718e203-10df-4133-814b-b3dd1406dd3e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1de5aa335fed41c6864e0269b1e71b67",
     "title": "EF ECOFLOW EcoFlow 1000W Alternator Charger レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow 1000W Alternator Charger レビュー比較まとめ.md",
@@ -18298,10 +18298,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T01:40:24.008885+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ef26ff69-be71-460d-85ab-9bc5a889cc41",
