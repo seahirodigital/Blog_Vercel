@@ -18422,7 +18422,7 @@
   },
   {
     "id": "08ebd5b1-f78a-4b05-a7f4-716a0511a8e3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdbb61c24ccdd4055852bca8b053b72a2",
     "title": "Dyson(ダイソン) Airstrait™ (HT01 DBBC) ストレイトナー レビュー比較まとめ",
     "name": "Dyson(ダイソン) Airstrait™ (HT01 DBBC) ストレイトナー レビュー比較まとめ.md",
@@ -18431,10 +18431,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T10:40:27.854899+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "20ed3fb7-b027-48ce-9033-ebd02693fd45",
