@@ -18346,7 +18346,7 @@
   },
   {
     "id": "49cd7bec-955b-42da-a9f8-79dcd73ba950",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s93f0499d34cf40e39011b684a8d928f5",
     "title": "Dyson Dyson Spot+Scrub Ai (RB05 AM) ロボット掃除機 レビュー比較まとめ",
     "name": "Dyson Dyson Spot+Scrub Ai (RB05 AM) ロボット掃除機 レビュー比較まとめ.md",
@@ -18355,10 +18355,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T06:40:55.041917+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e5f26fcc-c51d-46c5-8c5c-0e5c168f45a6",
