@@ -18593,7 +18593,7 @@
   },
   {
     "id": "462292b6-c9e2-4789-b0c3-842548a71180",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb5eff256a80c4a5798ca94380719e9e2",
     "title": "ベンキュージャパン BenQ Creative Pro PD2706UA デザイナー向けモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ Creative Pro PD2706UA デザイナー向けモニター レビュー比較まとめ.md",
@@ -18602,10 +18602,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T23:40:12.464566+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "82619838-ba44-4dd1-9653-710c85904ebf",
