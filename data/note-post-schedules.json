@@ -18365,7 +18365,7 @@
   },
   {
     "id": "e5f26fcc-c51d-46c5-8c5c-0e5c168f45a6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s25b4ce8fabb244119d087b06b66a89a3",
     "title": "ベンキュージャパン BenQ Creative Pro PD2725U モニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ Creative Pro PD2725U モニター レビュー比較まとめ.md",
@@ -18374,10 +18374,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T07:40:42.570025+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fd3c143f-d9cd-438c-b577-f3c640295bd9",
