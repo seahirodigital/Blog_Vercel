@@ -18327,7 +18327,7 @@
   },
   {
     "id": "bcb00049-7e0e-41b6-80b0-a10299a301c0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7354704640c6447991b711876fdf4104",
     "title": "東芝 GR-Y600FK(EC) レビュー比較まとめ",
     "name": "東芝 GR-Y600FK(EC) レビュー比較まとめ.md",
@@ -18336,10 +18336,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T03:40:43.284746+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "49cd7bec-955b-42da-a9f8-79dcd73ba950",
