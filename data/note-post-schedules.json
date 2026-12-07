@@ -18460,7 +18460,7 @@
   },
   {
     "id": "9b5b7218-1d78-401f-8b7c-2bfef3d6825a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7e9562c352d441919298c27bd65d9009",
     "title": "アイロボット(IRobot) ルンバ（Roomba） Plus 675 Combo ロボット + AutoWash™ 充",
     "name": "アイロボット(IRobot) ルンバ（Roomba） Plus 675 Combo ロボット + AutoWash™ 充.md",
@@ -18469,10 +18469,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T12:40:05.443321+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ff72e2b5-a8f3-4d7c-97cc-0766eefef8d3",
