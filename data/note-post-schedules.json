@@ -18479,7 +18479,7 @@
   },
   {
     "id": "ff72e2b5-a8f3-4d7c-97cc-0766eefef8d3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbaa7d921851f4753991817747101c067",
     "title": "東芝 石窯ドーム ER-D100A(H) スチームオーブンレンジ レビュー比較まとめ",
     "name": "東芝 石窯ドーム ER-D100A(H) スチームオーブンレンジ レビュー比較まとめ.md",
@@ -18488,10 +18488,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T13:40:38.862641+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d63bd6bd-3203-4384-90e3-0fa3c56d0aaa",
