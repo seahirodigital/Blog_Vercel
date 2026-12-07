@@ -18555,7 +18555,7 @@
   },
   {
     "id": "8b9c5a55-a727-4a01-99ff-3130a58760c8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc853d9bdc15d44f78892afe5c0a1e58f",
     "title": "シャープ SJ-SF50P-S レビュー比較まとめ",
     "name": "シャープ SJ-SF50P-S レビュー比較まとめ.md",
@@ -18564,10 +18564,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T21:40:56.674785+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8cb574f7-a739-4614-8284-b480dd59f144",
