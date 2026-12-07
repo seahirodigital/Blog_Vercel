@@ -18574,7 +18574,7 @@
   },
   {
     "id": "8cb574f7-a739-4614-8284-b480dd59f144",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb170d1107b5d44d89ddca3e16fe83961",
     "title": "ベンキュージャパン BenQ Creative Pro PD2706U モニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ Creative Pro PD2706U モニター レビュー比較まとめ.md",
@@ -18583,10 +18583,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T22:40:04.281905+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "462292b6-c9e2-4789-b0c3-842548a71180",
