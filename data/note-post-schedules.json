@@ -18384,7 +18384,7 @@
   },
   {
     "id": "fd3c143f-d9cd-438c-b577-f3c640295bd9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf3d1010830c04b42a8a4d265cc015f0c",
     "title": "ベンキュージャパン BenQ プログラミングモニター RD320U レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ プログラミングモニター RD320U レビュー比較まとめ.md",
@@ -18393,10 +18393,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-07T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-07T09:56:37.262548+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1b101ab5-3d95-49ba-aeab-607838cb3ec1",
