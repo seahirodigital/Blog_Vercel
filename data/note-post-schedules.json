@@ -18612,7 +18612,7 @@
   },
   {
     "id": "82619838-ba44-4dd1-9653-710c85904ebf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s13faa55f242e44169f7376aa990fd79e",
     "title": "Audio Technica AT-LP70XBT BS ワイヤレス フルオート レコードプレーヤー レビュー比較まとめ",
     "name": "Audio Technica AT-LP70XBT BS ワイヤレス フルオート レコードプレーヤー レビュー比較まとめ.md",
@@ -18621,10 +18621,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T01:40:30.901656+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "823aedd9-7ffc-4021-a685-b34e9bf18dd8",
