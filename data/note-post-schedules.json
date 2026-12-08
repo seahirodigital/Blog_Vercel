@@ -18916,7 +18916,7 @@
   },
   {
     "id": "3acf5aea-7fcf-456d-974a-cbc9e3c77e50",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4d125524cc4048c39fe5be17d594f3cc",
     "title": "アイリスオーヤマ HG-727R レビュー比較まとめ",
     "name": "アイリスオーヤマ HG-727R レビュー比較まとめ.md",
@@ -18925,10 +18925,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T23:40:23.777134+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "56125dd1-69ad-4e88-ba08-ad16ef7ed0d8",
