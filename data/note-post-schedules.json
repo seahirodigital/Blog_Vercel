@@ -18688,7 +18688,7 @@
   },
   {
     "id": "5d7b76d9-4731-46a5-ab5e-9261f2b8b98c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s01a548f54a2c4f398532893cbdef243c",
     "title": "HiKOKI DH3628DA レビュー比較まとめ",
     "name": "HiKOKI DH3628DA レビュー比較まとめ.md",
@@ -18697,10 +18697,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T07:40:47.964892+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7e8690a6-10a2-4332-8148-b6fc9c8dc3aa",
