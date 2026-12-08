@@ -18764,7 +18764,7 @@
   },
   {
     "id": "cd3a49c7-957d-49cf-885b-3160adb15d81",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc5246e9c86eb4d819b10b6070123c295",
     "title": "HiKOKI AC100V ロータリーハンマドリル DH28PCY2 レビュー比較まとめ",
     "name": "HiKOKI AC100V ロータリーハンマドリル DH28PCY2 レビュー比較まとめ.md",
@@ -18773,10 +18773,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T11:40:24.571974+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2d2e7112-02ae-4b2f-b3fd-d40e9e89c856",
