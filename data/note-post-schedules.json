@@ -18878,7 +18878,7 @@
   },
   {
     "id": "5db9b638-c163-498b-81dd-2edb8b5a11bc",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0b1d9939bed54903b79ea8085acbc4d6",
     "title": "Dyson Dyson Micro Plus (SV33 FF PL AM) コードレススティック掃除機 レビュー比較ま",
     "name": "Dyson Dyson Micro Plus (SV33 FF PL AM) コードレススティック掃除機 レビュー比較ま.md",
@@ -18887,10 +18887,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T21:40:55.852054+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "60711a3f-3673-43a8-a50d-f7401701e7a4",
