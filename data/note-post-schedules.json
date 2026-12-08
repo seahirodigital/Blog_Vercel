@@ -18840,7 +18840,7 @@
   },
   {
     "id": "bae3ce9a-9ead-46f5-9089-649bfe020bf9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf5dfdc5c73b64e15a62d14ed7ee16970",
     "title": "アイロボット(iRobot) ルンバ(Roomba)205 DustCompactor Combo ロボット掃除機 レビ",
     "name": "アイロボット(iRobot) ルンバ(Roomba)205 DustCompactor Combo ロボット掃除機 レビ.md",
@@ -18849,10 +18849,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T16:40:52.536619+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "abdd5379-2fec-4d00-8715-1ee262392fca",
