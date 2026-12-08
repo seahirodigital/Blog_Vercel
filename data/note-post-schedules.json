@@ -18821,7 +18821,7 @@
   },
   {
     "id": "1ff10ef7-3951-4b02-9a55-b0ac14e085c4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s77349e5dae1544059df395aad66b605d",
     "title": "アイリスオーヤマ IUSN-8B-W レビュー比較まとめ",
     "name": "アイリスオーヤマ IUSN-8B-W レビュー比較まとめ.md",
@@ -18830,10 +18830,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T14:40:17.064987+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "bae3ce9a-9ead-46f5-9089-649bfe020bf9",
