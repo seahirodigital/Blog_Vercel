@@ -18802,7 +18802,7 @@
   },
   {
     "id": "d399390e-c1cd-466b-a875-4872ac6ce0bd",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s258be3880488453d89800d2f3def53bd",
     "title": "東芝 GR-Y550FK(EC) レビュー比較まとめ",
     "name": "東芝 GR-Y550FK(EC) レビュー比較まとめ.md",
@@ -18811,10 +18811,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T13:40:04.760109+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1ff10ef7-3951-4b02-9a55-b0ac14e085c4",
