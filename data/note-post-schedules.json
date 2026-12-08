@@ -18897,7 +18897,7 @@
   },
   {
     "id": "60711a3f-3673-43a8-a50d-f7401701e7a4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0b5733725de4475680584ad50fe97fb5",
     "title": "パナソニック ギュット・クルームR・EX 2026年モデル BE-FRE035 レビュー比較まとめ",
     "name": "パナソニック ギュット・クルームR・EX 2026年モデル BE-FRE035 レビュー比較まとめ.md",
@@ -18906,10 +18906,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T22:40:17.672631+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3acf5aea-7fcf-456d-974a-cbc9e3c77e50",
