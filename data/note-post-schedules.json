@@ -18783,7 +18783,7 @@
   },
   {
     "id": "2d2e7112-02ae-4b2f-b3fd-d40e9e89c856",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9a28f19e8b9b4710a6d768772244032c",
     "title": "Audio Technica ATH-M50xSTS-USB レビュー比較まとめ",
     "name": "Audio Technica ATH-M50xSTS-USB レビュー比較まとめ.md",
@@ -18792,10 +18792,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T12:40:08.952241+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d399390e-c1cd-466b-a875-4872ac6ce0bd",
