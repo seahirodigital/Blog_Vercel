@@ -18650,7 +18650,7 @@
   },
   {
     "id": "2b1c9e19-8f90-4b4f-b84d-4aa607431804",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scdf233ead50e42d2a5721eb08ed9a069",
     "title": "Anker Solix C en 2 レビュー比較まとめ",
     "name": "Anker Solix C en 2 レビュー比較まとめ.md",
@@ -18659,10 +18659,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T03:40:11.124141+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "affcefba-3760-45ab-8875-401304c20840",
