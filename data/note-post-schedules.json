@@ -18669,7 +18669,7 @@
   },
   {
     "id": "affcefba-3760-45ab-8875-401304c20840",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s62ed829f64fa4db0965118f7e27e96ab",
     "title": "De'Longhi ECAM45760B デジタルスーパー自動エスプレッソマシン ラテクレマシステム レビュー比較まとめ",
     "name": "De'Longhi ECAM45760B デジタルスーパー自動エスプレッソマシン ラテクレマシステム レビュー比較まとめ.md",
@@ -18678,10 +18678,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T06:40:38.819490+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5d7b76d9-4731-46a5-ab5e-9261f2b8b98c",
