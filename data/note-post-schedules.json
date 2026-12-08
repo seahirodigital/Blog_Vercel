@@ -18859,7 +18859,7 @@
   },
   {
     "id": "abdd5379-2fec-4d00-8715-1ee262392fca",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5fee537d0e0741da8d0b179fb526bc00",
     "title": "Sony KJ-55X75WL テレビ レビュー比較まとめ",
     "name": "Sony KJ-55X75WL テレビ レビュー比較まとめ.md",
@@ -18868,10 +18868,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T20:40:05.255472+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5db9b638-c163-498b-81dd-2edb8b5a11bc",
