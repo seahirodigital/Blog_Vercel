@@ -18631,7 +18631,7 @@
   },
   {
     "id": "823aedd9-7ffc-4021-a685-b34e9bf18dd8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7849e2e5ada444578921a3a74b8c144a",
     "title": "Dyson Supersonic™ Origin ヘアドライヤー レビュー比較まとめ",
     "name": "Dyson Supersonic™ Origin ヘアドライヤー レビュー比較まとめ.md",
@@ -18640,10 +18640,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-08T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-08T02:40:31.614371+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2b1c9e19-8f90-4b4f-b84d-4aa607431804",
