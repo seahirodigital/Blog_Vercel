@@ -19201,7 +19201,7 @@
   },
   {
     "id": "fe383b9f-2863-445d-bebc-4d22f753a9e2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scf7ca09228854379a59834c66cb0ee3d",
     "title": "EF ECOFLOW EcoFlow DELTA 3 Max レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow DELTA 3 Max レビュー比較まとめ.md",
@@ -19210,10 +19210,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T21:40:34.865569+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "171eba29-39c3-416e-8dd7-69b47b465f22",
