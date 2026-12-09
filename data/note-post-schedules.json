@@ -19106,7 +19106,7 @@
   },
   {
     "id": "b332ea91-12c6-4f18-881a-7bdeaf58f731",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0ff21e5990c64690b2e1b87e6745607a",
     "title": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 Max +1枚 ソーラーパネル レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 Max +1枚 ソーラーパネル レビュー比較まとめ.md",
@@ -19115,10 +19115,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T13:38:52.570587+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2fd6847c-e8d2-43e2-ac4f-d01480ebe86e",
