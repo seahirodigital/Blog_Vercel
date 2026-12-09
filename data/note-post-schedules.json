@@ -18935,7 +18935,7 @@
   },
   {
     "id": "56125dd1-69ad-4e88-ba08-ad16ef7ed0d8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s34a1b04924bf4f6aa986f449004654e8",
     "title": "アイリスオーヤマ 国産 防草 2m×13m 人工芝 レビュー比較まとめ",
     "name": "アイリスオーヤマ 国産 防草 2m×13m 人工芝 レビュー比較まとめ.md",
@@ -18944,10 +18944,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T01:40:33.532884+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "edfe83e4-df56-4524-8aef-ff2305036f17",
