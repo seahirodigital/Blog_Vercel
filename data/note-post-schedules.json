@@ -19144,7 +19144,7 @@
   },
   {
     "id": "31c35630-6ebd-4581-94da-36fbe26c5881",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6de405b23f1748c3b563777ec6c452be",
     "title": "SHOJIKI コードレス掃除機 レビュー比較まとめ",
     "name": "SHOJIKI コードレス掃除機 レビュー比較まとめ.md",
@@ -19153,10 +19153,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T14:40:04.725004+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e7dd6d6f-ec96-448f-92f8-fb40415d3aec",
