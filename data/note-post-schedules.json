@@ -19125,7 +19125,7 @@
   },
   {
     "id": "2fd6847c-e8d2-43e2-ac4f-d01480ebe86e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s383ed41cf68645318236b8b1152b9212",
     "title": "Audio Technica AT-VM760xSL カートリッジ レビュー比較まとめ",
     "name": "Audio Technica AT-VM760xSL カートリッジ レビュー比較まとめ.md",
@@ -19134,10 +19134,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T13:41:00.644789+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "31c35630-6ebd-4581-94da-36fbe26c5881",
