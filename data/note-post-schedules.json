@@ -19011,7 +19011,7 @@
   },
   {
     "id": "04b4dd44-7aa6-4fef-afd7-cbd688fbd6aa",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sed3a48024dad4b8c84b852c3ea6c7297",
     "title": "パナソニック ラムダッシュPRO 電動シェーバー 5枚刃 【 】 ES-NLV7X-K レビュー比較まとめ",
     "name": "パナソニック ラムダッシュPRO 電動シェーバー 5枚刃 【 】 ES-NLV7X-K レビュー比較まとめ.md",
@@ -19020,10 +19020,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T07:40:03.237316+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "693146cc-690f-4a95-b0ee-08329a2e0c7b",
