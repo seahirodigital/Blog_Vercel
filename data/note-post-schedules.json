@@ -18992,7 +18992,7 @@
   },
   {
     "id": "1da24054-54a9-434e-bdd0-b6e19fbada4b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7940457acb714588a2d368f49b6dc6bf",
     "title": "東芝 TW-127XM4L(W) ドラム式洗濯乾燥機 レビュー比較まとめ",
     "name": "東芝 TW-127XM4L(W) ドラム式洗濯乾燥機 レビュー比較まとめ.md",
@@ -19001,10 +19001,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T06:40:15.797720+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "04b4dd44-7aa6-4fef-afd7-cbd688fbd6aa",
