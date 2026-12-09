@@ -19068,7 +19068,7 @@
   },
   {
     "id": "57262ac0-1bdc-4f34-a667-a54f7d293134",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saa7ce80187fe413b908c4e5545f3ced8",
     "title": "東芝 ER-D3000A(W) オーブンレンジ レビュー比較まとめ",
     "name": "東芝 ER-D3000A(W) オーブンレンジ レビュー比較まとめ.md",
@@ -19077,10 +19077,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T10:40:34.749724+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7bc258d6-e1a9-4287-9c45-f73e5f189e99",
