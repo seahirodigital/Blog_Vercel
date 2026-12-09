@@ -19220,7 +19220,7 @@
   },
   {
     "id": "171eba29-39c3-416e-8dd7-69b47b465f22",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa3073985576749e287e9653ade318707",
     "title": "パナソニック TV-55A90B テレビ レビュー比較まとめ",
     "name": "パナソニック TV-55A90B テレビ レビュー比較まとめ.md",
@@ -19229,10 +19229,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T22:40:42.928148+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0151f941-f3dd-413a-afb0-75d108df69ee",
