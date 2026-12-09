@@ -19087,7 +19087,7 @@
   },
   {
     "id": "7bc258d6-e1a9-4287-9c45-f73e5f189e99",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s33a7b695fe7f49408bbf3e2361571f10",
     "title": "HiKOKI WHP18DA(2XPZ) インパクトドライバー レビュー比較まとめ",
     "name": "HiKOKI WHP18DA(2XPZ) インパクトドライバー レビュー比較まとめ.md",
@@ -19096,10 +19096,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T11:40:33.114721+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b332ea91-12c6-4f18-881a-7bdeaf58f731",
