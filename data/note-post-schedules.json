@@ -19239,7 +19239,7 @@
   },
   {
     "id": "0151f941-f3dd-413a-afb0-75d108df69ee",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sac4840da3c8e41599f1c4597fec2d9a4",
     "title": "HiKOKI 湾曲セーバソーブレード レシプロソーブレード ( )( ) 0000-4412 レビュー比較まとめ",
     "name": "HiKOKI 湾曲セーバソーブレード レシプロソーブレード ( )( ) 0000-4412 レビュー比較まとめ.md",
@@ -19248,10 +19248,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T23:40:05.012987+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ba28519e-8187-4953-8464-ede38cc0bb70",
