@@ -19049,7 +19049,7 @@
   },
   {
     "id": "6fd6e2f1-0fa2-47c2-96e2-774484db7f90",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1c7bd09d8e33481d8b73bb2ea7d24ac2",
     "title": "パナソニック TV-50A80B テレビ レビュー比較まとめ",
     "name": "パナソニック TV-50A80B テレビ レビュー比較まとめ.md",
@@ -19058,10 +19058,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T09:40:22.960949+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "57262ac0-1bdc-4f34-a667-a54f7d293134",
