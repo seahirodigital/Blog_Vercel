@@ -19163,7 +19163,7 @@
   },
   {
     "id": "e7dd6d6f-ec96-448f-92f8-fb40415d3aec",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc758a1e6641842c9bb7523b16c5e672f",
     "title": "シャープ KI-TS50-W 空気清浄機 レビュー比較まとめ",
     "name": "シャープ KI-TS50-W 空気清浄機 レビュー比較まとめ.md",
@@ -19172,10 +19172,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T16:40:22.124691+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "088abb2a-0d6e-4fc9-aafa-25fd33b7f280",
