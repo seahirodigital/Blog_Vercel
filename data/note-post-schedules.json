@@ -19030,7 +19030,7 @@
   },
   {
     "id": "693146cc-690f-4a95-b0ee-08329a2e0c7b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9427ef2f5ec449ffbf6184d06185dc23",
     "title": "ECOVACS DEEBOT T80S OMNI ロボット掃除機 水拭き両用 レビュー比較まとめ",
     "name": "ECOVACS DEEBOT T80S OMNI ロボット掃除機 水拭き両用 レビュー比較まとめ.md",
@@ -19039,10 +19039,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T08:40:13.452440+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6fd6e2f1-0fa2-47c2-96e2-774484db7f90",
