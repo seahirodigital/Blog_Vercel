@@ -18973,7 +18973,7 @@
   },
   {
     "id": "3b2c40d9-52c5-4388-bcfe-aafb0d0a9b59",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s014ee4df9392433fb9e03d2a0e980022",
     "title": "Braun シルクエキスパート Pro5 PL5387 脱毛器 レビュー比較まとめ",
     "name": "Braun シルクエキスパート Pro5 PL5387 脱毛器 レビュー比較まとめ.md",
@@ -18982,10 +18982,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T03:40:43.993636+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1da24054-54a9-434e-bdd0-b6e19fbada4b",
