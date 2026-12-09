@@ -18954,7 +18954,7 @@
   },
   {
     "id": "edfe83e4-df56-4524-8aef-ff2305036f17",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s23c21a16a9cd46b09293a0d2d1b91ecd",
     "title": "東芝 GR-Y510FH(EW) レビュー比較まとめ",
     "name": "東芝 GR-Y510FH(EW) レビュー比較まとめ.md",
@@ -18963,10 +18963,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-09T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-09T02:40:37.655583+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3b2c40d9-52c5-4388-bcfe-aafb0d0a9b59",
