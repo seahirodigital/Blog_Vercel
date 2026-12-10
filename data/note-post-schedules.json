@@ -19429,7 +19429,7 @@
   },
   {
     "id": "8184a934-7b49-42ab-a9cc-0ee7089403d0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa663da68e0fd44e8a67ce864a8284e84",
     "title": "Elgato Wave Mic Arm Pro レビュー比較まとめ",
     "name": "Elgato Wave Mic Arm Pro レビュー比較まとめ.md",
@@ -19438,10 +19438,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T12:40:28.660244+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3cbc39c8-c0be-4a86-b0ca-03b4f9926a62",
