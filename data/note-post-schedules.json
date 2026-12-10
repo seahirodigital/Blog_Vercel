@@ -19258,7 +19258,7 @@
   },
   {
     "id": "ba28519e-8187-4953-8464-ede38cc0bb70",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1cef5eaf22c84083970270181e4dfe52",
     "title": "東芝 トルネオ V VC-S610X(W) キャニスター掃除機 サイクロン式 レビュー比較まとめ",
     "name": "東芝 トルネオ V VC-S610X(W) キャニスター掃除機 サイクロン式 レビュー比較まとめ.md",
@@ -19267,10 +19267,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T01:40:36.381708+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f964aaef-037e-4b95-b02a-63d47fd6cfe2",
