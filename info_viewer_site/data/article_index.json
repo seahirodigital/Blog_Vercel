@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-10T09:56:00.334173+00:00",
+  "generatedAt": "2026-12-10T16:13:50.737524+00:00",
   "articleList": [
+    {
+      "id": "c53c74cb06f8937b71",
+      "url": "/articles/c53c74cb06f8937b71/",
+      "title": "LIVE  マーケットアップデート. USCPIを確認しよう オプションピン効果でMSQ前日6万円レンジ. ブロードコム好決算も・・・",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C0ZBU2YMQRM",
+      "thumbnail": "https://i.ytimg.com/vi/C0ZBU2YMQRM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T16:12:08.758331",
+      "recordedLabel": "2026.12.10 16:12",
+      "timeLabel": "2026.12.10 16:12",
+      "persons": [],
+      "lastModified": "2026-12-10T16:12:15Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s3327a73c37f6432c9967953c21027327"
+    },
     {
       "id": "5883bee4b4f8ef0a3e",
       "url": "/articles/5883bee4b4f8ef0a3e/",
@@ -12879,6 +12898,25 @@
     }
   ],
   "articles": {
+    "c53c74cb06f8937b71": {
+      "id": "c53c74cb06f8937b71",
+      "url": "/articles/c53c74cb06f8937b71/",
+      "title": "LIVE  マーケットアップデート. USCPIを確認しよう オプションピン効果でMSQ前日6万円レンジ. ブロードコム好決算も・・・",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C0ZBU2YMQRM",
+      "thumbnail": "https://i.ytimg.com/vi/C0ZBU2YMQRM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T16:12:08.758331",
+      "recordedLabel": "2026.12.10 16:12",
+      "timeLabel": "2026.12.10 16:12",
+      "persons": [],
+      "lastModified": "2026-12-10T16:12:15Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s3327a73c37f6432c9967953c21027327"
+    },
     "5883bee4b4f8ef0a3e": {
       "id": "5883bee4b4f8ef0a3e",
       "url": "/articles/5883bee4b4f8ef0a3e/",
@@ -25758,6 +25796,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-10T16:12:08.758331"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-10T09:54:26.295949"
@@ -25781,11 +25824,6 @@
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-10T08:52:21.631055"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-10T08:46:50.924237"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
