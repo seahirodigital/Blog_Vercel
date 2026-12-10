@@ -19277,7 +19277,7 @@
   },
   {
     "id": "f964aaef-037e-4b95-b02a-63d47fd6cfe2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s798dad6a867044b6a8e76e466a4bbfa7",
     "title": "HiKOKI 36V 充電式 集じん丸のこ C3605DYC C3605DYC(XPSZ) レビュー比較まとめ",
     "name": "HiKOKI 36V 充電式 集じん丸のこ C3605DYC C3605DYC(XPSZ) レビュー比較まとめ.md",
@@ -19286,10 +19286,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T02:40:31.892220+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e9a7592f-df33-41d1-8b34-d1264f7ed5ce",
