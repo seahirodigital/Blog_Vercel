@@ -19296,7 +19296,7 @@
   },
   {
     "id": "e9a7592f-df33-41d1-8b34-d1264f7ed5ce",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf4ca3151e02e42fe8d64ac3a1f081f47",
     "title": "東芝 AW-850DZ4(W) 全自動洗濯機 レビュー比較まとめ",
     "name": "東芝 AW-850DZ4(W) 全自動洗濯機 レビュー比較まとめ.md",
@@ -19305,10 +19305,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T03:40:13.555185+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c8928968-232d-4e77-95f4-161274fdf04d",
