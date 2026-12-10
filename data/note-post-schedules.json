@@ -19524,7 +19524,7 @@
   },
   {
     "id": "7f84fd1f-ca78-4883-9c4b-d481efd98873",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc1bb7c6b4f2f4487b02e7a38d1a30965",
     "title": "アイリスオーヤマ TNI-M501H-SB 洗濯機 レビュー比較まとめ",
     "name": "アイリスオーヤマ TNI-M501H-SB 洗濯機 レビュー比較まとめ.md",
@@ -19533,10 +19533,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T21:41:00.141606+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "33cbfc0b-761b-460d-a8f1-e70bbfe9487e",
