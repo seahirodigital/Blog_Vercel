@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-10T16:13:50.737524+00:00",
+  "generatedAt": "2026-12-10T23:48:46.827763+00:00",
   "articleList": [
+    {
+      "id": "0a700482248eb4ef22",
+      "url": "/articles/0a700482248eb4ef22/",
+      "title": "【12/11 朝会LIVE】日経平均先物1500円急落！米国株全面安で日本株はどうなる？米CPIを速報分析！AI・半導体株の下落は押し目買いの好機か？年末相場の展望を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8a9f8sE74E0",
+      "thumbnail": "https://i.ytimg.com/vi/8a9f8sE74E0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T23:46:59.799000",
+      "recordedLabel": "2026.12.10 23:46",
+      "timeLabel": "2026.12.10 23:46",
+      "persons": [],
+      "lastModified": "2026-12-10T23:47:05Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s50e854c2ac3d4f7fb20a70652adabdc7"
+    },
     {
       "id": "c53c74cb06f8937b71",
       "url": "/articles/c53c74cb06f8937b71/",
@@ -12898,6 +12917,25 @@
     }
   ],
   "articles": {
+    "0a700482248eb4ef22": {
+      "id": "0a700482248eb4ef22",
+      "url": "/articles/0a700482248eb4ef22/",
+      "title": "【12/11 朝会LIVE】日経平均先物1500円急落！米国株全面安で日本株はどうなる？米CPIを速報分析！AI・半導体株の下落は押し目買いの好機か？年末相場の展望を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8a9f8sE74E0",
+      "thumbnail": "https://i.ytimg.com/vi/8a9f8sE74E0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T23:46:59.799000",
+      "recordedLabel": "2026.12.10 23:46",
+      "timeLabel": "2026.12.10 23:46",
+      "persons": [],
+      "lastModified": "2026-12-10T23:47:05Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s50e854c2ac3d4f7fb20a70652adabdc7"
+    },
     "c53c74cb06f8937b71": {
       "id": "c53c74cb06f8937b71",
       "url": "/articles/c53c74cb06f8937b71/",
@@ -25796,14 +25834,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-10T23:46:59.799000"
+    },
+    {
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-10T16:12:08.758331"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-10T09:54:26.295949"
     },
     {
       "name": "イズミダイズム",
