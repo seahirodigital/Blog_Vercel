@@ -19486,7 +19486,7 @@
   },
   {
     "id": "78ff148f-f885-4435-8ee3-36487f905da2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf3bd14d9d4894791a909b90ca44bf2f3",
     "title": "ECOVACS DEEBOT X11 OmniCyclone ロボット掃除機 レビュー比較まとめ",
     "name": "ECOVACS DEEBOT X11 OmniCyclone ロボット掃除機 レビュー比較まとめ.md",
@@ -19495,10 +19495,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T16:40:51.549490+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e567be8a-4690-4d03-897d-2eaf1ae7b899",
