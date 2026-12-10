@@ -1,6 +1,65 @@
 {
-  "generatedAt": "2026-12-10T08:53:57.600941+00:00",
+  "generatedAt": "2026-12-10T09:27:58.623245+00:00",
   "articleList": [
+    {
+      "id": "a82911afe62b76f34c",
+      "url": "/articles/a82911afe62b76f34c/",
+      "title": "【JR東日本】AI半導体相場が厳しい今、ディフェンシブ株の“守り“になるか!?｜営業利益13.6%増で通期を上方修正、ただし運賃は自由に上げられない｜守りで選ぶか成長で選ぶか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Oxywp_BWfaY",
+      "thumbnail": "https://i.ytimg.com/vi/Oxywp_BWfaY/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:26:51.793255",
+      "recordedLabel": "2026.12.10 09:26",
+      "timeLabel": "2026.12.10 09:26",
+      "persons": [],
+      "lastModified": "2026-12-10T09:26:55Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0f037e297ace499796a72edf95e50098"
+    },
+    {
+      "id": "34c7d7a4c807226b88",
+      "url": "/articles/34c7d7a4c807226b88/",
+      "title": "【バフェット超え】AI株より儲かる？話題のデータセンター投資「トーチーズ」の新ファンドは実際どうなのか元機関投資家が徹底解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=D2Vn1RMhQbY",
+      "thumbnail": "https://i.ytimg.com/vi/D2Vn1RMhQbY/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:25:16.989430",
+      "recordedLabel": "2026.12.10 09:25",
+      "timeLabel": "2026.12.10 09:25",
+      "persons": [],
+      "lastModified": "2026-12-10T09:25:20Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s90404e10a9444f5aa8e041504f65ce5f"
+    },
+    {
+      "id": "c7a5200a06d27e55ce",
+      "url": "/articles/c7a5200a06d27e55ce/",
+      "title": "田中泰輔のマネーは語る：【日本株】2027年の活路はそこだったのか会議（田中 泰輔）【楽天証券 トウシル】",
+      "channelName": "トウシル（楽天証券）",
+      "channelKey": "トウシル（楽天証券）",
+      "channelTab": "トウシル",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7K1ESDCTYqM",
+      "thumbnail": "https://i.ytimg.com/vi/7K1ESDCTYqM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:24:29.360920",
+      "recordedLabel": "2026.12.10 09:24",
+      "timeLabel": "2026.12.10 09:24",
+      "persons": [
+        "田中泰輔"
+      ],
+      "lastModified": "2026-12-10T09:24:33Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s65a3eb9e4df540a6a4a783ef3c29051b"
+    },
     {
       "id": "a899d6bacafd7d28ec",
       "url": "/articles/a899d6bacafd7d28ec/",
@@ -12801,6 +12860,65 @@
     }
   ],
   "articles": {
+    "a82911afe62b76f34c": {
+      "id": "a82911afe62b76f34c",
+      "url": "/articles/a82911afe62b76f34c/",
+      "title": "【JR東日本】AI半導体相場が厳しい今、ディフェンシブ株の“守り“になるか!?｜営業利益13.6%増で通期を上方修正、ただし運賃は自由に上げられない｜守りで選ぶか成長で選ぶか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Oxywp_BWfaY",
+      "thumbnail": "https://i.ytimg.com/vi/Oxywp_BWfaY/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:26:51.793255",
+      "recordedLabel": "2026.12.10 09:26",
+      "timeLabel": "2026.12.10 09:26",
+      "persons": [],
+      "lastModified": "2026-12-10T09:26:55Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0f037e297ace499796a72edf95e50098"
+    },
+    "34c7d7a4c807226b88": {
+      "id": "34c7d7a4c807226b88",
+      "url": "/articles/34c7d7a4c807226b88/",
+      "title": "【バフェット超え】AI株より儲かる？話題のデータセンター投資「トーチーズ」の新ファンドは実際どうなのか元機関投資家が徹底解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=D2Vn1RMhQbY",
+      "thumbnail": "https://i.ytimg.com/vi/D2Vn1RMhQbY/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:25:16.989430",
+      "recordedLabel": "2026.12.10 09:25",
+      "timeLabel": "2026.12.10 09:25",
+      "persons": [],
+      "lastModified": "2026-12-10T09:25:20Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s90404e10a9444f5aa8e041504f65ce5f"
+    },
+    "c7a5200a06d27e55ce": {
+      "id": "c7a5200a06d27e55ce",
+      "url": "/articles/c7a5200a06d27e55ce/",
+      "title": "田中泰輔のマネーは語る：【日本株】2027年の活路はそこだったのか会議（田中 泰輔）【楽天証券 トウシル】",
+      "channelName": "トウシル（楽天証券）",
+      "channelKey": "トウシル（楽天証券）",
+      "channelTab": "トウシル",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7K1ESDCTYqM",
+      "thumbnail": "https://i.ytimg.com/vi/7K1ESDCTYqM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:24:29.360920",
+      "recordedLabel": "2026.12.10 09:24",
+      "timeLabel": "2026.12.10 09:24",
+      "persons": [
+        "田中泰輔"
+      ],
+      "lastModified": "2026-12-10T09:24:33Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s65a3eb9e4df540a6a4a783ef3c29051b"
+    },
     "a899d6bacafd7d28ec": {
       "id": "a899d6bacafd7d28ec",
       "url": "/articles/a899d6bacafd7d28ec/",
@@ -25602,19 +25720,24 @@
   },
   "channels": [
     {
-      "name": "マーケットマスターズ",
-      "tab": "マーケッ",
-      "latestAt": "2026-12-10T08:52:21.631055"
-    },
-    {
       "name": "イズミダイズム",
       "tab": "イズミダ",
-      "latestAt": "2026-12-10T08:51:29.889706"
+      "latestAt": "2026-12-10T09:26:51.793255"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
-      "latestAt": "2026-12-10T08:50:39.218181"
+      "latestAt": "2026-12-10T09:25:16.989430"
+    },
+    {
+      "name": "トウシル（楽天証券）",
+      "tab": "トウシル",
+      "latestAt": "2026-12-10T09:24:29.360920"
+    },
+    {
+      "name": "マーケットマスターズ",
+      "tab": "マーケッ",
+      "latestAt": "2026-12-10T08:52:21.631055"
     },
     {
       "name": "YTの投資銀行",
@@ -25635,11 +25758,6 @@
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-10T08:06:36.489443"
-    },
-    {
-      "name": "トウシル（楽天証券）",
-      "tab": "トウシル",
-      "latestAt": "2026-11-26T09:25:11.982209"
     },
     {
       "name": "マネーフォワード ME イベント&セミナー",
