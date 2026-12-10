@@ -19505,7 +19505,7 @@
   },
   {
     "id": "e567be8a-4690-4d03-897d-2eaf1ae7b899",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s44846ec7a9bb4261865e82d65eb822a1",
     "title": "Audio Technica ATH-R50x 開放型 モニターヘッドホン 有線 レビュー比較まとめ",
     "name": "Audio Technica ATH-R50x 開放型 モニターヘッドホン 有線 レビュー比較まとめ.md",
@@ -19514,10 +19514,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T20:40:36.509970+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7f84fd1f-ca78-4883-9c4b-d481efd98873",
