@@ -19334,7 +19334,7 @@
   },
   {
     "id": "925f8ae2-74da-4695-8b26-b3db85f02b32",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7722c65fc11a4de3a5c3bbe0222a3f03",
     "title": "ReFa BEAUTECH DRYER DRYER レビュー比較まとめ",
     "name": "ReFa BEAUTECH DRYER DRYER レビュー比較まとめ.md",
@@ -19343,10 +19343,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T07:40:09.747940+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b9f3cee7-79db-4c0b-9f2e-f99a31582d13",
