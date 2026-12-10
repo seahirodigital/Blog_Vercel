@@ -19448,7 +19448,7 @@
   },
   {
     "id": "3cbc39c8-c0be-4a86-b0ca-03b4f9926a62",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s928b287266944539a592f80d3bab9f66",
     "title": "BLUEAIR Blue Signature SP4i 空気清浄機 レビュー比較まとめ",
     "name": "BLUEAIR Blue Signature SP4i 空気清浄機 レビュー比較まとめ.md",
@@ -19457,10 +19457,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T13:40:02.673477+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "03facf00-7860-4b07-94d1-31773fa1d068",
