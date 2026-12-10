@@ -19372,7 +19372,7 @@
   },
   {
     "id": "65d5bf2b-b112-4289-8e6c-436338c7dae1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdd9eed25b33f4788b6c87504f3419253",
     "title": "ベンキュージャパン BenQ MOBIUZ EX271QMZ ゲーミングモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ MOBIUZ EX271QMZ ゲーミングモニター レビュー比較まとめ.md",
@@ -19381,10 +19381,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T09:40:27.232915+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0a08a501-5bda-4084-a424-1286bc8bf21f",
