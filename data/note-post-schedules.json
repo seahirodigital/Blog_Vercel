@@ -19391,7 +19391,7 @@
   },
   {
     "id": "0a08a501-5bda-4084-a424-1286bc8bf21f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s64039cb274b74377970ec28feee98c81",
     "title": "ベンキュージャパン 【 】BenQ EW2790U 4K IPS USB Type-C(65W給電) エンタメモニター",
     "name": "ベンキュージャパン 【 】BenQ EW2790U 4K IPS USB Type-C(65W給電) エンタメモニター.md",
@@ -19400,10 +19400,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T10:40:47.149914+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c45a0523-1ed7-407e-a1e2-f4341de44a68",
