@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-10T09:27:58.623245+00:00",
+  "generatedAt": "2026-12-10T09:56:00.334173+00:00",
   "articleList": [
+    {
+      "id": "5883bee4b4f8ef0a3e",
+      "url": "/articles/5883bee4b4f8ef0a3e/",
+      "title": "【夜の振り返りLive】日経平均＋459円も物足りない反発！NVIDIAが10-Q提出、ジェンスン・ファンの報酬が年1ドルに！？ブロードコム好決算、ゲーム関連株続伸！今晩の米CPIで相場はどう動く？",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dxSxJsnebak",
+      "thumbnail": "https://i.ytimg.com/vi/dxSxJsnebak/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:54:26.295949",
+      "recordedLabel": "2026.12.10 09:54",
+      "timeLabel": "2026.12.10 09:54",
+      "persons": [],
+      "lastModified": "2026-12-10T09:54:31Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sec4845c198dd443e96c5466d2c8a84f8"
+    },
     {
       "id": "a82911afe62b76f34c",
       "url": "/articles/a82911afe62b76f34c/",
@@ -12860,6 +12879,25 @@
     }
   ],
   "articles": {
+    "5883bee4b4f8ef0a3e": {
+      "id": "5883bee4b4f8ef0a3e",
+      "url": "/articles/5883bee4b4f8ef0a3e/",
+      "title": "【夜の振り返りLive】日経平均＋459円も物足りない反発！NVIDIAが10-Q提出、ジェンスン・ファンの報酬が年1ドルに！？ブロードコム好決算、ゲーム関連株続伸！今晩の米CPIで相場はどう動く？",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dxSxJsnebak",
+      "thumbnail": "https://i.ytimg.com/vi/dxSxJsnebak/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T09:54:26.295949",
+      "recordedLabel": "2026.12.10 09:54",
+      "timeLabel": "2026.12.10 09:54",
+      "persons": [],
+      "lastModified": "2026-12-10T09:54:31Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sec4845c198dd443e96c5466d2c8a84f8"
+    },
     "a82911afe62b76f34c": {
       "id": "a82911afe62b76f34c",
       "url": "/articles/a82911afe62b76f34c/",
@@ -25720,6 +25758,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-10T09:54:26.295949"
+    },
+    {
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-10T09:26:51.793255"
@@ -25743,11 +25786,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-10T08:46:50.924237"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-10T08:25:50.037339"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
