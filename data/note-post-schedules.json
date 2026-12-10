@@ -19353,7 +19353,7 @@
   },
   {
     "id": "b9f3cee7-79db-4c0b-9f2e-f99a31582d13",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s875c0160d9f54fe887c58f1d739cc32b",
     "title": "Dyson(ダイソン) Supersonic™ Travel HD19 VLP AM ヘアドライヤー レビュー比較まとめ",
     "name": "Dyson(ダイソン) Supersonic™ Travel HD19 VLP AM ヘアドライヤー レビュー比較まとめ.md",
@@ -19362,10 +19362,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T08:40:15.685398+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "65d5bf2b-b112-4289-8e6c-436338c7dae1",
