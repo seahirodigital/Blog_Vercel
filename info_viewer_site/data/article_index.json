@@ -1,6 +1,65 @@
 {
-  "generatedAt": "2026-12-10T08:48:38.053822+00:00",
+  "generatedAt": "2026-12-10T08:53:57.600941+00:00",
   "articleList": [
+    {
+      "id": "a899d6bacafd7d28ec",
+      "url": "/articles/a899d6bacafd7d28ec/",
+      "title": "岡崎良介×永濱利廣【『喧噪の10-11月マーケット』格付け別社債利回り変化幅『家計の節約とAI実需 綱引き』AI関連輸出実需強 ｜鈴木銘柄分析】11月27日公開※1月30日名古屋セミナー",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BhjFDGapEsU",
+      "thumbnail": "https://i.ytimg.com/vi/BhjFDGapEsU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T08:52:21.631055",
+      "recordedLabel": "2026.12.10 08:52",
+      "timeLabel": "2026.12.10 08:52",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-10T08:52:27Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s78d4e39398ed48ddae64e214ed96a487"
+    },
+    {
+      "id": "fd76a5cc2157858bc8",
+      "url": "/articles/fd76a5cc2157858bc8/",
+      "title": "【三菱UFJ】「利上げで銀行株は上がる」はもう古い!?好決算でも見えた\"金利上昇の限界\"｜経常利益29%増、純利益目標は2.8兆円に上方修正｜まだ上がるかここまでか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C5wZjxRYKsQ",
+      "thumbnail": "https://i.ytimg.com/vi/C5wZjxRYKsQ/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T08:51:29.889706",
+      "recordedLabel": "2026.12.10 08:51",
+      "timeLabel": "2026.12.10 08:51",
+      "persons": [],
+      "lastModified": "2026-12-10T08:51:35Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sc812f3e299c941ffbd66ac6de6356c76"
+    },
+    {
+      "id": "08d0769424e106dbf1",
+      "url": "/articles/08d0769424e106dbf1/",
+      "title": "今回の騒動について",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Q3Dg_W2CkZE",
+      "thumbnail": "https://i.ytimg.com/vi/Q3Dg_W2CkZE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T08:50:39.218181",
+      "recordedLabel": "2026.12.10 08:50",
+      "timeLabel": "2026.12.10 08:50",
+      "persons": [],
+      "lastModified": "2026-12-10T08:50:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s5a17962f836644748aaff099f7fcd94f"
+    },
     {
       "id": "49c60eb061e6bc08ff",
       "url": "/articles/49c60eb061e6bc08ff/",
@@ -12742,6 +12801,65 @@
     }
   ],
   "articles": {
+    "a899d6bacafd7d28ec": {
+      "id": "a899d6bacafd7d28ec",
+      "url": "/articles/a899d6bacafd7d28ec/",
+      "title": "岡崎良介×永濱利廣【『喧噪の10-11月マーケット』格付け別社債利回り変化幅『家計の節約とAI実需 綱引き』AI関連輸出実需強 ｜鈴木銘柄分析】11月27日公開※1月30日名古屋セミナー",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BhjFDGapEsU",
+      "thumbnail": "https://i.ytimg.com/vi/BhjFDGapEsU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T08:52:21.631055",
+      "recordedLabel": "2026.12.10 08:52",
+      "timeLabel": "2026.12.10 08:52",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-10T08:52:27Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s78d4e39398ed48ddae64e214ed96a487"
+    },
+    "fd76a5cc2157858bc8": {
+      "id": "fd76a5cc2157858bc8",
+      "url": "/articles/fd76a5cc2157858bc8/",
+      "title": "【三菱UFJ】「利上げで銀行株は上がる」はもう古い!?好決算でも見えた\"金利上昇の限界\"｜経常利益29%増、純利益目標は2.8兆円に上方修正｜まだ上がるかここまでか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C5wZjxRYKsQ",
+      "thumbnail": "https://i.ytimg.com/vi/C5wZjxRYKsQ/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T08:51:29.889706",
+      "recordedLabel": "2026.12.10 08:51",
+      "timeLabel": "2026.12.10 08:51",
+      "persons": [],
+      "lastModified": "2026-12-10T08:51:35Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sc812f3e299c941ffbd66ac6de6356c76"
+    },
+    "08d0769424e106dbf1": {
+      "id": "08d0769424e106dbf1",
+      "url": "/articles/08d0769424e106dbf1/",
+      "title": "今回の騒動について",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Q3Dg_W2CkZE",
+      "thumbnail": "https://i.ytimg.com/vi/Q3Dg_W2CkZE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T08:50:39.218181",
+      "recordedLabel": "2026.12.10 08:50",
+      "timeLabel": "2026.12.10 08:50",
+      "persons": [],
+      "lastModified": "2026-12-10T08:50:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s5a17962f836644748aaff099f7fcd94f"
+    },
     "49c60eb061e6bc08ff": {
       "id": "49c60eb061e6bc08ff",
       "url": "/articles/49c60eb061e6bc08ff/",
@@ -25484,24 +25602,24 @@
   },
   "channels": [
     {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-10T08:46:50.924237"
-    },
-    {
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
-      "latestAt": "2026-12-10T08:46:02.851032"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-10T08:45:16.218643"
+      "latestAt": "2026-12-10T08:52:21.631055"
     },
     {
       "name": "イズミダイズム",
       "tab": "イズミダ",
-      "latestAt": "2026-12-10T08:37:26.107927"
+      "latestAt": "2026-12-10T08:51:29.889706"
+    },
+    {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-10T08:50:39.218181"
+    },
+    {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-10T08:46:50.924237"
     },
     {
       "name": "後田泰孝のマーケット解説",
