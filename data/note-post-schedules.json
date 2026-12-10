@@ -19410,7 +19410,7 @@
   },
   {
     "id": "c45a0523-1ed7-407e-a1e2-f4341de44a68",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfb81f94d66e6496783817f28185ac482",
     "title": "EF ECOFLOW EcoFlowDELTA en 4 ポータブル電源 レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlowDELTA en 4 ポータブル電源 レビュー比較まとめ.md",
@@ -19419,10 +19419,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T11:40:24.107218+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8184a934-7b49-42ab-a9cc-0ee7089403d0",
