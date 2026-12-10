@@ -1,6 +1,82 @@
 {
-  "generatedAt": "2026-12-10T07:35:58.757378+00:00",
+  "generatedAt": "2026-12-10T07:41:25.330824+00:00",
   "articleList": [
+    {
+      "id": "ae6d509e75b2c5152f",
+      "url": "/articles/ae6d509e75b2c5152f/",
+      "title": "【緊急告知】KIS公式版、再募集期間を大幅前倒しで終了！想定を超えるお申し込みに心から感謝",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=026CXTmgn94",
+      "thumbnail": "https://i.ytimg.com/vi/026CXTmgn94/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:39:59.855693",
+      "recordedLabel": "2026.12.10 07:39",
+      "timeLabel": "2026.12.10 07:39",
+      "persons": [],
+      "lastModified": "2026-12-10T07:40:03Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s6cd5f156f0b64503a58c16e0fcfa31c7"
+    },
+    {
+      "id": "3377f298f35533c709",
+      "url": "/articles/3377f298f35533c709/",
+      "title": "事態が急変しました...。日米の同時利上げが起きると株式市場で何が起きるのか、今個人投資家が取るべき戦略を元機関投資家が徹底解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NtAev723i_I",
+      "thumbnail": "https://i.ytimg.com/vi/NtAev723i_I/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:39:14.050417",
+      "recordedLabel": "2026.12.10 07:39",
+      "timeLabel": "2026.12.10 07:39",
+      "persons": [],
+      "lastModified": "2026-12-10T07:39:18Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0bd5b0fa2537473f9bf1f3beea203bdd"
+    },
+    {
+      "id": "dfac7d3dffd99a1de4",
+      "url": "/articles/dfac7d3dffd99a1de4/",
+      "title": "【リーマン予想問題】Claudeが160年人類が解けなかった問題を6週間で証明？人類が読めない1700万行｜Lean｜人間が後工程を処理する「AI 2.0」とは【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5m0Nh082xh0",
+      "thumbnail": "https://i.ytimg.com/vi/5m0Nh082xh0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:38:24.991336",
+      "recordedLabel": "2026.12.10 07:38",
+      "timeLabel": "2026.12.10 07:38",
+      "persons": [],
+      "lastModified": "2026-12-10T07:38:29Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s1bc8918e531e4a52902a95b4fbaed443"
+    },
+    {
+      "id": "77e0e43a62b5254681",
+      "url": "/articles/77e0e43a62b5254681/",
+      "title": "【朝会LIVE】超速報！米司法長官がエヌビディア・ファンCEOに「犯罪の根拠全くない」 半導体関連先物急騰！今週FOMC・米CPIも総点検！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EpP0DX84ms4",
+      "thumbnail": "https://i.ytimg.com/vi/EpP0DX84ms4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:37:37.900872",
+      "recordedLabel": "2026.12.10 07:37",
+      "timeLabel": "2026.12.10 07:37",
+      "persons": [],
+      "lastModified": "2026-12-10T07:37:43Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s1525b467e67a47a2ab51bee388cbeee1"
+    },
     {
       "id": "5d38b3c72cfafee283",
       "url": "/articles/5d38b3c72cfafee283/",
@@ -11895,6 +11971,82 @@
     }
   ],
   "articles": {
+    "ae6d509e75b2c5152f": {
+      "id": "ae6d509e75b2c5152f",
+      "url": "/articles/ae6d509e75b2c5152f/",
+      "title": "【緊急告知】KIS公式版、再募集期間を大幅前倒しで終了！想定を超えるお申し込みに心から感謝",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=026CXTmgn94",
+      "thumbnail": "https://i.ytimg.com/vi/026CXTmgn94/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:39:59.855693",
+      "recordedLabel": "2026.12.10 07:39",
+      "timeLabel": "2026.12.10 07:39",
+      "persons": [],
+      "lastModified": "2026-12-10T07:40:03Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s6cd5f156f0b64503a58c16e0fcfa31c7"
+    },
+    "3377f298f35533c709": {
+      "id": "3377f298f35533c709",
+      "url": "/articles/3377f298f35533c709/",
+      "title": "事態が急変しました...。日米の同時利上げが起きると株式市場で何が起きるのか、今個人投資家が取るべき戦略を元機関投資家が徹底解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NtAev723i_I",
+      "thumbnail": "https://i.ytimg.com/vi/NtAev723i_I/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:39:14.050417",
+      "recordedLabel": "2026.12.10 07:39",
+      "timeLabel": "2026.12.10 07:39",
+      "persons": [],
+      "lastModified": "2026-12-10T07:39:18Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0bd5b0fa2537473f9bf1f3beea203bdd"
+    },
+    "dfac7d3dffd99a1de4": {
+      "id": "dfac7d3dffd99a1de4",
+      "url": "/articles/dfac7d3dffd99a1de4/",
+      "title": "【リーマン予想問題】Claudeが160年人類が解けなかった問題を6週間で証明？人類が読めない1700万行｜Lean｜人間が後工程を処理する「AI 2.0」とは【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5m0Nh082xh0",
+      "thumbnail": "https://i.ytimg.com/vi/5m0Nh082xh0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:38:24.991336",
+      "recordedLabel": "2026.12.10 07:38",
+      "timeLabel": "2026.12.10 07:38",
+      "persons": [],
+      "lastModified": "2026-12-10T07:38:29Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s1bc8918e531e4a52902a95b4fbaed443"
+    },
+    "77e0e43a62b5254681": {
+      "id": "77e0e43a62b5254681",
+      "url": "/articles/77e0e43a62b5254681/",
+      "title": "【朝会LIVE】超速報！米司法長官がエヌビディア・ファンCEOに「犯罪の根拠全くない」 半導体関連先物急騰！今週FOMC・米CPIも総点検！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EpP0DX84ms4",
+      "thumbnail": "https://i.ytimg.com/vi/EpP0DX84ms4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-10T07:37:37.900872",
+      "recordedLabel": "2026.12.10 07:37",
+      "timeLabel": "2026.12.10 07:37",
+      "persons": [],
+      "lastModified": "2026-12-10T07:37:43Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s1525b467e67a47a2ab51bee388cbeee1"
+    },
     "5d38b3c72cfafee283": {
       "id": "5d38b3c72cfafee283",
       "url": "/articles/5d38b3c72cfafee283/",
@@ -23790,24 +23942,24 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-10T07:39:59.855693"
+    },
+    {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-10T07:39:14.050417"
+    },
+    {
       "name": "イズミダイズム",
       "tab": "イズミダ",
-      "latestAt": "2026-12-10T07:34:18.183007"
+      "latestAt": "2026-12-10T07:38:24.991336"
     },
     {
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-10T07:33:33.126648"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-10T07:32:38.363143"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-10T07:31:50.659047"
     },
     {
       "name": "YTの投資銀行",
