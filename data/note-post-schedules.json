@@ -19467,7 +19467,7 @@
   },
   {
     "id": "03facf00-7860-4b07-94d1-31773fa1d068",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6e301b0cf9cc45e69e487b06c23bf4a2",
     "title": "Anker Solix BP1000 拡張バッテリー (1056Wh) Solix C1000専用( ) レビュー比較ま",
     "name": "Anker Solix BP1000 拡張バッテリー (1056Wh) Solix C1000専用( ) レビュー比較ま.md",
@@ -19476,10 +19476,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-10T14:40:39.723867+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "78ff148f-f885-4435-8ee3-36487f905da2",
