@@ -19638,7 +19638,7 @@
   },
   {
     "id": "ccdc0d74-d38a-4997-924f-1b3875f40f8f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5cbf05405be447f0b0f6b6deb5f386ae",
     "title": "アイリスオーヤマ ゴミ回収ドック搭載 軽量1.2㎏ 大容量集じん1.5L コンパクト設計 コードレス掃除機 レビュー比較",
     "name": "アイリスオーヤマ ゴミ回収ドック搭載 軽量1.2㎏ 大容量集じん1.5L コンパクト設計 コードレス掃除機 レビュー比較.md",
@@ -19647,10 +19647,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T06:40:08.262769+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6ade5385-5fa1-45a8-9b48-af7b7c439fcb",
