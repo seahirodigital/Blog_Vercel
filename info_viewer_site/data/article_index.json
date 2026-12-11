@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-11T10:56:13.712485+00:00",
+  "generatedAt": "2026-12-11T11:30:05.368515+00:00",
   "articleList": [
+    {
+      "id": "2f655710e984106768",
+      "url": "/articles/2f655710e984106768/",
+      "title": "木野内栄治【『2027年 それでもAI相場』需給のエアポケットでアク抜けか｜高値の半年後底値傾向｜イノベーション不安杞憂｜選挙後もDC建設発表｜FOMC生煮え】スズキノチャンネル♯63 12/11配信",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=H5ayvUc1lzI",
+      "thumbnail": "https://i.ytimg.com/vi/H5ayvUc1lzI/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T11:28:40.696959",
+      "recordedLabel": "2026.12.11 11:28",
+      "timeLabel": "2026.12.11 11:28",
+      "persons": [
+        "木野内栄治"
+      ],
+      "lastModified": "2026-12-11T11:28:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9081befaeec04be1b17f4c6a65041c25"
+    },
     {
       "id": "e0140428a1290c139d",
       "url": "/articles/e0140428a1290c139d/",
@@ -12976,6 +12997,27 @@
     }
   ],
   "articles": {
+    "2f655710e984106768": {
+      "id": "2f655710e984106768",
+      "url": "/articles/2f655710e984106768/",
+      "title": "木野内栄治【『2027年 それでもAI相場』需給のエアポケットでアク抜けか｜高値の半年後底値傾向｜イノベーション不安杞憂｜選挙後もDC建設発表｜FOMC生煮え】スズキノチャンネル♯63 12/11配信",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=H5ayvUc1lzI",
+      "thumbnail": "https://i.ytimg.com/vi/H5ayvUc1lzI/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T11:28:40.696959",
+      "recordedLabel": "2026.12.11 11:28",
+      "timeLabel": "2026.12.11 11:28",
+      "persons": [
+        "木野内栄治"
+      ],
+      "lastModified": "2026-12-11T11:28:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9081befaeec04be1b17f4c6a65041c25"
+    },
     "e0140428a1290c139d": {
       "id": "e0140428a1290c139d",
       "url": "/articles/e0140428a1290c139d/",
@@ -25952,6 +25994,11 @@
   },
   "channels": [
     {
+      "name": "マーケットマスターズ",
+      "tab": "マーケッ",
+      "latestAt": "2026-12-11T11:28:40.696959"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-11T10:55:02.150148"
@@ -25960,11 +26007,6 @@
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-11T09:25:00.791641"
-    },
-    {
-      "name": "マーケットマスターズ",
-      "tab": "マーケッ",
-      "latestAt": "2026-12-11T08:23:41.206136"
     },
     {
       "name": "後田泰孝のマーケット解説",
