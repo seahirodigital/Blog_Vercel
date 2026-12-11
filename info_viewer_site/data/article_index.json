@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-11T08:24:57.709653+00:00",
+  "generatedAt": "2026-12-11T09:26:05.961199+00:00",
   "articleList": [
+    {
+      "id": "2b6bf6ebdb6336ba42",
+      "url": "/articles/2b6bf6ebdb6336ba42/",
+      "title": "【関西電力】「ディフェンシブ株は安全」は本当か!?2桁増収でも営業利益69.9%減｜電気料金に遅れて反映される燃料費が利益を削る｜守りになるかならないか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=61vpkiVbRJ4",
+      "thumbnail": "https://i.ytimg.com/vi/61vpkiVbRJ4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T09:25:00.791641",
+      "recordedLabel": "2026.12.11 09:25",
+      "timeLabel": "2026.12.11 09:25",
+      "persons": [],
+      "lastModified": "2026-12-11T09:25:04Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!saaef07a493ca42f8859f816e0578bf4e"
+    },
     {
       "id": "7d3d798bf65c4b7701",
       "url": "/articles/7d3d798bf65c4b7701/",
@@ -12938,6 +12957,25 @@
     }
   ],
   "articles": {
+    "2b6bf6ebdb6336ba42": {
+      "id": "2b6bf6ebdb6336ba42",
+      "url": "/articles/2b6bf6ebdb6336ba42/",
+      "title": "【関西電力】「ディフェンシブ株は安全」は本当か!?2桁増収でも営業利益69.9%減｜電気料金に遅れて反映される燃料費が利益を削る｜守りになるかならないか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=61vpkiVbRJ4",
+      "thumbnail": "https://i.ytimg.com/vi/61vpkiVbRJ4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T09:25:00.791641",
+      "recordedLabel": "2026.12.11 09:25",
+      "timeLabel": "2026.12.11 09:25",
+      "persons": [],
+      "lastModified": "2026-12-11T09:25:04Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!saaef07a493ca42f8859f816e0578bf4e"
+    },
     "7d3d798bf65c4b7701": {
       "id": "7d3d798bf65c4b7701",
       "url": "/articles/7d3d798bf65c4b7701/",
@@ -25876,6 +25914,11 @@
   },
   "channels": [
     {
+      "name": "イズミダイズム",
+      "tab": "イズミダ",
+      "latestAt": "2026-12-11T09:25:00.791641"
+    },
+    {
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-11T08:23:41.206136"
@@ -25889,11 +25932,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-10T16:12:08.758331"
-    },
-    {
-      "name": "イズミダイズム",
-      "tab": "イズミダ",
-      "latestAt": "2026-12-10T09:26:51.793255"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
