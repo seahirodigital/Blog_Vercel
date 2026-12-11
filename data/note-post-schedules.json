@@ -19657,7 +19657,7 @@
   },
   {
     "id": "6ade5385-5fa1-45a8-9b48-af7b7c439fcb",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9ee279433e434832b68feda5b211fa01",
     "title": "アイリスオーヤマ オートフィードシュレッダー シズカット マイクロクロスカット 自動細断400枚 レビュー比較まとめ",
     "name": "アイリスオーヤマ オートフィードシュレッダー シズカット マイクロクロスカット 自動細断400枚 レビュー比較まとめ.md",
@@ -19666,10 +19666,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T07:40:12.963409+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "04455079-1c94-4b72-83b6-ccef4b28083d",
