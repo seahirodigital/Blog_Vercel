@@ -19714,7 +19714,7 @@
   },
   {
     "id": "aefdb26f-3ece-44ad-bdd1-3914452e5f29",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s97d25c5defab4fa2bd457f5bdf742bc8",
     "title": "HiKOKI UM22V かくはん機 レビュー比較まとめ",
     "name": "HiKOKI UM22V かくはん機 レビュー比較まとめ.md",
@@ -19723,10 +19723,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T10:40:23.483082+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "58acea0a-3712-487c-a615-3664a82bb699",
