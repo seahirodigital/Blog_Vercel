@@ -19562,7 +19562,7 @@
   },
   {
     "id": "bc37e415-3251-4650-9683-075b67c17d3f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfe03f10d4a0f44688b9a4e7ddb4dd5c3",
     "title": "東芝 石窯ドーム ER-D3000A(K) オーブンレンジ レビュー比較まとめ",
     "name": "東芝 石窯ドーム ER-D3000A(K) オーブンレンジ レビュー比較まとめ.md",
@@ -19571,10 +19571,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T00:37:00.671913+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c233a174-7a40-41f2-8cdf-0334badbf223",
