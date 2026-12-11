@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-11T11:30:05.368515+00:00",
+  "generatedAt": "2026-12-11T23:54:41.566170+00:00",
   "articleList": [
+    {
+      "id": "b1c743e7485966bb75",
+      "url": "/articles/b1c743e7485966bb75/",
+      "title": "【日経平均先物＋1000円急騰！】SOX指数＋4.24％で半導体株復活か!? 逆イールド発生の警告！日銀金融政策決定会合・来週の株式市場を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cJmcjFW1eKc",
+      "thumbnail": "https://i.ytimg.com/vi/cJmcjFW1eKc/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T23:53:37.918717",
+      "recordedLabel": "2026.12.11 23:53",
+      "timeLabel": "2026.12.11 23:53",
+      "persons": [],
+      "lastModified": "2026-12-11T23:53:41Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s4fc014d7017c4f3b826c2052d6998842"
+    },
     {
       "id": "2f655710e984106768",
       "url": "/articles/2f655710e984106768/",
@@ -12997,6 +13016,25 @@
     }
   ],
   "articles": {
+    "b1c743e7485966bb75": {
+      "id": "b1c743e7485966bb75",
+      "url": "/articles/b1c743e7485966bb75/",
+      "title": "【日経平均先物＋1000円急騰！】SOX指数＋4.24％で半導体株復活か!? 逆イールド発生の警告！日銀金融政策決定会合・来週の株式市場を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cJmcjFW1eKc",
+      "thumbnail": "https://i.ytimg.com/vi/cJmcjFW1eKc/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T23:53:37.918717",
+      "recordedLabel": "2026.12.11 23:53",
+      "timeLabel": "2026.12.11 23:53",
+      "persons": [],
+      "lastModified": "2026-12-11T23:53:41Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s4fc014d7017c4f3b826c2052d6998842"
+    },
     "2f655710e984106768": {
       "id": "2f655710e984106768",
       "url": "/articles/2f655710e984106768/",
@@ -25994,6 +26032,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-11T23:53:37.918717"
+    },
+    {
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-11T11:28:40.696959"
@@ -26007,11 +26050,6 @@
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-11T09:25:00.791641"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-10T23:46:59.799000"
     },
     {
       "name": "YTの投資銀行",
