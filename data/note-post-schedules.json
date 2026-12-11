@@ -19866,7 +19866,7 @@
   },
   {
     "id": "91d4597d-20d6-4572-9f37-6440582d4296",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8336d8f65f454e4ea1eeb9d621df9de1",
     "title": "Dyson Supersonic r™ HD17 ヘアドライヤー レビュー比較まとめ",
     "name": "Dyson Supersonic r™ HD17 ヘアドライヤー レビュー比較まとめ.md",
@@ -19875,10 +19875,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T22:40:53.452652+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "af1cf157-1658-45b7-9487-16a8d4a2aaa9",
