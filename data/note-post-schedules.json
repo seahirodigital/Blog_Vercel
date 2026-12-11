@@ -19733,7 +19733,7 @@
   },
   {
     "id": "58acea0a-3712-487c-a615-3664a82bb699",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s83deff42f57f4a65806344c71101e894",
     "title": "アイリスオーヤマ TNI-M501H-B OSH fit ガチ落ち極渦洗浄 ラクとれLOW設計 一人暮らし 洗濯機 レビ",
     "name": "アイリスオーヤマ TNI-M501H-B OSH fit ガチ落ち極渦洗浄 ラクとれLOW設計 一人暮らし 洗濯機 レビ.md",
@@ -19742,10 +19742,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T11:40:36.415310+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "64b038e2-90d0-4a01-9e22-e830484f8fe5",
