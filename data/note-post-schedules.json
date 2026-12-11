@@ -19771,7 +19771,7 @@
   },
   {
     "id": "1503e3ea-9ca3-4315-b64e-837f20658416",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf4819a51c666476e885d6bc4dce8d70b",
     "title": "YIEEC スティッククリーナー レビュー比較まとめ",
     "name": "YIEEC スティッククリーナー レビュー比較まとめ.md",
@@ -19780,10 +19780,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T13:41:00.315167+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b55edc68-fd88-4304-8b7b-6476f895d704",
