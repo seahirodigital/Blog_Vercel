@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-11T09:26:05.961199+00:00",
+  "generatedAt": "2026-12-11T10:56:13.712485+00:00",
   "articleList": [
+    {
+      "id": "e0140428a1290c139d",
+      "url": "/articles/e0140428a1290c139d/",
+      "title": "AI企業の資金調達失敗で日本株に大打撃...今は〇〇一択です",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R1-ODTtMJgw",
+      "thumbnail": "https://i.ytimg.com/vi/R1-ODTtMJgw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T10:55:02.150148",
+      "recordedLabel": "2026.12.11 10:55",
+      "timeLabel": "2026.12.11 10:55",
+      "persons": [],
+      "lastModified": "2026-12-11T10:55:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s38e883a261a440dd8a842f62ffa7a4af"
+    },
     {
       "id": "2b6bf6ebdb6336ba42",
       "url": "/articles/2b6bf6ebdb6336ba42/",
@@ -12957,6 +12976,25 @@
     }
   ],
   "articles": {
+    "e0140428a1290c139d": {
+      "id": "e0140428a1290c139d",
+      "url": "/articles/e0140428a1290c139d/",
+      "title": "AI企業の資金調達失敗で日本株に大打撃...今は〇〇一択です",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=R1-ODTtMJgw",
+      "thumbnail": "https://i.ytimg.com/vi/R1-ODTtMJgw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T10:55:02.150148",
+      "recordedLabel": "2026.12.11 10:55",
+      "timeLabel": "2026.12.11 10:55",
+      "persons": [],
+      "lastModified": "2026-12-11T10:55:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s38e883a261a440dd8a842f62ffa7a4af"
+    },
     "2b6bf6ebdb6336ba42": {
       "id": "2b6bf6ebdb6336ba42",
       "url": "/articles/2b6bf6ebdb6336ba42/",
@@ -25914,6 +25952,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-11T10:55:02.150148"
+    },
+    {
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-11T09:25:00.791641"
@@ -25932,11 +25975,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-10T16:12:08.758331"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-10T09:25:16.989430"
     },
     {
       "name": "トウシル（楽天証券）",
