@@ -19600,7 +19600,7 @@
   },
   {
     "id": "95a82a85-bc31-4f75-b528-da0781ebc51a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s768f96e400d04199bb4e072f6ecd0d30",
     "title": "Audio Technica BP40 マイク XLR 超単一指向性 配信 ダイナミック レビュー比較まとめ",
     "name": "Audio Technica BP40 マイク XLR 超単一指向性 配信 ダイナミック レビュー比較まとめ.md",
@@ -19609,10 +19609,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T02:40:16.129630+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c403e87a-0ed7-4711-97c8-32252c17fa77",
