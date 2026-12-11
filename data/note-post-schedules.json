@@ -19752,7 +19752,7 @@
   },
   {
     "id": "64b038e2-90d0-4a01-9e22-e830484f8fe5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0c9513897627470498bcbdfb555d94f0",
     "title": "HiKOKI(ハイコーキ) FCR18DA(BG) レビュー比較まとめ",
     "name": "HiKOKI(ハイコーキ) FCR18DA(BG) レビュー比較まとめ.md",
@@ -19761,10 +19761,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T12:40:16.787094+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1503e3ea-9ca3-4315-b64e-837f20658416",
