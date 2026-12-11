@@ -19885,7 +19885,7 @@
   },
   {
     "id": "af1cf157-1658-45b7-9487-16a8d4a2aaa9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf42d270004454b53b71c9cb9df8afbdd",
     "title": "Audio Technica AT-SP3X ブックシェルフ スピーカー Bluetooth レビュー比較まとめ",
     "name": "Audio Technica AT-SP3X ブックシェルフ スピーカー Bluetooth レビュー比較まとめ.md",
@@ -19894,10 +19894,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T23:40:42.066119+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a4466dc4-a2b1-4b7f-a7cf-bb314b3ad0d3",
