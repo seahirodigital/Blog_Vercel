@@ -19790,7 +19790,7 @@
   },
   {
     "id": "b55edc68-fd88-4304-8b7b-6476f895d704",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa395d2ccc46f4d0fb38d8c73092cbbeb",
     "title": "Apple(アップル) 2026 Mac mini 12コアCPU、12コアGPUのM6チップ搭載デスクトップコンピュー",
     "name": "Apple(アップル) 2026 Mac mini 12コアCPU、12コアGPUのM6チップ搭載デスクトップコンピュー.md",
@@ -19799,10 +19799,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T14:40:42.772747+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a1e3a385-07b4-4738-9831-450d33526740",
