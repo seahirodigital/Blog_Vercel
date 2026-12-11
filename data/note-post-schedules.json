@@ -19543,7 +19543,7 @@
   },
   {
     "id": "33cbfc0b-761b-460d-a8f1-e70bbfe9487e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sabee1d0c27ae4450b5fa6ba05ef09f9a",
     "title": "Yuuscc 掃除機 レビュー比較まとめ",
     "name": "Yuuscc 掃除機 レビュー比較まとめ.md",
@@ -19552,10 +19552,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-10T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T00:35:56.973097+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "bc37e415-3251-4650-9683-075b67c17d3f",
