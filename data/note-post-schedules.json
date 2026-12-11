@@ -19581,7 +19581,7 @@
   },
   {
     "id": "c233a174-7a40-41f2-8cdf-0334badbf223",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s195036ba38354e2d8f431b0143d87dd5",
     "title": "アイリスオーヤマ スキマックス IUSN-S12B-W レビュー比較まとめ",
     "name": "アイリスオーヤマ スキマックス IUSN-S12B-W レビュー比較まとめ.md",
@@ -19590,10 +19590,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T01:40:10.385598+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "95a82a85-bc31-4f75-b528-da0781ebc51a",
