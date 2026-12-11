@@ -19676,7 +19676,7 @@
   },
   {
     "id": "04455079-1c94-4b72-83b6-ccef4b28083d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!seefc711506664c79b0fdfd532b336cfb",
     "title": "シャープ ES-K11C-WL 洗濯乾燥機 レビュー比較まとめ",
     "name": "シャープ ES-K11C-WL 洗濯乾燥機 レビュー比較まとめ.md",
@@ -19685,10 +19685,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T08:40:05.330147+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4a8a22a5-98e9-4cb3-8a33-0b772455f431",
