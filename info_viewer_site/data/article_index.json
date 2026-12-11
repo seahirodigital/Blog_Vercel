@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-10T23:48:46.827763+00:00",
+  "generatedAt": "2026-12-11T08:24:57.709653+00:00",
   "articleList": [
+    {
+      "id": "7d3d798bf65c4b7701",
+      "url": "/articles/7d3d798bf65c4b7701/",
+      "title": "岡崎良介×永濱利廣【タカ派FRB 円安修正難しいか『債券市場の小さな懸念』売上・経常上方修正トップ５価格転嫁しやすい業種｜生成AI・DC投資｜鈴木銘柄分析】12月11日公開※1月30日名古屋セミナー",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zQHaWDPgwcw",
+      "thumbnail": "https://i.ytimg.com/vi/zQHaWDPgwcw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T08:23:41.206136",
+      "recordedLabel": "2026.12.11 08:23",
+      "timeLabel": "2026.12.11 08:23",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-11T08:23:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s5c456028619f410c8c0e60974b7e9b3b"
+    },
     {
       "id": "0a700482248eb4ef22",
       "url": "/articles/0a700482248eb4ef22/",
@@ -12917,6 +12938,27 @@
     }
   ],
   "articles": {
+    "7d3d798bf65c4b7701": {
+      "id": "7d3d798bf65c4b7701",
+      "url": "/articles/7d3d798bf65c4b7701/",
+      "title": "岡崎良介×永濱利廣【タカ派FRB 円安修正難しいか『債券市場の小さな懸念』売上・経常上方修正トップ５価格転嫁しやすい業種｜生成AI・DC投資｜鈴木銘柄分析】12月11日公開※1月30日名古屋セミナー",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zQHaWDPgwcw",
+      "thumbnail": "https://i.ytimg.com/vi/zQHaWDPgwcw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-11T08:23:41.206136",
+      "recordedLabel": "2026.12.11 08:23",
+      "timeLabel": "2026.12.11 08:23",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-11T08:23:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s5c456028619f410c8c0e60974b7e9b3b"
+    },
     "0a700482248eb4ef22": {
       "id": "0a700482248eb4ef22",
       "url": "/articles/0a700482248eb4ef22/",
@@ -25834,6 +25876,11 @@
   },
   "channels": [
     {
+      "name": "マーケットマスターズ",
+      "tab": "マーケッ",
+      "latestAt": "2026-12-11T08:23:41.206136"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-10T23:46:59.799000"
@@ -25857,11 +25904,6 @@
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-10T09:24:29.360920"
-    },
-    {
-      "name": "マーケットマスターズ",
-      "tab": "マーケッ",
-      "latestAt": "2026-12-10T08:52:21.631055"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
