@@ -19828,7 +19828,7 @@
   },
   {
     "id": "9ff62d3e-7d47-4616-9da2-1674f921a8eb",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s94754823f2df4b1588ef196cee364ac8",
     "title": "シャープ 4T-C Q2 テレビ レビュー比較まとめ",
     "name": "シャープ 4T-C Q2 テレビ レビュー比較まとめ.md",
@@ -19837,10 +19837,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-11T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-11T20:40:39.040456+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "43b2f621-f570-47ff-9f64-2714a4dbc870",
