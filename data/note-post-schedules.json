@@ -20132,7 +20132,7 @@
   },
   {
     "id": "b24af881-9cfa-482b-a007-6491fb75f7e1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf2cbb08172cc42a39a27fdd179563850",
     "title": "アイリスオーヤマ IPD-4B-W レビュー比較まとめ",
     "name": "アイリスオーヤマ IPD-4B-W レビュー比較まとめ.md",
@@ -20141,10 +20141,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T16:40:40.582742+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "78c652ff-ff17-4bba-a81b-96fccdba9474",
