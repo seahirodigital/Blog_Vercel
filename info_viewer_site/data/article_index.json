@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-12T09:25:22.058229+00:00",
+  "generatedAt": "2026-12-12T23:25:45.209757+00:00",
   "articleList": [
+    {
+      "id": "4531a8a98603ff5abd",
+      "url": "/articles/4531a8a98603ff5abd/",
+      "title": "今から買うなら米国株？日本株？後田泰孝が語る「意外なお宝セクター」と数百倍の株価上昇を見つけるポイント",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=g5G6M2-yydA",
+      "thumbnail": "https://i.ytimg.com/vi/g5G6M2-yydA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-12T23:23:53.312818",
+      "recordedLabel": "2026.12.12 23:23",
+      "timeLabel": "2026.12.12 23:23",
+      "persons": [],
+      "lastModified": "2026-12-12T23:23:57Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s35cb3ee3af7941bcb7271119eef6296d"
+    },
     {
       "id": "f3ae446873e8c2d50e",
       "url": "/articles/f3ae446873e8c2d50e/",
@@ -13035,6 +13054,25 @@
     }
   ],
   "articles": {
+    "4531a8a98603ff5abd": {
+      "id": "4531a8a98603ff5abd",
+      "url": "/articles/4531a8a98603ff5abd/",
+      "title": "今から買うなら米国株？日本株？後田泰孝が語る「意外なお宝セクター」と数百倍の株価上昇を見つけるポイント",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=g5G6M2-yydA",
+      "thumbnail": "https://i.ytimg.com/vi/g5G6M2-yydA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-12T23:23:53.312818",
+      "recordedLabel": "2026.12.12 23:23",
+      "timeLabel": "2026.12.12 23:23",
+      "persons": [],
+      "lastModified": "2026-12-12T23:23:57Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s35cb3ee3af7941bcb7271119eef6296d"
+    },
     "f3ae446873e8c2d50e": {
       "id": "f3ae446873e8c2d50e",
       "url": "/articles/f3ae446873e8c2d50e/",
@@ -26070,14 +26108,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-12T23:23:53.312818"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-12T09:23:48.077347"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-11T23:53:37.918717"
     },
     {
       "name": "マーケットマスターズ",
