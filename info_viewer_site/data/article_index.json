@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-11T23:54:41.566170+00:00",
+  "generatedAt": "2026-12-12T09:25:22.058229+00:00",
   "articleList": [
+    {
+      "id": "f3ae446873e8c2d50e",
+      "url": "/articles/f3ae446873e8c2d50e/",
+      "title": "【要注意】ビットコイン暴落は株価下落のサイン？仮想通貨の暴落によって今後株式市場にとんでもないことが起こるかもしれません",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HyMcS_1tCPU",
+      "thumbnail": "https://i.ytimg.com/vi/HyMcS_1tCPU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-12T09:23:48.077347",
+      "recordedLabel": "2026.12.12 09:23",
+      "timeLabel": "2026.12.12 09:23",
+      "persons": [],
+      "lastModified": "2026-12-12T09:23:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s47e1f42b86df48279618cd4243fc36fc"
+    },
     {
       "id": "b1c743e7485966bb75",
       "url": "/articles/b1c743e7485966bb75/",
@@ -13016,6 +13035,25 @@
     }
   ],
   "articles": {
+    "f3ae446873e8c2d50e": {
+      "id": "f3ae446873e8c2d50e",
+      "url": "/articles/f3ae446873e8c2d50e/",
+      "title": "【要注意】ビットコイン暴落は株価下落のサイン？仮想通貨の暴落によって今後株式市場にとんでもないことが起こるかもしれません",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HyMcS_1tCPU",
+      "thumbnail": "https://i.ytimg.com/vi/HyMcS_1tCPU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-12T09:23:48.077347",
+      "recordedLabel": "2026.12.12 09:23",
+      "timeLabel": "2026.12.12 09:23",
+      "persons": [],
+      "lastModified": "2026-12-12T09:23:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s47e1f42b86df48279618cd4243fc36fc"
+    },
     "b1c743e7485966bb75": {
       "id": "b1c743e7485966bb75",
       "url": "/articles/b1c743e7485966bb75/",
@@ -26032,6 +26070,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-12T09:23:48.077347"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-11T23:53:37.918717"
@@ -26040,11 +26083,6 @@
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-11T11:28:40.696959"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-11T10:55:02.150148"
     },
     {
       "name": "イズミダイズム",
