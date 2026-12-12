@@ -20113,7 +20113,7 @@
   },
   {
     "id": "39d97b56-afcb-4171-8a5e-befebee19d20",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9b95436dd34d4352965f864d0354c60b",
     "title": "ベンキュージャパン BenQ Creative Pro PD デザイナー向け 4Kモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ Creative Pro PD デザイナー向け 4Kモニター レビュー比較まとめ.md",
@@ -20122,10 +20122,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T14:40:04.926759+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b24af881-9cfa-482b-a007-6491fb75f7e1",
