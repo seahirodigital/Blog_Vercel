@@ -20208,7 +20208,7 @@
   },
   {
     "id": "e60d5185-6a54-4c95-b770-d7a670345438",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sde76ceda419b4710a57bb9df27f75599",
     "title": "De'Longhi マグニフィカS ECAM22112B コーヒーメーカー レビュー比較まとめ",
     "name": "De'Longhi マグニフィカS ECAM22112B コーヒーメーカー レビュー比較まとめ.md",
@@ -20217,10 +20217,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T23:40:08.375176+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2716b279-d12b-4c29-a587-ee238afe32c2",
