@@ -20056,7 +20056,7 @@
   },
   {
     "id": "dfeb0911-92bb-4fc0-87fe-5ef50a495be9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2f9d2150362e4bbd86a474adca4904cf",
     "title": "アイリスオーヤマ DG-AW2718S-B レビュー比較まとめ",
     "name": "アイリスオーヤマ DG-AW2718S-B レビュー比較まとめ.md",
@@ -20065,10 +20065,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T11:40:40.252550+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7858280e-6ba5-4f91-ab78-5203741b8b06",
