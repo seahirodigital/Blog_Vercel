@@ -19999,7 +19999,7 @@
   },
   {
     "id": "5dbd4c11-56d0-47c2-9591-d51fca8e773c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0dec024f20f8456cbaf02a9ccdf396b7",
     "title": "HiKOKI WH12DCA(2JSB) インパクトドライバー レビュー比較まとめ",
     "name": "HiKOKI WH12DCA(2JSB) インパクトドライバー レビュー比較まとめ.md",
@@ -20008,10 +20008,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T08:40:17.038053+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1392da09-9740-41b8-b604-9c8bbb3f7f10",
