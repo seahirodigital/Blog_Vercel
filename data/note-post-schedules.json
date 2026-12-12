@@ -20189,7 +20189,7 @@
   },
   {
     "id": "df647f12-ec21-48c6-acb7-e3b6c3962474",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saca1ef71d8ab4a3eae5f15f586524332",
     "title": "アイリスオーヤマ IHC-T61-B レビュー比較まとめ",
     "name": "アイリスオーヤマ IHC-T61-B レビュー比較まとめ.md",
@@ -20198,10 +20198,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T23:21:44.001302+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e60d5185-6a54-4c95-b770-d7a670345438",
