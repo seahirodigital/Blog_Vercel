@@ -19923,7 +19923,7 @@
   },
   {
     "id": "1dd5712c-3db5-420d-a190-b03d201eb6ce",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6a75b9b98358407380effce286d6e1e6",
     "title": "Anker Solix PS100 Dual レビュー比較まとめ",
     "name": "Anker Solix PS100 Dual レビュー比較まとめ.md",
@@ -19932,10 +19932,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T02:40:28.602627+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4d3d7ec8-83f3-4489-898e-93d875532b2e",
