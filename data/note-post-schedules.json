@@ -19980,7 +19980,7 @@
   },
   {
     "id": "63a23640-db49-4c84-8f33-911b1237bd55",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s84ae75442b2043c1b3fe48d58cd7d713",
     "title": "Sony MDR-M1 モニターヘッドホン レビュー比較まとめ",
     "name": "Sony MDR-M1 モニターヘッドホン レビュー比較まとめ.md",
@@ -19989,10 +19989,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T07:40:33.406046+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5dbd4c11-56d0-47c2-9591-d51fca8e773c",
