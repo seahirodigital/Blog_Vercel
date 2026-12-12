@@ -20075,7 +20075,7 @@
   },
   {
     "id": "7858280e-6ba5-4f91-ab78-5203741b8b06",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3d348ed667ae47a88d903db0c5afb23e",
     "title": "Dyson PencilWash™ コードレス WR04 BC 水拭き掃除機 レビュー比較まとめ",
     "name": "Dyson PencilWash™ コードレス WR04 BC 水拭き掃除機 レビュー比較まとめ.md",
@@ -20084,10 +20084,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T12:40:06.042091+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "412b2522-56a9-4a90-a7c7-a82be725a50a",
