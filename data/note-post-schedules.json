@@ -19961,7 +19961,7 @@
   },
   {
     "id": "8e09f855-d3b6-4831-89cf-7d7d7ca84313",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4fa89a510df140a0a52897577dca998e",
     "title": "HiKOKI DH3640DB ハンマドリル レビュー比較まとめ",
     "name": "HiKOKI DH3640DB ハンマドリル レビュー比較まとめ.md",
@@ -19970,10 +19970,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T06:40:50.483167+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "63a23640-db49-4c84-8f33-911b1237bd55",
