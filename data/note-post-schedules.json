@@ -20151,7 +20151,7 @@
   },
   {
     "id": "78c652ff-ff17-4bba-a81b-96fccdba9474",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdbff5916d60f426287142886cdd3c6f4",
     "title": "パナソニック 43V型 倍速液晶 4K TV-43A90B VIERA FireTV搭載 テレビ レビュー比較まとめ",
     "name": "パナソニック 43V型 倍速液晶 4K TV-43A90B VIERA FireTV搭載 テレビ レビュー比較まとめ.md",
@@ -20160,10 +20160,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T20:40:29.604708+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d1ab23f0-127d-4604-8542-aa7eaf07ba72",
