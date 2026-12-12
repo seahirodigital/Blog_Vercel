@@ -19904,7 +19904,7 @@
   },
   {
     "id": "a4466dc4-a2b1-4b7f-a7cf-bb314b3ad0d3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9105310da88f47079523b9ff7abb7df1",
     "title": "シャープ CV-T190-W 除湿機 レビュー比較まとめ",
     "name": "シャープ CV-T190-W 除湿機 レビュー比較まとめ.md",
@@ -19913,10 +19913,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T01:40:18.284039+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1dd5712c-3db5-420d-a190-b03d201eb6ce",
