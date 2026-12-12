@@ -20094,7 +20094,7 @@
   },
   {
     "id": "412b2522-56a9-4a90-a7c7-a82be725a50a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5bd7205afdc84a1ca2a2dfb6814a0eb2",
     "title": "HiKOKI C5MEY レビュー比較まとめ",
     "name": "HiKOKI C5MEY レビュー比較まとめ.md",
@@ -20103,10 +20103,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-12T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-12T13:40:20.808357+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "39d97b56-afcb-4171-8a5e-befebee19d20",
