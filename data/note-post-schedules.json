@@ -20341,7 +20341,7 @@
   },
   {
     "id": "b5796fc1-8db8-49b5-b921-9e23fbf8e8b7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sec985c0a97ea4a94b58e5dbc5977bc38",
     "title": "BLUEAIR ダストマグネット 5440i 空気清浄機 レビュー比較まとめ",
     "name": "BLUEAIR ダストマグネット 5440i 空気清浄機 レビュー比較まとめ.md",
@@ -20350,10 +20350,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T09:40:37.162557+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0c190645-1735-48f2-9e38-a35fc5ad842d",
