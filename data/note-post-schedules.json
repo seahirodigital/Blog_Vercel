@@ -20493,7 +20493,7 @@
   },
   {
     "id": "daa32223-1ce4-4663-baf9-e6fb4b8dd88e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdafb10e637bc459682389344eb6cf35f",
     "title": "アイリスオーヤマ TNI-100A3-B 洗濯機 レビュー比較まとめ",
     "name": "アイリスオーヤマ TNI-100A3-B 洗濯機 レビュー比較まとめ.md",
@@ -20502,10 +20502,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T22:11:07.071015+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6638ac8f-34be-47cc-bac9-4585b76ad329",
