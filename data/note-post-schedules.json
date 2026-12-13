@@ -20360,7 +20360,7 @@
   },
   {
     "id": "0c190645-1735-48f2-9e38-a35fc5ad842d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s202928e876684adc9be0cd40416be6c2",
     "title": "Sony KJ-55X81L テレビ レビュー比較まとめ",
     "name": "Sony KJ-55X81L テレビ レビュー比較まとめ.md",
@@ -20369,10 +20369,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T10:40:31.967867+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ada00f66-3a7d-405c-a104-72930f055555",
