@@ -20322,7 +20322,7 @@
   },
   {
     "id": "3f4379ac-4028-4134-9243-afa76385709e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s363b311b5a8d420b8afd4e5810a8d2ae",
     "title": "アイリスオーヤマ CSB01-D レビュー比較まとめ",
     "name": "アイリスオーヤマ CSB01-D レビュー比較まとめ.md",
@@ -20331,10 +20331,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T08:41:00.568714+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b5796fc1-8db8-49b5-b921-9e23fbf8e8b7",
