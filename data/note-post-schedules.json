@@ -20417,7 +20417,7 @@
   },
   {
     "id": "a1f02f0e-dea6-4c07-94dc-5a3b81270505",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s11c92385d4c44cff87e55711939f52d0",
     "title": "HiKOKI EC1445H3(CTN) レビュー比較まとめ",
     "name": "HiKOKI EC1445H3(CTN) レビュー比較まとめ.md",
@@ -20426,10 +20426,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T13:40:39.838916+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0ea9450e-af60-46ef-8fb7-2c6b82568d8c",
