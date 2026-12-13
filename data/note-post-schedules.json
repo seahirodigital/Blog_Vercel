@@ -20398,7 +20398,7 @@
   },
   {
     "id": "784350be-7fe5-4593-926f-6c255fa2e4d3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1d459604830a45628543c60f1c839191",
     "title": "Dyson V12 Detect Slim Fluffy SV46 FF AM コードレス掃除機 レビュー比較まとめ",
     "name": "Dyson V12 Detect Slim Fluffy SV46 FF AM コードレス掃除機 レビュー比較まとめ.md",
@@ -20407,10 +20407,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T12:40:56.335346+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a1f02f0e-dea6-4c07-94dc-5a3b81270505",
