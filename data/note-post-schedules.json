@@ -20436,7 +20436,7 @@
   },
   {
     "id": "0ea9450e-af60-46ef-8fb7-2c6b82568d8c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8f5276a30f2d4dd9ae9c67796fd23e6f",
     "title": "Dyson Purifier Hot+Cool HP12 WG サーキュレーター レビュー比較まとめ",
     "name": "Dyson Purifier Hot+Cool HP12 WG サーキュレーター レビュー比較まとめ.md",
@@ -20445,10 +20445,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T14:40:23.440785+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "40c6f132-c4b3-4b88-97b7-b4a1ff44ddd8",
