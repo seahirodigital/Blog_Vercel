@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-12T23:25:45.209757+00:00",
+  "generatedAt": "2026-12-13T00:54:47.029312+00:00",
   "articleList": [
+    {
+      "id": "3a4472543d65bffcfe",
+      "url": "/articles/3a4472543d65bffcfe/",
+      "title": "金曜は米半導体反発 戻れない株の共通点. キオクシアはどっち？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UZ82ZsHIZ6E",
+      "thumbnail": "https://i.ytimg.com/vi/UZ82ZsHIZ6E/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-13T00:53:03.291670",
+      "recordedLabel": "2026.12.13 00:53",
+      "timeLabel": "2026.12.13 00:53",
+      "persons": [],
+      "lastModified": "2026-12-13T00:53:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s890735af76164c788f747ad00da55444"
+    },
     {
       "id": "4531a8a98603ff5abd",
       "url": "/articles/4531a8a98603ff5abd/",
@@ -13054,6 +13073,25 @@
     }
   ],
   "articles": {
+    "3a4472543d65bffcfe": {
+      "id": "3a4472543d65bffcfe",
+      "url": "/articles/3a4472543d65bffcfe/",
+      "title": "金曜は米半導体反発 戻れない株の共通点. キオクシアはどっち？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UZ82ZsHIZ6E",
+      "thumbnail": "https://i.ytimg.com/vi/UZ82ZsHIZ6E/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-13T00:53:03.291670",
+      "recordedLabel": "2026.12.13 00:53",
+      "timeLabel": "2026.12.13 00:53",
+      "persons": [],
+      "lastModified": "2026-12-13T00:53:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s890735af76164c788f747ad00da55444"
+    },
     "4531a8a98603ff5abd": {
       "id": "4531a8a98603ff5abd",
       "url": "/articles/4531a8a98603ff5abd/",
@@ -26108,6 +26146,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-13T00:53:03.291670"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-12T23:23:53.312818"
@@ -26126,11 +26169,6 @@
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-11T09:25:00.791641"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-10T16:12:08.758331"
     },
     {
       "name": "トウシル（楽天証券）",
