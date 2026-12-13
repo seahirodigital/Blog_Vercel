@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-13T00:54:47.029312+00:00",
+  "generatedAt": "2026-12-13T09:27:17.929371+00:00",
   "articleList": [
+    {
+      "id": "266699471af0e102c9",
+      "url": "/articles/266699471af0e102c9/",
+      "title": "【防衛株】重工3社で今買うならどこ？三菱重工・川崎重工・IHIを徹底比較。元機関投資家の視点で徹底解説します。",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=B739y-sJWQ4",
+      "thumbnail": "https://i.ytimg.com/vi/B739y-sJWQ4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-13T09:24:54.368504",
+      "recordedLabel": "2026.12.13 09:24",
+      "timeLabel": "2026.12.13 09:24",
+      "persons": [],
+      "lastModified": "2026-12-13T09:25:01Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9c14f5f41b284aed9e1adff8485361b6"
+    },
     {
       "id": "3a4472543d65bffcfe",
       "url": "/articles/3a4472543d65bffcfe/",
@@ -13073,6 +13092,25 @@
     }
   ],
   "articles": {
+    "266699471af0e102c9": {
+      "id": "266699471af0e102c9",
+      "url": "/articles/266699471af0e102c9/",
+      "title": "【防衛株】重工3社で今買うならどこ？三菱重工・川崎重工・IHIを徹底比較。元機関投資家の視点で徹底解説します。",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=B739y-sJWQ4",
+      "thumbnail": "https://i.ytimg.com/vi/B739y-sJWQ4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-13T09:24:54.368504",
+      "recordedLabel": "2026.12.13 09:24",
+      "timeLabel": "2026.12.13 09:24",
+      "persons": [],
+      "lastModified": "2026-12-13T09:25:01Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9c14f5f41b284aed9e1adff8485361b6"
+    },
     "3a4472543d65bffcfe": {
       "id": "3a4472543d65bffcfe",
       "url": "/articles/3a4472543d65bffcfe/",
@@ -26146,6 +26184,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-13T09:24:54.368504"
+    },
+    {
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-13T00:53:03.291670"
@@ -26154,11 +26197,6 @@
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-12T23:23:53.312818"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-12T09:23:48.077347"
     },
     {
       "name": "マーケットマスターズ",
