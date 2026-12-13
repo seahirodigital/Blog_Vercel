@@ -20227,7 +20227,7 @@
   },
   {
     "id": "2716b279-d12b-4c29-a587-ee238afe32c2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdb022725e44b42989df99e99b9e66cb5",
     "title": "Anker Solix C en 2 防塵・防水バッグセット レビュー比較まとめ",
     "name": "Anker Solix C en 2 防塵・防水バッグセット レビュー比較まとめ.md",
@@ -20236,10 +20236,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T01:40:34.099392+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "25809be0-cc08-4eaf-b8a9-19387ea4ef00",
