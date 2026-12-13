@@ -20265,7 +20265,7 @@
   },
   {
     "id": "c476f9b3-2ce1-4ce3-a39e-3951a4b5c2cd",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdefadb58282c4fda86ac2b9d7d2e02c5",
     "title": "MOVA P50 Ultra ロボット掃除機 レビュー比較まとめ",
     "name": "MOVA P50 Ultra ロボット掃除機 レビュー比較まとめ.md",
@@ -20274,10 +20274,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T03:40:58.051376+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a2234925-abf1-411e-9eee-50d2929fd941",
