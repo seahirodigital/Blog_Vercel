@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-13T09:27:17.929371+00:00",
+  "generatedAt": "2026-12-13T23:28:28.861955+00:00",
   "articleList": [
+    {
+      "id": "597d8148ecf996360c",
+      "url": "/articles/597d8148ecf996360c/",
+      "title": "【12月14日 朝会LIVE】今週は年末相場の重要局面！日銀金融政策決定会合・マイクロン決算に注目！株式市場を左右する重要経済スケジュールを徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NUELptt0WZ4",
+      "thumbnail": "https://i.ytimg.com/vi/NUELptt0WZ4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-13T23:26:50.980118",
+      "recordedLabel": "2026.12.13 23:26",
+      "timeLabel": "2026.12.13 23:26",
+      "persons": [],
+      "lastModified": "2026-12-13T23:26:56Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se010837a25814337adf0ac8427a3bade"
+    },
     {
       "id": "266699471af0e102c9",
       "url": "/articles/266699471af0e102c9/",
@@ -13092,6 +13111,25 @@
     }
   ],
   "articles": {
+    "597d8148ecf996360c": {
+      "id": "597d8148ecf996360c",
+      "url": "/articles/597d8148ecf996360c/",
+      "title": "【12月14日 朝会LIVE】今週は年末相場の重要局面！日銀金融政策決定会合・マイクロン決算に注目！株式市場を左右する重要経済スケジュールを徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NUELptt0WZ4",
+      "thumbnail": "https://i.ytimg.com/vi/NUELptt0WZ4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-13T23:26:50.980118",
+      "recordedLabel": "2026.12.13 23:26",
+      "timeLabel": "2026.12.13 23:26",
+      "persons": [],
+      "lastModified": "2026-12-13T23:26:56Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se010837a25814337adf0ac8427a3bade"
+    },
     "266699471af0e102c9": {
       "id": "266699471af0e102c9",
       "url": "/articles/266699471af0e102c9/",
@@ -26184,6 +26222,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-13T23:26:50.980118"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-13T09:24:54.368504"
@@ -26192,11 +26235,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-13T00:53:03.291670"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-12T23:23:53.312818"
     },
     {
       "name": "マーケットマスターズ",
