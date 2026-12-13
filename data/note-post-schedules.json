@@ -20303,7 +20303,7 @@
   },
   {
     "id": "9eca8af8-019e-43f8-9b32-e331346498d9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se4b5338851aa41dbba4006a1fc4e0c74",
     "title": "EF ECOFLOW EcoFlow DELTA Pro3 エクストラバッテリー 4096Wh レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow DELTA Pro3 エクストラバッテリー 4096Wh レビュー比較まとめ.md",
@@ -20312,10 +20312,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T07:40:22.113293+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3f4379ac-4028-4134-9243-afa76385709e",
