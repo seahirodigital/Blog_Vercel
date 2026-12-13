@@ -20379,7 +20379,7 @@
   },
   {
     "id": "ada00f66-3a7d-405c-a104-72930f055555",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se5f80063a167485eac7e75fa511cffed",
     "title": "Audio Technica AT-LP120XBT-USB ダイレクトドライブ Bluetooth 有線 レコードプレ",
     "name": "Audio Technica AT-LP120XBT-USB ダイレクトドライブ Bluetooth 有線 レコードプレ.md",
@@ -20388,10 +20388,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T11:40:13.666644+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "784350be-7fe5-4593-926f-6c255fa2e4d3",
