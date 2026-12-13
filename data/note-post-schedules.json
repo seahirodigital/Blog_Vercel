@@ -20531,7 +20531,7 @@
   },
   {
     "id": "50c55307-312c-411e-bf73-f7d6b963067f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbd159800990547adb201ef660d19b3bd",
     "title": "Dyson(ダイソン) Airstrait™ ジャスパープラム (HT01 JPPL G) ストレイトナー レビュー比較",
     "name": "Dyson(ダイソン) Airstrait™ ジャスパープラム (HT01 JPPL G) ストレイトナー レビュー比較.md",
@@ -20540,10 +20540,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T23:40:18.861568+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a5d09136-648a-44b9-b360-5338a38263ad",
