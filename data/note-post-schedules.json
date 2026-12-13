@@ -20284,7 +20284,7 @@
   },
   {
     "id": "a2234925-abf1-411e-9eee-50d2929fd941",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc5ac82494d934a30a31085da29d4e2ee",
     "title": "Dyson(ダイソン) Supersonic Nural™ Shine HD16 VLP AM ヘアドライヤー レビュー",
     "name": "Dyson(ダイソン) Supersonic Nural™ Shine HD16 VLP AM ヘアドライヤー レビュー.md",
@@ -20293,10 +20293,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T06:40:45.372137+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9eca8af8-019e-43f8-9b32-e331346498d9",
