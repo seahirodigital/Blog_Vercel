@@ -20246,7 +20246,7 @@
   },
   {
     "id": "25809be0-cc08-4eaf-b8a9-19387ea4ef00",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s24af43f15fbd485f82e748a4e026df9f",
     "title": "HiKOKI(ハイコーキ) UM36DA(NN) かくはん機 レビュー比較まとめ",
     "name": "HiKOKI(ハイコーキ) UM36DA(NN) かくはん機 レビュー比較まとめ.md",
@@ -20255,10 +20255,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T02:40:47.767296+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c476f9b3-2ce1-4ce3-a39e-3951a4b5c2cd",
