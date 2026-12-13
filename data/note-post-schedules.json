@@ -20512,7 +20512,7 @@
   },
   {
     "id": "6638ac8f-34be-47cc-bac9-4585b76ad329",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s991a67a3dd6e4492bba748960e0b52cf",
     "title": "Sony HT-BD50 サウンドバー レビュー比較まとめ",
     "name": "Sony HT-BD50 サウンドバー レビュー比較まとめ.md",
@@ -20521,10 +20521,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-13T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-13T22:40:31.532166+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "50c55307-312c-411e-bf73-f7d6b963067f",
