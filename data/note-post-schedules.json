@@ -20835,7 +20835,7 @@
   },
   {
     "id": "f150e9f4-2ebe-4046-ae35-5854656a8f05",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se1ee31e30d56411a8844deaa13b0251d",
     "title": "日立 PV-BL1A2 K 掃除機 レビュー比較まとめ",
     "name": "日立 PV-BL1A2 K 掃除機 レビュー比較まとめ.md",
@@ -20844,10 +20844,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T22:40:34.123995+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b1912653-5394-466c-ab32-945612c803af",
