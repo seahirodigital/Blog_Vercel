@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-14T09:24:53.746377+00:00",
+  "generatedAt": "2026-12-14T10:55:23.650764+00:00",
   "articleList": [
+    {
+      "id": "2e5794b1c3093e3f43",
+      "url": "/articles/2e5794b1c3093e3f43/",
+      "title": "17日金曜日には要注意！今年最後の〇〇日です",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZvAVD3V1y48",
+      "thumbnail": "https://i.ytimg.com/vi/ZvAVD3V1y48/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T10:53:59.500232",
+      "recordedLabel": "2026.12.14 10:53",
+      "timeLabel": "2026.12.14 10:53",
+      "persons": [],
+      "lastModified": "2026-12-14T10:54:04Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se384a4c59db94324b182ef4509d65a26"
+    },
     {
       "id": "7b567a5f7c88056125",
       "url": "/articles/7b567a5f7c88056125/",
@@ -13130,6 +13149,25 @@
     }
   ],
   "articles": {
+    "2e5794b1c3093e3f43": {
+      "id": "2e5794b1c3093e3f43",
+      "url": "/articles/2e5794b1c3093e3f43/",
+      "title": "17日金曜日には要注意！今年最後の〇〇日です",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ZvAVD3V1y48",
+      "thumbnail": "https://i.ytimg.com/vi/ZvAVD3V1y48/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T10:53:59.500232",
+      "recordedLabel": "2026.12.14 10:53",
+      "timeLabel": "2026.12.14 10:53",
+      "persons": [],
+      "lastModified": "2026-12-14T10:54:04Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se384a4c59db94324b182ef4509d65a26"
+    },
     "7b567a5f7c88056125": {
       "id": "7b567a5f7c88056125",
       "url": "/articles/7b567a5f7c88056125/",
@@ -26260,6 +26298,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-14T10:53:59.500232"
+    },
+    {
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-14T09:23:13.615323"
@@ -26268,11 +26311,6 @@
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-13T23:26:50.980118"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-13T09:24:54.368504"
     },
     {
       "name": "YTの投資銀行",
