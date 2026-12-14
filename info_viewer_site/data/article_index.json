@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-13T23:28:28.861955+00:00",
+  "generatedAt": "2026-12-14T09:24:53.746377+00:00",
   "articleList": [
+    {
+      "id": "7b567a5f7c88056125",
+      "url": "/articles/7b567a5f7c88056125/",
+      "title": "【オルカン】積立投資本当に「オルカン」が最適解？｜あなたのつみたてNISAは大丈夫？本当のインデックス投資の考え方｜1本で行くか組み合わせるか!?【元機関投資家×ファンドアナリストが解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IEKDY0pDeF0",
+      "thumbnail": "https://i.ytimg.com/vi/IEKDY0pDeF0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T09:23:13.615323",
+      "recordedLabel": "2026.12.14 09:23",
+      "timeLabel": "2026.12.14 09:23",
+      "persons": [],
+      "lastModified": "2026-12-14T09:23:19Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sb8efb9acfedc41619bb5a96f2dc4ca17"
+    },
     {
       "id": "597d8148ecf996360c",
       "url": "/articles/597d8148ecf996360c/",
@@ -13111,6 +13130,25 @@
     }
   ],
   "articles": {
+    "7b567a5f7c88056125": {
+      "id": "7b567a5f7c88056125",
+      "url": "/articles/7b567a5f7c88056125/",
+      "title": "【オルカン】積立投資本当に「オルカン」が最適解？｜あなたのつみたてNISAは大丈夫？本当のインデックス投資の考え方｜1本で行くか組み合わせるか!?【元機関投資家×ファンドアナリストが解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IEKDY0pDeF0",
+      "thumbnail": "https://i.ytimg.com/vi/IEKDY0pDeF0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T09:23:13.615323",
+      "recordedLabel": "2026.12.14 09:23",
+      "timeLabel": "2026.12.14 09:23",
+      "persons": [],
+      "lastModified": "2026-12-14T09:23:19Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sb8efb9acfedc41619bb5a96f2dc4ca17"
+    },
     "597d8148ecf996360c": {
       "id": "597d8148ecf996360c",
       "url": "/articles/597d8148ecf996360c/",
@@ -26222,6 +26260,11 @@
   },
   "channels": [
     {
+      "name": "イズミダイズム",
+      "tab": "イズミダ",
+      "latestAt": "2026-12-14T09:23:13.615323"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-13T23:26:50.980118"
@@ -26240,11 +26283,6 @@
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-11T11:28:40.696959"
-    },
-    {
-      "name": "イズミダイズム",
-      "tab": "イズミダ",
-      "latestAt": "2026-12-11T09:25:00.791641"
     },
     {
       "name": "トウシル（楽天証券）",
