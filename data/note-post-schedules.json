@@ -20664,7 +20664,7 @@
   },
   {
     "id": "9a6286a7-7385-48e6-8a9e-c4fd47168d42",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf1dc8dec0f1940249691abf0f490719f",
     "title": "パナソニック EZ7521F07D-B 充電スティックインパクトドライバー レビュー比較まとめ",
     "name": "パナソニック EZ7521F07D-B 充電スティックインパクトドライバー レビュー比較まとめ.md",
@@ -20673,10 +20673,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T09:40:11.553852+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2bcee7a8-d06d-4b91-b76f-5a004094ff15",
