@@ -20721,7 +20721,7 @@
   },
   {
     "id": "c5bed1af-3cf1-48c3-88b3-62794a789465",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5846670c112e4626b046c208ed7245d5",
     "title": "ベンキュージャパン BenQ GW2790QT WQHD IPS USB Type-C(65W給電) 高さ調整・回転 ア",
     "name": "ベンキュージャパン BenQ GW2790QT WQHD IPS USB Type-C(65W給電) 高さ調整・回転 ア.md",
@@ -20730,10 +20730,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T12:40:07.763313+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0721bf4a-0403-4598-9ad7-dadc9fc21c11",
