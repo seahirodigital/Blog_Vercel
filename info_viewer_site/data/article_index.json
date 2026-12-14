@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-14T13:55:36.753454+00:00",
+  "generatedAt": "2026-12-14T23:31:46.965386+00:00",
   "articleList": [
+    {
+      "id": "a5826ba6706a1a655b",
+      "url": "/articles/a5826ba6706a1a655b/",
+      "title": "【朝会LIVE】米金融株の下落止まらず！逆イールド常態化で景気後退懸念が強まる！？マイクロン・サンディスクなどメモリ関連株上昇！オラクル決算速報＆日本株の展望を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WqQa5817bVA",
+      "thumbnail": "https://i.ytimg.com/vi/WqQa5817bVA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T23:30:11.788619",
+      "recordedLabel": "2026.12.14 23:30",
+      "timeLabel": "2026.12.14 23:30",
+      "persons": [],
+      "lastModified": "2026-12-14T23:30:17Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s79cbd63435984696be061e82b143fb80"
+    },
     {
       "id": "57772cb9f084c2d53e",
       "url": "/articles/57772cb9f084c2d53e/",
@@ -13187,6 +13206,25 @@
     }
   ],
   "articles": {
+    "a5826ba6706a1a655b": {
+      "id": "a5826ba6706a1a655b",
+      "url": "/articles/a5826ba6706a1a655b/",
+      "title": "【朝会LIVE】米金融株の下落止まらず！逆イールド常態化で景気後退懸念が強まる！？マイクロン・サンディスクなどメモリ関連株上昇！オラクル決算速報＆日本株の展望を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WqQa5817bVA",
+      "thumbnail": "https://i.ytimg.com/vi/WqQa5817bVA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T23:30:11.788619",
+      "recordedLabel": "2026.12.14 23:30",
+      "timeLabel": "2026.12.14 23:30",
+      "persons": [],
+      "lastModified": "2026-12-14T23:30:17Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s79cbd63435984696be061e82b143fb80"
+    },
     "57772cb9f084c2d53e": {
       "id": "57772cb9f084c2d53e",
       "url": "/articles/57772cb9f084c2d53e/",
@@ -26374,14 +26412,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-14T23:30:11.788619"
+    },
+    {
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-14T13:54:03.796285"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-14T10:57:02.259379"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
