@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-14T10:58:25.906542+00:00",
+  "generatedAt": "2026-12-14T13:55:36.753454+00:00",
   "articleList": [
+    {
+      "id": "57772cb9f084c2d53e",
+      "url": "/articles/57772cb9f084c2d53e/",
+      "title": "LIVE  マーケットアップデート　日経1118円リバウンド　半導体株だけでなく全面高　今後もこの展開は続くか？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6xEaf9vO5PA",
+      "thumbnail": "https://i.ytimg.com/vi/6xEaf9vO5PA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T13:54:03.796285",
+      "recordedLabel": "2026.12.14 13:54",
+      "timeLabel": "2026.12.14 13:54",
+      "persons": [],
+      "lastModified": "2026-12-14T13:54:08Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s5b13ecd245bd4cf1ab5f0cfdf4a432b6"
+    },
     {
       "id": "77f961f74dc736a537",
       "url": "/articles/77f961f74dc736a537/",
@@ -13168,6 +13187,25 @@
     }
   ],
   "articles": {
+    "57772cb9f084c2d53e": {
+      "id": "57772cb9f084c2d53e",
+      "url": "/articles/57772cb9f084c2d53e/",
+      "title": "LIVE  マーケットアップデート　日経1118円リバウンド　半導体株だけでなく全面高　今後もこの展開は続くか？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6xEaf9vO5PA",
+      "thumbnail": "https://i.ytimg.com/vi/6xEaf9vO5PA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T13:54:03.796285",
+      "recordedLabel": "2026.12.14 13:54",
+      "timeLabel": "2026.12.14 13:54",
+      "persons": [],
+      "lastModified": "2026-12-14T13:54:08Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s5b13ecd245bd4cf1ab5f0cfdf4a432b6"
+    },
     "77f961f74dc736a537": {
       "id": "77f961f74dc736a537",
       "url": "/articles/77f961f74dc736a537/",
@@ -26336,6 +26374,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-14T13:54:03.796285"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-14T10:57:02.259379"
@@ -26349,11 +26392,6 @@
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-14T09:23:13.615323"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-13T00:53:03.291670"
     },
     {
       "name": "マーケットマスターズ",
