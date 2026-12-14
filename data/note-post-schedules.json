@@ -20816,7 +20816,7 @@
   },
   {
     "id": "1b0ac755-713c-4bf4-b613-993cffe13699",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s28dfaf4c98254c0f8761d5522cdfbbb2",
     "title": "アイロボット(iRobot) ルンバ(Roomba)205 DustCompactor Combo ロボット ( ) ロ",
     "name": "アイロボット(iRobot) ルンバ(Roomba)205 DustCompactor Combo ロボット ( ) ロ.md",
@@ -20825,10 +20825,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T21:40:52.314999+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f150e9f4-2ebe-4046-ae35-5854656a8f05",
