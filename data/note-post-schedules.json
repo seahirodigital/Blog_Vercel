@@ -20626,7 +20626,7 @@
   },
   {
     "id": "d91889ed-c89b-4b24-9a08-f068da69e08a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!safa8f90779ec4112bc858129917e6476",
     "title": "De'Longhi 全自動コーヒーマシン リヴェリア EXAM44035B レビュー比較まとめ",
     "name": "De'Longhi 全自動コーヒーマシン リヴェリア EXAM44035B レビュー比較まとめ.md",
@@ -20635,10 +20635,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T07:40:06.159780+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "dffe2b08-fd8a-467a-9dc3-22dc4895337c",
