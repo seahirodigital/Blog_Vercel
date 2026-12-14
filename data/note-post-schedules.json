@@ -20759,7 +20759,7 @@
   },
   {
     "id": "a580c03b-e06f-4668-9d6c-28e53ad96649",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s565cd1cd7e8242968a42de46c5da1b99",
     "title": "Dyson(ダイソン) Dyson V8 Origin (SV25 RD2 AM) コードレススティック掃除機 サイクロ",
     "name": "Dyson(ダイソン) Dyson V8 Origin (SV25 RD2 AM) コードレススティック掃除機 サイクロ.md",
@@ -20768,10 +20768,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T14:41:00.177355+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c6f35814-d110-41d8-a8fd-7cd09ba4783b",
