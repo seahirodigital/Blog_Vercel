@@ -20550,7 +20550,7 @@
   },
   {
     "id": "a5d09136-648a-44b9-b360-5338a38263ad",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s92b664355b7a4455adc615cd3cdd4452",
     "title": "Makita CL280 FDZW コードレス掃除機 レビュー比較まとめ",
     "name": "Makita CL280 FDZW コードレス掃除機 レビュー比較まとめ.md",
@@ -20559,10 +20559,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T01:40:49.660310+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d4cf44d0-ba2c-4569-988a-1287d6b9a0c7",
