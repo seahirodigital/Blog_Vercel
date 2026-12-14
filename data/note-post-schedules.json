@@ -20683,7 +20683,7 @@
   },
   {
     "id": "2bcee7a8-d06d-4b91-b76f-5a004094ff15",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa1cce27f2cb149d7b249cf4e2e880c1f",
     "title": "Dyson ダイソン V12 Detect Slim Absolute (SV46 ABL2 AM) ハンディクリーナー",
     "name": "Dyson ダイソン V12 Detect Slim Absolute (SV46 ABL2 AM) ハンディクリーナー.md",
@@ -20692,10 +20692,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T10:40:10.402186+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "975ba406-c11f-4f87-be23-16393cd4731a",
