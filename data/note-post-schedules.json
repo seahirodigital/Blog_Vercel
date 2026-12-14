@@ -20740,7 +20740,7 @@
   },
   {
     "id": "0721bf4a-0403-4598-9ad7-dadc9fc21c11",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s91eef0e57b8546e3a49aaba3b24c0f78",
     "title": "シャープ KI-TX70-W 空気清浄機 レビュー比較まとめ",
     "name": "シャープ KI-TX70-W 空気清浄機 レビュー比較まとめ.md",
@@ -20749,10 +20749,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T13:40:10.411006+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a580c03b-e06f-4668-9d6c-28e53ad96649",
