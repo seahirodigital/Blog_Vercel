@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-14T10:55:23.650764+00:00",
+  "generatedAt": "2026-12-14T10:58:25.906542+00:00",
   "articleList": [
+    {
+      "id": "77f961f74dc736a537",
+      "url": "/articles/77f961f74dc736a537/",
+      "title": "【日経平均＋1118円の大幅反発！】ソフトバンクG急騰！OpenAIが2027年初めにIPO視野との報道！日銀短観5年ぶり高水準、AI・半導体需要が牽引！REIT指数も大幅高【夜の振り返りLive】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=e8nU6zkxxv0",
+      "thumbnail": "https://i.ytimg.com/vi/e8nU6zkxxv0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T10:57:02.259379",
+      "recordedLabel": "2026.12.14 10:57",
+      "timeLabel": "2026.12.14 10:57",
+      "persons": [],
+      "lastModified": "2026-12-14T10:57:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s18bf7fe68e464d4595e44f26f87ff20f"
+    },
     {
       "id": "2e5794b1c3093e3f43",
       "url": "/articles/2e5794b1c3093e3f43/",
@@ -13149,6 +13168,25 @@
     }
   ],
   "articles": {
+    "77f961f74dc736a537": {
+      "id": "77f961f74dc736a537",
+      "url": "/articles/77f961f74dc736a537/",
+      "title": "【日経平均＋1118円の大幅反発！】ソフトバンクG急騰！OpenAIが2027年初めにIPO視野との報道！日銀短観5年ぶり高水準、AI・半導体需要が牽引！REIT指数も大幅高【夜の振り返りLive】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=e8nU6zkxxv0",
+      "thumbnail": "https://i.ytimg.com/vi/e8nU6zkxxv0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-14T10:57:02.259379",
+      "recordedLabel": "2026.12.14 10:57",
+      "timeLabel": "2026.12.14 10:57",
+      "persons": [],
+      "lastModified": "2026-12-14T10:57:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s18bf7fe68e464d4595e44f26f87ff20f"
+    },
     "2e5794b1c3093e3f43": {
       "id": "2e5794b1c3093e3f43",
       "url": "/articles/2e5794b1c3093e3f43/",
@@ -26298,6 +26336,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-14T10:57:02.259379"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-14T10:53:59.500232"
@@ -26306,11 +26349,6 @@
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-14T09:23:13.615323"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-13T23:26:50.980118"
     },
     {
       "name": "YTの投資銀行",
