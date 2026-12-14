@@ -20645,7 +20645,7 @@
   },
   {
     "id": "dffe2b08-fd8a-467a-9dc3-22dc4895337c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc39fa4ca85be4becb93b4bfcdefa1232",
     "title": "Anker Solix PS100 Compact Portable Solar Panel 100Wソーラーパネル レ",
     "name": "Anker Solix PS100 Compact Portable Solar Panel 100Wソーラーパネル レ.md",
@@ -20654,10 +20654,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T08:40:13.960764+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9a6286a7-7385-48e6-8a9e-c4fd47168d42",
