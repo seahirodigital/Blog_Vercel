@@ -20588,7 +20588,7 @@
   },
   {
     "id": "05e6f93e-c1c0-401f-b2a4-75acd476075e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4af7f892d7c04b9d8940bb065a93c21c",
     "title": "Dyson(ダイソン) Airstrait™ストレイトナー (HT01 KP AM) + コーム 2点セット レビュー比",
     "name": "Dyson(ダイソン) Airstrait™ストレイトナー (HT01 KP AM) + コーム 2点セット レビュー比.md",
@@ -20597,10 +20597,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-14T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-14T03:40:57.734012+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "cd8776f6-c935-4cfc-8988-467f6c8a3c65",
