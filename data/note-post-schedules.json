@@ -20854,7 +20854,7 @@
   },
   {
     "id": "b1912653-5394-466c-ab32-945612c803af",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!secd5f5a4d44b4d698382d48c5c73a2ec",
     "title": "Braun iO9 電動歯ブラシ レビュー比較まとめ",
     "name": "Braun iO9 電動歯ブラシ レビュー比較まとめ.md",
@@ -20863,10 +20863,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T03:59:45.202181+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9435f897-34ca-4bf1-b8c2-bd6bb7775496",
