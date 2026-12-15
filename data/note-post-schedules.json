@@ -21006,7 +21006,7 @@
   },
   {
     "id": "5ce70d20-4280-459f-bfe6-42625305a157",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scf65e38e1f1b44b08e068ba6ce044ca7",
     "title": "Anker Solix C en 2 & BP2000 レビュー比較まとめ",
     "name": "Anker Solix C en 2 & BP2000 レビュー比較まとめ.md",
@@ -21015,10 +21015,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T10:40:57.017187+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "89e7044a-673f-496f-9907-b6a46f61ea18",
