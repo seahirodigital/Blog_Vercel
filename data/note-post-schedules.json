@@ -21025,7 +21025,7 @@
   },
   {
     "id": "89e7044a-673f-496f-9907-b6a46f61ea18",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7bba9b4cebda4603bb49b1733359b6b4",
     "title": "BLUEAIR Blue Max 3250i 空気清浄機 レビュー比較まとめ",
     "name": "BLUEAIR Blue Max 3250i 空気清浄機 レビュー比較まとめ.md",
@@ -21034,10 +21034,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T15:06:27.168839+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "92b38ee0-a2f8-4f43-a97d-1a81a7e14558",
