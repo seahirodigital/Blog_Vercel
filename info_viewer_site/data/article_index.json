@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-14T23:31:46.965386+00:00",
+  "generatedAt": "2026-12-15T06:54:51.718411+00:00",
   "articleList": [
+    {
+      "id": "1be7ff7cdf1d8f0238",
+      "url": "/articles/1be7ff7cdf1d8f0238/",
+      "title": "【テキサス州が現物4.1トン買い】ゴールド現物回帰＆自国保有の動き（貴金属スペシャリスト 池水雄一さん） [ウィークリーゴールド]",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=08oPupSwjv0",
+      "thumbnail": "https://i.ytimg.com/vi/08oPupSwjv0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T06:53:40.485255",
+      "recordedLabel": "2026.12.15 06:53",
+      "timeLabel": "2026.12.15 06:53",
+      "persons": [
+        "池水雄一"
+      ],
+      "lastModified": "2026-12-15T06:53:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s1a615ceaa1b44362949ab30b0f68d6e2"
+    },
     {
       "id": "a5826ba6706a1a655b",
       "url": "/articles/a5826ba6706a1a655b/",
@@ -13206,6 +13227,27 @@
     }
   ],
   "articles": {
+    "1be7ff7cdf1d8f0238": {
+      "id": "1be7ff7cdf1d8f0238",
+      "url": "/articles/1be7ff7cdf1d8f0238/",
+      "title": "【テキサス州が現物4.1トン買い】ゴールド現物回帰＆自国保有の動き（貴金属スペシャリスト 池水雄一さん） [ウィークリーゴールド]",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=08oPupSwjv0",
+      "thumbnail": "https://i.ytimg.com/vi/08oPupSwjv0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T06:53:40.485255",
+      "recordedLabel": "2026.12.15 06:53",
+      "timeLabel": "2026.12.15 06:53",
+      "persons": [
+        "池水雄一"
+      ],
+      "lastModified": "2026-12-15T06:53:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s1a615ceaa1b44362949ab30b0f68d6e2"
+    },
     "a5826ba6706a1a655b": {
       "id": "a5826ba6706a1a655b",
       "url": "/articles/a5826ba6706a1a655b/",
@@ -26412,6 +26454,11 @@
   },
   "channels": [
     {
+      "name": "なるほど投資ゼミ（大橋ひろこ",
+      "tab": "なるほど",
+      "latestAt": "2026-12-15T06:53:40.485255"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-14T23:30:11.788619"
@@ -26440,11 +26487,6 @@
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-10T09:24:29.360920"
-    },
-    {
-      "name": "なるほど投資ゼミ（大橋ひろこ",
-      "tab": "なるほど",
-      "latestAt": "2026-12-10T08:24:42.844295"
     },
     {
       "name": "ゆたかTV",
