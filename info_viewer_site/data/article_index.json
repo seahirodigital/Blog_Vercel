@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-15T06:54:51.718411+00:00",
+  "generatedAt": "2026-12-15T09:58:37.814023+00:00",
   "articleList": [
+    {
+      "id": "b9e3c5292bcba169f0",
+      "url": "/articles/b9e3c5292bcba169f0/",
+      "title": "【日経平均485円安！】銀行・保険・海運が軟調…一方でサイバーセキュリティ関連株が急騰！ソフトウェア・REIT続伸！資金の流れに異変か？【12月15日 夜の振り返りLive】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OhnxsM_6RSs",
+      "thumbnail": "https://i.ytimg.com/vi/OhnxsM_6RSs/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T09:54:29.490039",
+      "recordedLabel": "2026.12.15 09:54",
+      "timeLabel": "2026.12.15 09:54",
+      "persons": [],
+      "lastModified": "2026-12-15T09:54:33Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s60eb84c045e24bf3ae2bff0736bf7a3d"
+    },
     {
       "id": "1be7ff7cdf1d8f0238",
       "url": "/articles/1be7ff7cdf1d8f0238/",
@@ -13227,6 +13246,25 @@
     }
   ],
   "articles": {
+    "b9e3c5292bcba169f0": {
+      "id": "b9e3c5292bcba169f0",
+      "url": "/articles/b9e3c5292bcba169f0/",
+      "title": "【日経平均485円安！】銀行・保険・海運が軟調…一方でサイバーセキュリティ関連株が急騰！ソフトウェア・REIT続伸！資金の流れに異変か？【12月15日 夜の振り返りLive】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=OhnxsM_6RSs",
+      "thumbnail": "https://i.ytimg.com/vi/OhnxsM_6RSs/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T09:54:29.490039",
+      "recordedLabel": "2026.12.15 09:54",
+      "timeLabel": "2026.12.15 09:54",
+      "persons": [],
+      "lastModified": "2026-12-15T09:54:33Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s60eb84c045e24bf3ae2bff0736bf7a3d"
+    },
     "1be7ff7cdf1d8f0238": {
       "id": "1be7ff7cdf1d8f0238",
       "url": "/articles/1be7ff7cdf1d8f0238/",
@@ -26454,14 +26492,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-15T09:54:29.490039"
+    },
+    {
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
       "latestAt": "2026-12-15T06:53:40.485255"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-14T23:30:11.788619"
     },
     {
       "name": "YTの投資銀行",
