@@ -21063,7 +21063,7 @@
   },
   {
     "id": "aa0d049e-5b32-4e80-b6f8-5bf03eddd24c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5f9b6206e6ff4309894fddc7919551dc",
     "title": "HiKOKI CV36DMA マルチツール レビュー比較まとめ",
     "name": "HiKOKI CV36DMA マルチツール レビュー比較まとめ.md",
@@ -21072,10 +21072,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T15:10:37.734559+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0533d577-06e4-4532-8af5-14655d76d32c",
