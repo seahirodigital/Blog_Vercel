@@ -21120,7 +21120,7 @@
   },
   {
     "id": "c78cf7d1-2482-4740-8720-fa793afeef23",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8fbc81346f8f44a5b58ccfb84f368a26",
     "title": "ベンキュージャパン BenQ MA320U Mac向けモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ MA320U Mac向けモニター レビュー比較まとめ.md",
@@ -21129,10 +21129,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T20:52:45.908067+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "27eb08f1-daae-410e-9110-e9f31a820d86",
