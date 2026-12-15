@@ -21082,7 +21082,7 @@
   },
   {
     "id": "0533d577-06e4-4532-8af5-14655d76d32c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s031286bbf97c42ba8fecb661f9b2728d",
     "title": "EF ECOFLOW DELTA 3 Plus ポータブル電源 と ソーラーパネル 2点セット レビュー比較まとめ",
     "name": "EF ECOFLOW DELTA 3 Plus ポータブル電源 と ソーラーパネル 2点セット レビュー比較まとめ.md",
@@ -21091,10 +21091,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T15:11:42.223012+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "495b63d7-2ea3-44fe-aef2-c3a7bf278f65",
