@@ -21044,7 +21044,7 @@
   },
   {
     "id": "92b38ee0-a2f8-4f43-a97d-1a81a7e14558",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1bd2546f8e974624b488f43e849ee0c8",
     "title": "ベンキュージャパン BenQ MA270U Mac向けモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ MA270U Mac向けモニター レビュー比較まとめ.md",
@@ -21053,10 +21053,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T15:07:32.008337+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "aa0d049e-5b32-4e80-b6f8-5bf03eddd24c",
