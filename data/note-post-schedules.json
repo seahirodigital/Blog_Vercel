@@ -20987,7 +20987,7 @@
   },
   {
     "id": "3f25fa1a-7f1b-46fe-94c5-7f3f3d683386",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8d69a99a3e7f49d6ba678073f4430494",
     "title": "ECOVACS DEEBOT X12S PRO OMNI ロボット掃除機 水拭き両用 レビュー比較まとめ",
     "name": "ECOVACS DEEBOT X12S PRO OMNI ロボット掃除機 水拭き両用 レビュー比較まとめ.md",
@@ -20996,10 +20996,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T09:40:59.281350+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5ce70d20-4280-459f-bfe6-42625305a157",
