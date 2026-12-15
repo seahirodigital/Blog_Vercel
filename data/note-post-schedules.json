@@ -20930,7 +20930,7 @@
   },
   {
     "id": "614610fd-1888-410f-9274-72eaae81daba",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se9495d2a3fed4d41abdd32ab0be27bbc",
     "title": "De'Longhi(デロンギ) マルチダイナミックヒーター ゼロ風暖房 オイルレスヒーター MDHU12-BK レビュー",
     "name": "De'Longhi(デロンギ) マルチダイナミックヒーター ゼロ風暖房 オイルレスヒーター MDHU12-BK レビュー.md",
@@ -20939,10 +20939,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T06:40:30.878490+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "97f9ec04-4d21-42d4-abe8-3a411e91260f",
