@@ -21158,7 +21158,7 @@
   },
   {
     "id": "16e17b15-49c4-4fdd-9a4b-7749394f6c88",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd976b855757e420491094bc18a86310c",
     "title": "パナソニック MC-SB34J-C 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-SB34J-C 掃除機 レビュー比較まとめ.md",
@@ -21167,10 +21167,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T22:40:44.252689+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2a17dda1-79fe-4f3e-ab95-b06087bffb9d",
