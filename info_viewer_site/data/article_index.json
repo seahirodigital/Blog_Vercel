@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-15T09:58:37.814023+00:00",
+  "generatedAt": "2026-12-15T11:13:00.759473+00:00",
   "articleList": [
+    {
+      "id": "c42d6b1825e3ed5709",
+      "url": "/articles/c42d6b1825e3ed5709/",
+      "title": "【ゴールド暴落】それでも世界の中央銀行が金を買い続ける理由。個人投資家はポートフォリオに入れるべき？ドル離れで今後ゴールドに何が起こるのか元機関投資家が解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lmgKMXmlIe4",
+      "thumbnail": "https://i.ytimg.com/vi/lmgKMXmlIe4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T11:11:23.325572",
+      "recordedLabel": "2026.12.15 11:11",
+      "timeLabel": "2026.12.15 11:11",
+      "persons": [],
+      "lastModified": "2026-12-15T11:11:28Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se68c812d8aee4628bb4189248f09588e"
+    },
     {
       "id": "b9e3c5292bcba169f0",
       "url": "/articles/b9e3c5292bcba169f0/",
@@ -13246,6 +13265,25 @@
     }
   ],
   "articles": {
+    "c42d6b1825e3ed5709": {
+      "id": "c42d6b1825e3ed5709",
+      "url": "/articles/c42d6b1825e3ed5709/",
+      "title": "【ゴールド暴落】それでも世界の中央銀行が金を買い続ける理由。個人投資家はポートフォリオに入れるべき？ドル離れで今後ゴールドに何が起こるのか元機関投資家が解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lmgKMXmlIe4",
+      "thumbnail": "https://i.ytimg.com/vi/lmgKMXmlIe4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T11:11:23.325572",
+      "recordedLabel": "2026.12.15 11:11",
+      "timeLabel": "2026.12.15 11:11",
+      "persons": [],
+      "lastModified": "2026-12-15T11:11:28Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se68c812d8aee4628bb4189248f09588e"
+    },
     "b9e3c5292bcba169f0": {
       "id": "b9e3c5292bcba169f0",
       "url": "/articles/b9e3c5292bcba169f0/",
@@ -26492,6 +26530,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-15T11:11:23.325572"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-15T09:54:29.490039"
@@ -26505,11 +26548,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-14T13:54:03.796285"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-14T10:53:59.500232"
     },
     {
       "name": "イズミダイズム",
