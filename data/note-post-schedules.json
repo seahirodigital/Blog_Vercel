@@ -20892,7 +20892,7 @@
   },
   {
     "id": "2f75a6d3-14db-4674-84c5-ba9993d51c7a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s931feaa2b7884a21aaa6c6b72e85fa11",
     "title": "アイリスオーヤマ タイパレンジ スチームオーブンレンジ PMO-F1812 スチームオーブン・レンジ レビュー比較まとめ",
     "name": "アイリスオーヤマ タイパレンジ スチームオーブンレンジ PMO-F1812 スチームオーブン・レンジ レビュー比較まとめ.md",
@@ -20901,10 +20901,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T04:02:52.157422+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4bb2dee1-bfea-428c-86a8-49e57a815823",
