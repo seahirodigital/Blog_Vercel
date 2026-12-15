@@ -21101,7 +21101,7 @@
   },
   {
     "id": "495b63d7-2ea3-44fe-aef2-c3a7bf278f65",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s89ccd52c1d6e4af6aebe890bb0f1b2fe",
     "title": "Sony INZONE Buds WF-G700N レビュー比較まとめ",
     "name": "Sony INZONE Buds WF-G700N レビュー比較まとめ.md",
@@ -21110,10 +21110,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T16:40:29.847761+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c78cf7d1-2482-4740-8720-fa793afeef23",
