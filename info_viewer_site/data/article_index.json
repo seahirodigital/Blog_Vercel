@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-15T11:13:00.759473+00:00",
+  "generatedAt": "2026-12-15T23:28:42.269689+00:00",
   "articleList": [
+    {
+      "id": "a72cdf05d63eb5193b",
+      "url": "/articles/a72cdf05d63eb5193b/",
+      "title": "【朝会LIVE】米オラクル好決算で10％超急騰！SOX指数反発で日本の半導体株は復活なるか！？サイバーセキュリティ関連も続伸！本日の日本市場を徹底解説【12月16日】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FrWaQ-hTxkA",
+      "thumbnail": "https://i.ytimg.com/vi/FrWaQ-hTxkA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T23:27:40.648700",
+      "recordedLabel": "2026.12.15 23:27",
+      "timeLabel": "2026.12.15 23:27",
+      "persons": [],
+      "lastModified": "2026-12-15T23:27:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sf24ebca969694fbd900d0a408a550480"
+    },
     {
       "id": "c42d6b1825e3ed5709",
       "url": "/articles/c42d6b1825e3ed5709/",
@@ -13265,6 +13284,25 @@
     }
   ],
   "articles": {
+    "a72cdf05d63eb5193b": {
+      "id": "a72cdf05d63eb5193b",
+      "url": "/articles/a72cdf05d63eb5193b/",
+      "title": "【朝会LIVE】米オラクル好決算で10％超急騰！SOX指数反発で日本の半導体株は復活なるか！？サイバーセキュリティ関連も続伸！本日の日本市場を徹底解説【12月16日】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FrWaQ-hTxkA",
+      "thumbnail": "https://i.ytimg.com/vi/FrWaQ-hTxkA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-15T23:27:40.648700",
+      "recordedLabel": "2026.12.15 23:27",
+      "timeLabel": "2026.12.15 23:27",
+      "persons": [],
+      "lastModified": "2026-12-15T23:27:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sf24ebca969694fbd900d0a408a550480"
+    },
     "c42d6b1825e3ed5709": {
       "id": "c42d6b1825e3ed5709",
       "url": "/articles/c42d6b1825e3ed5709/",
@@ -26530,14 +26568,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-15T23:27:40.648700"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-15T11:11:23.325572"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-15T09:54:29.490039"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
