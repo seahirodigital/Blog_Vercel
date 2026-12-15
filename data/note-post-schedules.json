@@ -20911,7 +20911,7 @@
   },
   {
     "id": "4bb2dee1-bfea-428c-86a8-49e57a815823",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0caabedc8b6940c6b99a250b49854e67",
     "title": "Dyson Dyson V8 Slim Fluffy ハンディクリーナー レビュー比較まとめ",
     "name": "Dyson Dyson V8 Slim Fluffy ハンディクリーナー レビュー比較まとめ.md",
@@ -20920,10 +20920,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-15T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T04:03:55.626823+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "614610fd-1888-410f-9274-72eaae81daba",
