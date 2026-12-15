@@ -21177,7 +21177,7 @@
   },
   {
     "id": "2a17dda1-79fe-4f3e-ab95-b06087bffb9d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s62c5207cf0594b8d832bd61540f6e585",
     "title": "HiKOKI UC18YDML(S) マルチボルト蓄電池 BSL36A18BX 2ポート充電器 システムケース2付 レビ",
     "name": "HiKOKI UC18YDML(S) マルチボルト蓄電池 BSL36A18BX 2ポート充電器 システムケース2付 レビ.md",
@@ -21186,10 +21186,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-15T23:40:20.424682+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c539280b-90c8-4402-acb6-51724b6073ea",
