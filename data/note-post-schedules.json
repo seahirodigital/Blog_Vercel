@@ -21405,7 +21405,7 @@
   },
   {
     "id": "f5c88e5a-e944-4871-97fe-6d389b69f76b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sda42e73190534bc690a31f7501a8c4ca",
     "title": "HiKOKI RP150YD(SC) 集じん機 レビュー比較まとめ",
     "name": "HiKOKI RP150YD(SC) 集じん機 レビュー比較まとめ.md",
@@ -21414,10 +21414,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T14:40:32.285816+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d5676a5b-8da6-48e9-a385-32d620e015f7",
