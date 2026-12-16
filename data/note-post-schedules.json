@@ -21424,7 +21424,7 @@
   },
   {
     "id": "d5676a5b-8da6-48e9-a385-32d620e015f7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s81f362da4a9b46588c4a13875e72ee1e",
     "title": "Makita CL108FDSHW コードレス掃除機 レビュー比較まとめ",
     "name": "Makita CL108FDSHW コードレス掃除機 レビュー比較まとめ.md",
@@ -21433,10 +21433,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T17:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T16:40:01.099637+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "747b46b0-4456-4147-bbdf-364c402032bd",
