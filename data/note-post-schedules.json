@@ -21253,7 +21253,7 @@
   },
   {
     "id": "71029a4a-3903-4a63-bcd1-f7940ebf1e22",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1a39591ded55400ab1a80c40a740de5e",
     "title": "Elgato Wave3 USBコンデンサーマイク レビュー比較まとめ",
     "name": "Elgato Wave3 USBコンデンサーマイク レビュー比較まとめ.md",
@@ -21262,10 +21262,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T06:40:43.398724+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "21f5018c-8169-4034-996e-01a6f3449d86",
