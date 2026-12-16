@@ -21386,7 +21386,7 @@
   },
   {
     "id": "22332f5d-308d-4ef1-9271-1cdc4f7cd7be",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s69e2cc0e70834f4eadb88f4a326cd1ed",
     "title": "アイロボット ルンバ（Roomba） Plus 415 Combo ロボット + AutoWash™ 充電ステーション",
     "name": "アイロボット ルンバ（Roomba） Plus 415 Combo ロボット + AutoWash™ 充電ステーション.md",
@@ -21395,10 +21395,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T13:40:19.076980+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f5c88e5a-e944-4871-97fe-6d389b69f76b",
