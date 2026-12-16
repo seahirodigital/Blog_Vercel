@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-16T12:54:02.522789+00:00",
+  "generatedAt": "2026-12-16T17:18:34.455576+00:00",
   "articleList": [
+    {
+      "id": "a4f148fb874ea280fd",
+      "url": "/articles/a4f148fb874ea280fd/",
+      "title": "LIVE  マーケットアップデート 一時1400円安からV時回復. 米中台半導体ニュースで反転",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MoQxf624W3k",
+      "thumbnail": "https://i.ytimg.com/vi/MoQxf624W3k/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T17:16:40.445565",
+      "recordedLabel": "2026.12.16 17:16",
+      "timeLabel": "2026.12.16 17:16",
+      "persons": [],
+      "lastModified": "2026-12-16T17:16:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se7e14ba47efd43a480a662c4c0b28ea3"
+    },
     {
       "id": "9853830c51cc5aadb7",
       "url": "/articles/9853830c51cc5aadb7/",
@@ -13386,6 +13405,25 @@
     }
   ],
   "articles": {
+    "a4f148fb874ea280fd": {
+      "id": "a4f148fb874ea280fd",
+      "url": "/articles/a4f148fb874ea280fd/",
+      "title": "LIVE  マーケットアップデート 一時1400円安からV時回復. 米中台半導体ニュースで反転",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MoQxf624W3k",
+      "thumbnail": "https://i.ytimg.com/vi/MoQxf624W3k/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T17:16:40.445565",
+      "recordedLabel": "2026.12.16 17:16",
+      "timeLabel": "2026.12.16 17:16",
+      "persons": [],
+      "lastModified": "2026-12-16T17:16:44Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se7e14ba47efd43a480a662c4c0b28ea3"
+    },
     "9853830c51cc5aadb7": {
       "id": "9853830c51cc5aadb7",
       "url": "/articles/9853830c51cc5aadb7/",
@@ -26772,6 +26810,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-16T17:16:40.445565"
+    },
+    {
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-16T12:52:51.839105"
@@ -26790,11 +26833,6 @@
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
       "latestAt": "2026-12-16T07:24:00.492157"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-14T13:54:03.796285"
     },
     {
       "name": "イズミダイズム",
