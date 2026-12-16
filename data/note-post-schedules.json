@@ -21291,7 +21291,7 @@
   },
   {
     "id": "8754fa01-3c7b-43d7-8c3f-cd0565cac00d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa6f00360de5c4e38afaf59bb1710faed",
     "title": "シャープ ES-X12C-TL 洗濯乾燥機 レビュー比較まとめ",
     "name": "シャープ ES-X12C-TL 洗濯乾燥機 レビュー比較まとめ.md",
@@ -21300,10 +21300,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T08:40:51.010218+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0ad88c18-8d45-4a24-bf8b-4ba3b3e5b50c",
