@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-16T07:25:13.543989+00:00",
+  "generatedAt": "2026-12-16T09:56:55.862963+00:00",
   "articleList": [
+    {
+      "id": "dc2875f3d50eb663e8",
+      "url": "/articles/dc2875f3d50eb663e8/",
+      "title": "【日経平均−165円】安値から1,230円の猛反発！ソフトバンクG急騰＆半導体株逆行高！キオクシア・東エレク・アドバンテスト・フジクラなど人気5銘柄の最新レーティングを徹底解説【夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BeZ5B41I_tU",
+      "thumbnail": "https://i.ytimg.com/vi/BeZ5B41I_tU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T09:55:50.764015",
+      "recordedLabel": "2026.12.16 09:55",
+      "timeLabel": "2026.12.16 09:55",
+      "persons": [],
+      "lastModified": "2026-12-16T09:55:56Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sacc0a2b4981d4794a60cb0b162cb1fd4"
+    },
     {
       "id": "c72987df2e9a8b13d8",
       "url": "/articles/c72987df2e9a8b13d8/",
@@ -13327,6 +13346,25 @@
     }
   ],
   "articles": {
+    "dc2875f3d50eb663e8": {
+      "id": "dc2875f3d50eb663e8",
+      "url": "/articles/dc2875f3d50eb663e8/",
+      "title": "【日経平均−165円】安値から1,230円の猛反発！ソフトバンクG急騰＆半導体株逆行高！キオクシア・東エレク・アドバンテスト・フジクラなど人気5銘柄の最新レーティングを徹底解説【夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BeZ5B41I_tU",
+      "thumbnail": "https://i.ytimg.com/vi/BeZ5B41I_tU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T09:55:50.764015",
+      "recordedLabel": "2026.12.16 09:55",
+      "timeLabel": "2026.12.16 09:55",
+      "persons": [],
+      "lastModified": "2026-12-16T09:55:56Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sacc0a2b4981d4794a60cb0b162cb1fd4"
+    },
     "c72987df2e9a8b13d8": {
       "id": "c72987df2e9a8b13d8",
       "url": "/articles/c72987df2e9a8b13d8/",
@@ -26654,14 +26692,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-16T09:55:50.764015"
+    },
+    {
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
       "latestAt": "2026-12-16T07:24:00.492157"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-15T23:27:40.648700"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
