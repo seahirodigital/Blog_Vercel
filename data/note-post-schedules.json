@@ -21462,7 +21462,7 @@
   },
   {
     "id": "6efcb679-1e84-42b0-9e0c-fee60fb9af9d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scdddf8fe54124a3f8dca1d2438f71151",
     "title": "EcoFlow DELTA 3 Max ポータブル電源 レビュー比較まとめ",
     "name": "EcoFlow DELTA 3 Max ポータブル電源 レビュー比較まとめ.md",
@@ -21471,10 +21471,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T21:40:13.755692+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d71a843e-80aa-44a0-bd2e-3f4b3a0de368",
