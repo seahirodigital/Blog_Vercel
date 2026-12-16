@@ -21272,7 +21272,7 @@
   },
   {
     "id": "21f5018c-8169-4034-996e-01a6f3449d86",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scb7aa1dbe6a1472db9949d8ecb3998c9",
     "title": "リファ トリートメントアイロンReFa TREATMENT IRON（エムパープル） レビュー比較まとめ",
     "name": "リファ トリートメントアイロンReFa TREATMENT IRON（エムパープル） レビュー比較まとめ.md",
@@ -21281,10 +21281,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T07:40:21.190065+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8754fa01-3c7b-43d7-8c3f-cd0565cac00d",
