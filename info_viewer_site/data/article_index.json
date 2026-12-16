@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-16T09:56:55.862963+00:00",
+  "generatedAt": "2026-12-16T10:54:55.364980+00:00",
   "articleList": [
+    {
+      "id": "df3af2e137cf8b46da",
+      "url": "/articles/df3af2e137cf8b46da/",
+      "title": "機関の動きで相場が変なことになってます。。",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=u9QctH-8Ao0",
+      "thumbnail": "https://i.ytimg.com/vi/u9QctH-8Ao0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T10:53:48.869484",
+      "recordedLabel": "2026.12.16 10:53",
+      "timeLabel": "2026.12.16 10:53",
+      "persons": [],
+      "lastModified": "2026-12-16T10:53:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s3ed17b9642ea4053b363672aaff6290e"
+    },
     {
       "id": "dc2875f3d50eb663e8",
       "url": "/articles/dc2875f3d50eb663e8/",
@@ -13346,6 +13365,25 @@
     }
   ],
   "articles": {
+    "df3af2e137cf8b46da": {
+      "id": "df3af2e137cf8b46da",
+      "url": "/articles/df3af2e137cf8b46da/",
+      "title": "機関の動きで相場が変なことになってます。。",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=u9QctH-8Ao0",
+      "thumbnail": "https://i.ytimg.com/vi/u9QctH-8Ao0/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T10:53:48.869484",
+      "recordedLabel": "2026.12.16 10:53",
+      "timeLabel": "2026.12.16 10:53",
+      "persons": [],
+      "lastModified": "2026-12-16T10:53:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s3ed17b9642ea4053b363672aaff6290e"
+    },
     "dc2875f3d50eb663e8": {
       "id": "dc2875f3d50eb663e8",
       "url": "/articles/dc2875f3d50eb663e8/",
@@ -26692,6 +26730,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-16T10:53:48.869484"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-16T09:55:50.764015"
@@ -26700,11 +26743,6 @@
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
       "latestAt": "2026-12-16T07:24:00.492157"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-15T11:11:23.325572"
     },
     {
       "name": "YTの投資銀行",
