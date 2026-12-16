@@ -21329,7 +21329,7 @@
   },
   {
     "id": "fd1a2f21-501b-403a-8ab1-72d225931622",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s59a8eeac1db74623bb4a35add670c7f5",
     "title": "Dyson V8 Focus Clean™ (HH15) ハンディクリーナー レビュー比較まとめ",
     "name": "Dyson V8 Focus Clean™ (HH15) ハンディクリーナー レビュー比較まとめ.md",
@@ -21338,10 +21338,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T10:40:51.686488+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3c4b4407-31c8-46fc-a85b-1c533d4d9f25",
