@@ -21310,7 +21310,7 @@
   },
   {
     "id": "0ad88c18-8d45-4a24-bf8b-4ba3b3e5b50c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sba80ec9f60184feeb9cb99154731456d",
     "title": "EF ECOFLOW EcoFlow DELTA 3 Plus 1024Wh ポータブル電源 と 160W軽量両面ソーラ",
     "name": "EF ECOFLOW EcoFlow DELTA 3 Plus 1024Wh ポータブル電源 と 160W軽量両面ソーラ.md",
@@ -21319,10 +21319,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T09:40:21.924507+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fd1a2f21-501b-403a-8ab1-72d225931622",
