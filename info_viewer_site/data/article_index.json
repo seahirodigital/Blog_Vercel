@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-16T10:54:55.364980+00:00",
+  "generatedAt": "2026-12-16T12:54:02.522789+00:00",
   "articleList": [
+    {
+      "id": "9853830c51cc5aadb7",
+      "url": "/articles/9853830c51cc5aadb7/",
+      "title": "リジカーレ＃57岡崎良介×永濱利廣【『生産統計から見えてきた景気後退のサイン』岡崎良介のリジカーレ『勇気をもって投資せよ 】12月16日公開 ※1/30名古屋セミナー募集",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SUZzkELlMtk",
+      "thumbnail": "https://i.ytimg.com/vi/SUZzkELlMtk/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T12:52:51.839105",
+      "recordedLabel": "2026.12.16 12:52",
+      "timeLabel": "2026.12.16 12:52",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-16T12:52:55Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s76b042bf53364323bd208fc8dcda6154"
+    },
     {
       "id": "df3af2e137cf8b46da",
       "url": "/articles/df3af2e137cf8b46da/",
@@ -13365,6 +13386,27 @@
     }
   ],
   "articles": {
+    "9853830c51cc5aadb7": {
+      "id": "9853830c51cc5aadb7",
+      "url": "/articles/9853830c51cc5aadb7/",
+      "title": "リジカーレ＃57岡崎良介×永濱利廣【『生産統計から見えてきた景気後退のサイン』岡崎良介のリジカーレ『勇気をもって投資せよ 】12月16日公開 ※1/30名古屋セミナー募集",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SUZzkELlMtk",
+      "thumbnail": "https://i.ytimg.com/vi/SUZzkELlMtk/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T12:52:51.839105",
+      "recordedLabel": "2026.12.16 12:52",
+      "timeLabel": "2026.12.16 12:52",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-16T12:52:55Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s76b042bf53364323bd208fc8dcda6154"
+    },
     "df3af2e137cf8b46da": {
       "id": "df3af2e137cf8b46da",
       "url": "/articles/df3af2e137cf8b46da/",
@@ -26730,6 +26772,11 @@
   },
   "channels": [
     {
+      "name": "ゆたかTV",
+      "tab": "ゆたかT",
+      "latestAt": "2026-12-16T12:52:51.839105"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-16T10:53:48.869484"
@@ -26763,11 +26810,6 @@
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-10T09:24:29.360920"
-    },
-    {
-      "name": "ゆたかTV",
-      "tab": "ゆたかT",
-      "latestAt": "2026-12-10T08:06:36.489443"
     },
     {
       "name": "マネーフォワード ME イベント&セミナー",
