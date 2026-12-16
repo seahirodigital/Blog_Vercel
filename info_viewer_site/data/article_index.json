@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-16T05:54:32.161851+00:00",
+  "generatedAt": "2026-12-16T07:25:13.543989+00:00",
   "articleList": [
+    {
+      "id": "c72987df2e9a8b13d8",
+      "url": "/articles/c72987df2e9a8b13d8/",
+      "title": "【2027年 日米株式市場の見通し】年始のハイテク混乱時の退避場所、インド株とエンタメ株（大川智宏さん） [マーケットディーパー]",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rmG6cMMTDN4",
+      "thumbnail": "https://i.ytimg.com/vi/rmG6cMMTDN4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T07:24:00.492157",
+      "recordedLabel": "2026.12.16 07:24",
+      "timeLabel": "2026.12.16 07:24",
+      "persons": [
+        "大川智宏"
+      ],
+      "lastModified": "2026-12-16T07:24:04Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sd3ee37554d284d0abc47a4297fd00c6b"
+    },
     {
       "id": "a14ca432726d9fd136",
       "url": "/articles/a14ca432726d9fd136/",
@@ -13306,6 +13327,27 @@
     }
   ],
   "articles": {
+    "c72987df2e9a8b13d8": {
+      "id": "c72987df2e9a8b13d8",
+      "url": "/articles/c72987df2e9a8b13d8/",
+      "title": "【2027年 日米株式市場の見通し】年始のハイテク混乱時の退避場所、インド株とエンタメ株（大川智宏さん） [マーケットディーパー]",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rmG6cMMTDN4",
+      "thumbnail": "https://i.ytimg.com/vi/rmG6cMMTDN4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T07:24:00.492157",
+      "recordedLabel": "2026.12.16 07:24",
+      "timeLabel": "2026.12.16 07:24",
+      "persons": [
+        "大川智宏"
+      ],
+      "lastModified": "2026-12-16T07:24:04Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sd3ee37554d284d0abc47a4297fd00c6b"
+    },
     "a14ca432726d9fd136": {
       "id": "a14ca432726d9fd136",
       "url": "/articles/a14ca432726d9fd136/",
@@ -26614,7 +26656,7 @@
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
-      "latestAt": "2026-12-16T05:53:34.630487"
+      "latestAt": "2026-12-16T07:24:00.492157"
     },
     {
       "name": "後田泰孝のマーケット解説",
