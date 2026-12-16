@@ -21500,7 +21500,7 @@
   },
   {
     "id": "95d5d40d-d7f2-4b6d-9f07-f22931d1c653",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4e99de2152114bc9ad6b2cec50e86e25",
     "title": "HiKOKI N3610DJ(XPZ) レビュー比較まとめ",
     "name": "HiKOKI N3610DJ(XPZ) レビュー比較まとめ.md",
@@ -21509,10 +21509,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T23:40:32.013246+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a5edbf92-a432-4a20-a6c2-646d2e4f9307",
