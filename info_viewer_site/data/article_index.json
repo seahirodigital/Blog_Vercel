@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-15T23:28:42.269689+00:00",
+  "generatedAt": "2026-12-16T05:54:32.161851+00:00",
   "articleList": [
+    {
+      "id": "a14ca432726d9fd136",
+      "url": "/articles/a14ca432726d9fd136/",
+      "title": "【ザキオカ＆ひろこの米株・オプションTV＃81】SP500のボラティリティマップ（岡崎良介×大橋ひろこ）",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oBp_nzBbC8U",
+      "thumbnail": "https://i.ytimg.com/vi/oBp_nzBbC8U/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T05:53:34.630487",
+      "recordedLabel": "2026.12.16 05:53",
+      "timeLabel": "2026.12.16 05:53",
+      "persons": [
+        "岡崎良介",
+        "大橋ひろこ"
+      ],
+      "lastModified": "2026-12-16T05:53:38Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s50c620828e5e40f69dd457c7c56f11e6"
+    },
     {
       "id": "a72cdf05d63eb5193b",
       "url": "/articles/a72cdf05d63eb5193b/",
@@ -13284,6 +13306,28 @@
     }
   ],
   "articles": {
+    "a14ca432726d9fd136": {
+      "id": "a14ca432726d9fd136",
+      "url": "/articles/a14ca432726d9fd136/",
+      "title": "【ザキオカ＆ひろこの米株・オプションTV＃81】SP500のボラティリティマップ（岡崎良介×大橋ひろこ）",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=oBp_nzBbC8U",
+      "thumbnail": "https://i.ytimg.com/vi/oBp_nzBbC8U/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-16T05:53:34.630487",
+      "recordedLabel": "2026.12.16 05:53",
+      "timeLabel": "2026.12.16 05:53",
+      "persons": [
+        "岡崎良介",
+        "大橋ひろこ"
+      ],
+      "lastModified": "2026-12-16T05:53:38Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s50c620828e5e40f69dd457c7c56f11e6"
+    },
     "a72cdf05d63eb5193b": {
       "id": "a72cdf05d63eb5193b",
       "url": "/articles/a72cdf05d63eb5193b/",
@@ -26568,6 +26612,11 @@
   },
   "channels": [
     {
+      "name": "なるほど投資ゼミ（大橋ひろこ",
+      "tab": "なるほど",
+      "latestAt": "2026-12-16T05:53:34.630487"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-15T23:27:40.648700"
@@ -26576,11 +26625,6 @@
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-15T11:11:23.325572"
-    },
-    {
-      "name": "なるほど投資ゼミ（大橋ひろこ",
-      "tab": "なるほど",
-      "latestAt": "2026-12-15T06:53:40.485255"
     },
     {
       "name": "YTの投資銀行",
