@@ -21196,7 +21196,7 @@
   },
   {
     "id": "c539280b-90c8-4402-acb6-51724b6073ea",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8e9054224b0e41a192ee6d75141ea4a9",
     "title": "アイリスオーヤマ OSH TNI-100A3-B 洗濯機 レビュー比較まとめ",
     "name": "アイリスオーヤマ OSH TNI-100A3-B 洗濯機 レビュー比較まとめ.md",
@@ -21205,10 +21205,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-16T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-16T01:40:17.617845+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4eefc9e1-0982-419a-9a13-f61e57574168",
