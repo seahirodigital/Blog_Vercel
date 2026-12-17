@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-17T09:25:11.807183+00:00",
+  "generatedAt": "2026-12-17T10:03:15.508664+00:00",
   "articleList": [
+    {
+      "id": "b4b2c4289353bc3641",
+      "url": "/articles/b4b2c4289353bc3641/",
+      "title": "リジカーレ＃58岡崎良介×永濱利廣【『生産活動マインド指標（DI）の悪化は何を示唆しているのか』岡崎良介のリジカーレ『勇気をもって投資せよ 】12月17日公開 ※1/30名古屋セミナー募集",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y_u50hC1JkE",
+      "thumbnail": "https://i.ytimg.com/vi/Y_u50hC1JkE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T10:02:10.038605",
+      "recordedLabel": "2026.12.17 10:02",
+      "timeLabel": "2026.12.17 10:02",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-17T10:02:13Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sadb1e91e21c14900bc49008ebb0406c3"
+    },
+    {
+      "id": "aa676d45fe4f248a4b",
+      "url": "/articles/aa676d45fe4f248a4b/",
+      "title": "【年末までに必ずやって】2027年に儲かる人はもう動いてます。新NISA・旧NISAの落とし穴と年内にやるべきこと全部｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NAUk5QKSrk8",
+      "thumbnail": "https://i.ytimg.com/vi/NAUk5QKSrk8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T10:01:18.320148",
+      "recordedLabel": "2026.12.17 10:01",
+      "timeLabel": "2026.12.17 10:01",
+      "persons": [],
+      "lastModified": "2026-12-17T10:01:22Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sfc488ac0dc46465ea48093982f11e452"
+    },
     {
       "id": "9106104aef959daa70",
       "url": "/articles/9106104aef959daa70/",
@@ -13445,6 +13485,46 @@
     }
   ],
   "articles": {
+    "b4b2c4289353bc3641": {
+      "id": "b4b2c4289353bc3641",
+      "url": "/articles/b4b2c4289353bc3641/",
+      "title": "リジカーレ＃58岡崎良介×永濱利廣【『生産活動マインド指標（DI）の悪化は何を示唆しているのか』岡崎良介のリジカーレ『勇気をもって投資せよ 】12月17日公開 ※1/30名古屋セミナー募集",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y_u50hC1JkE",
+      "thumbnail": "https://i.ytimg.com/vi/Y_u50hC1JkE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T10:02:10.038605",
+      "recordedLabel": "2026.12.17 10:02",
+      "timeLabel": "2026.12.17 10:02",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-17T10:02:13Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sadb1e91e21c14900bc49008ebb0406c3"
+    },
+    "aa676d45fe4f248a4b": {
+      "id": "aa676d45fe4f248a4b",
+      "url": "/articles/aa676d45fe4f248a4b/",
+      "title": "【年末までに必ずやって】2027年に儲かる人はもう動いてます。新NISA・旧NISAの落とし穴と年内にやるべきこと全部｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NAUk5QKSrk8",
+      "thumbnail": "https://i.ytimg.com/vi/NAUk5QKSrk8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T10:01:18.320148",
+      "recordedLabel": "2026.12.17 10:01",
+      "timeLabel": "2026.12.17 10:01",
+      "persons": [],
+      "lastModified": "2026-12-17T10:01:22Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sfc488ac0dc46465ea48093982f11e452"
+    },
     "9106104aef959daa70": {
       "id": "9106104aef959daa70",
       "url": "/articles/9106104aef959daa70/",
@@ -26890,6 +26970,16 @@
   },
   "channels": [
     {
+      "name": "ゆたかTV",
+      "tab": "ゆたかT",
+      "latestAt": "2026-12-17T10:02:10.038605"
+    },
+    {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-17T10:01:18.320148"
+    },
+    {
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-17T09:24:05.219748"
@@ -26903,16 +26993,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-16T17:16:40.445565"
-    },
-    {
-      "name": "ゆたかTV",
-      "tab": "ゆたかT",
-      "latestAt": "2026-12-16T12:52:51.839105"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-16T10:53:48.869484"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
