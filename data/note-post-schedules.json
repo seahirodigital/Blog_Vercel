@@ -21538,7 +21538,7 @@
   },
   {
     "id": "71ea7239-98f6-4323-aa4f-527ec0351e93",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s93d52fe410b94b4c93594b24d30a7233",
     "title": "Anker 大容量 1024Wh Solix C en 2 レビュー比較まとめ",
     "name": "Anker 大容量 1024Wh Solix C en 2 レビュー比較まとめ.md",
@@ -21547,10 +21547,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T02:40:52.880611+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1ccb1461-538d-4007-a600-90ef9a2772f0",
