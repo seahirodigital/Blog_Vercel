@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-17T11:28:12.953305+00:00",
+  "generatedAt": "2026-12-17T13:30:27.717420+00:00",
   "articleList": [
+    {
+      "id": "9ac6a073e0152bd30e",
+      "url": "/articles/9ac6a073e0152bd30e/",
+      "title": "LIVE  マーケットアップデート. 日米半導体株急反発. 明朝のマイクロン決算後どうなるか？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nBPhX0W6vvs",
+      "thumbnail": "https://i.ytimg.com/vi/nBPhX0W6vvs/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T13:29:25.469952",
+      "recordedLabel": "2026.12.17 13:29",
+      "timeLabel": "2026.12.17 13:29",
+      "persons": [],
+      "lastModified": "2026-12-17T13:29:29Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9f5ad89d3f274514b00cf49a099bb9bc"
+    },
     {
       "id": "c36b2cbda129f59376",
       "url": "/articles/c36b2cbda129f59376/",
@@ -13525,6 +13544,25 @@
     }
   ],
   "articles": {
+    "9ac6a073e0152bd30e": {
+      "id": "9ac6a073e0152bd30e",
+      "url": "/articles/9ac6a073e0152bd30e/",
+      "title": "LIVE  マーケットアップデート. 日米半導体株急反発. 明朝のマイクロン決算後どうなるか？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nBPhX0W6vvs",
+      "thumbnail": "https://i.ytimg.com/vi/nBPhX0W6vvs/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T13:29:25.469952",
+      "recordedLabel": "2026.12.17 13:29",
+      "timeLabel": "2026.12.17 13:29",
+      "persons": [],
+      "lastModified": "2026-12-17T13:29:29Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9f5ad89d3f274514b00cf49a099bb9bc"
+    },
     "c36b2cbda129f59376": {
       "id": "c36b2cbda129f59376",
       "url": "/articles/c36b2cbda129f59376/",
@@ -27050,6 +27088,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-17T13:29:25.469952"
+    },
+    {
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-17T11:26:59.100064"
@@ -27068,11 +27111,6 @@
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-17T09:24:05.219748"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-16T17:16:40.445565"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
