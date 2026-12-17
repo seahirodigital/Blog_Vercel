@@ -21690,7 +21690,7 @@
   },
   {
     "id": "5fc58f53-a006-4ea6-912d-fb8fee78c178",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4c688fcdb1f943f283e34c5f3784ec61",
     "title": "EF ECOFLOW DELTA 3 Max Plus + 1000Wオルタネーターチャージャー レビュー比較まとめ",
     "name": "EF ECOFLOW DELTA 3 Max Plus + 1000Wオルタネーターチャージャー レビュー比較まとめ.md",
@@ -21699,10 +21699,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T12:40:20.296429+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2ad2045e-29fc-40d0-8fae-980b3318a00b",
