@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-17T10:03:15.508664+00:00",
+  "generatedAt": "2026-12-17T11:11:46.756155+00:00",
   "articleList": [
+    {
+      "id": "73c9cc7d5c4a258a01",
+      "url": "/articles/73c9cc7d5c4a258a01/",
+      "title": "【日経平均＋1,732円爆騰！】全面高のお祭り相場！ソフトバンクG＋11.23％、キオクシア＋10.72％！AI半導体・フィジカルAI・サイバーセキュリティ乱舞！風邪お大事に【夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4O4CpczO16U",
+      "thumbnail": "https://i.ytimg.com/vi/4O4CpczO16U/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T11:10:45.544442",
+      "recordedLabel": "2026.12.17 11:10",
+      "timeLabel": "2026.12.17 11:10",
+      "persons": [],
+      "lastModified": "2026-12-17T11:10:49Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s29865ea497514602ab1252cfa9f91f4c"
+    },
     {
       "id": "b4b2c4289353bc3641",
       "url": "/articles/b4b2c4289353bc3641/",
@@ -13485,6 +13504,25 @@
     }
   ],
   "articles": {
+    "73c9cc7d5c4a258a01": {
+      "id": "73c9cc7d5c4a258a01",
+      "url": "/articles/73c9cc7d5c4a258a01/",
+      "title": "【日経平均＋1,732円爆騰！】全面高のお祭り相場！ソフトバンクG＋11.23％、キオクシア＋10.72％！AI半導体・フィジカルAI・サイバーセキュリティ乱舞！風邪お大事に【夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4O4CpczO16U",
+      "thumbnail": "https://i.ytimg.com/vi/4O4CpczO16U/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T11:10:45.544442",
+      "recordedLabel": "2026.12.17 11:10",
+      "timeLabel": "2026.12.17 11:10",
+      "persons": [],
+      "lastModified": "2026-12-17T11:10:49Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s29865ea497514602ab1252cfa9f91f4c"
+    },
     "b4b2c4289353bc3641": {
       "id": "b4b2c4289353bc3641",
       "url": "/articles/b4b2c4289353bc3641/",
@@ -26970,6 +27008,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-17T11:10:45.544442"
+    },
+    {
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-17T10:02:10.038605"
@@ -26983,11 +27026,6 @@
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-17T09:24:05.219748"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-16T23:37:47.531945"
     },
     {
       "name": "YTの投資銀行",
