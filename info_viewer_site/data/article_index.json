@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-17T11:11:46.756155+00:00",
+  "generatedAt": "2026-12-17T11:28:12.953305+00:00",
   "articleList": [
+    {
+      "id": "c36b2cbda129f59376",
+      "url": "/articles/c36b2cbda129f59376/",
+      "title": "岡崎良介のマーケットインサイト『リスクオフはSOXからSP500へ』 （収録日：2026年12月17日）",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=enjQRDi0JCE",
+      "thumbnail": "https://i.ytimg.com/vi/enjQRDi0JCE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T11:26:59.100064",
+      "recordedLabel": "2026.12.17 11:26",
+      "timeLabel": "2026.12.17 11:26",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-17T11:27:03Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0514832ac30348379249bd29f5cb0e9c"
+    },
     {
       "id": "73c9cc7d5c4a258a01",
       "url": "/articles/73c9cc7d5c4a258a01/",
@@ -13504,6 +13525,27 @@
     }
   ],
   "articles": {
+    "c36b2cbda129f59376": {
+      "id": "c36b2cbda129f59376",
+      "url": "/articles/c36b2cbda129f59376/",
+      "title": "岡崎良介のマーケットインサイト『リスクオフはSOXからSP500へ』 （収録日：2026年12月17日）",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=enjQRDi0JCE",
+      "thumbnail": "https://i.ytimg.com/vi/enjQRDi0JCE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T11:26:59.100064",
+      "recordedLabel": "2026.12.17 11:26",
+      "timeLabel": "2026.12.17 11:26",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-17T11:27:03Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0514832ac30348379249bd29f5cb0e9c"
+    },
     "73c9cc7d5c4a258a01": {
       "id": "73c9cc7d5c4a258a01",
       "url": "/articles/73c9cc7d5c4a258a01/",
@@ -27008,14 +27050,14 @@
   },
   "channels": [
     {
+      "name": "ゆたかTV",
+      "tab": "ゆたかT",
+      "latestAt": "2026-12-17T11:26:59.100064"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-17T11:10:45.544442"
-    },
-    {
-      "name": "ゆたかTV",
-      "tab": "ゆたかT",
-      "latestAt": "2026-12-17T10:02:10.038605"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
