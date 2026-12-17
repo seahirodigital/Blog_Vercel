@@ -21557,7 +21557,7 @@
   },
   {
     "id": "1ccb1461-538d-4007-a600-90ef9a2772f0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5f075f9ce9134278b109a96d4485e373",
     "title": "東芝 GR-Y550FZ(ZH) レビュー比較まとめ",
     "name": "東芝 GR-Y550FZ(ZH) レビュー比較まとめ.md",
@@ -21566,10 +21566,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T03:40:14.779372+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2666c376-1909-4182-9322-6906b959b099",
