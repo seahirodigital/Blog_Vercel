@@ -21652,7 +21652,7 @@
   },
   {
     "id": "506ac5dc-478f-4826-b6dd-a47c076c1989",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8ceb6ba9834a44f8a03fbe4613d6978e",
     "title": "アイリスオーヤマ IPF-2202S-W レビュー比較まとめ",
     "name": "アイリスオーヤマ IPF-2202S-W レビュー比較まとめ.md",
@@ -21661,10 +21661,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T10:40:01.756952+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "40d0e9bf-2db6-48e0-9187-fd35e091db16",
