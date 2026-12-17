@@ -21614,7 +21614,7 @@
   },
   {
     "id": "9750362d-1329-49dc-af2b-052879ed4b29",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s17b69fbe72d14a56be40d4cd75a2dfa1",
     "title": "リファ リファビューテック SE ショッパーセット ドライヤー レビュー比較まとめ",
     "name": "リファ リファビューテック SE ショッパーセット ドライヤー レビュー比較まとめ.md",
@@ -21623,10 +21623,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T08:40:11.038707+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1ed809f0-f74b-4590-a5aa-2f9dd9c216bc",
