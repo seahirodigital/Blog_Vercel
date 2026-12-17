@@ -21728,7 +21728,7 @@
   },
   {
     "id": "e503c86a-8841-4c00-bb6e-7b0dc3dba3f7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0f85a071643947a599654de76e40b62f",
     "title": "HiKOKI 解体用 セーバーソーブレード レシプロソーブレード No.223CW レビュー比較まとめ",
     "name": "HiKOKI 解体用 セーバーソーブレード レシプロソーブレード No.223CW レビュー比較まとめ.md",
@@ -21737,10 +21737,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T14:40:42.093775+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "23d428ee-3797-4fc1-9c0c-d70528c6c721",
