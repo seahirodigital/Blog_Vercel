@@ -21595,7 +21595,7 @@
   },
   {
     "id": "29da7307-c53a-4b6d-b4c5-920c918516df",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf5d29d2df2744663975c4693e076742b",
     "title": "Apple MacBook Pro レビュー比較まとめ",
     "name": "Apple MacBook Pro レビュー比較まとめ.md",
@@ -21604,10 +21604,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T07:40:30.715911+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9750362d-1329-49dc-af2b-052879ed4b29",
