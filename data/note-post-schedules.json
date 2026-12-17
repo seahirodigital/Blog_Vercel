@@ -21709,7 +21709,7 @@
   },
   {
     "id": "2ad2045e-29fc-40d0-8fae-980b3318a00b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd73bdb0d17ae48d6824f5d0f7ac06a02",
     "title": "HiKOKI N3610DJ(NNK) レビュー比較まとめ",
     "name": "HiKOKI N3610DJ(NNK) レビュー比較まとめ.md",
@@ -21718,10 +21718,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T13:42:18.383049+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e503c86a-8841-4c00-bb6e-7b0dc3dba3f7",
