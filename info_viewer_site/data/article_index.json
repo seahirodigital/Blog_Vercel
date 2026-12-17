@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-16T23:38:47.270758+00:00",
+  "generatedAt": "2026-12-17T09:25:11.807183+00:00",
   "articleList": [
+    {
+      "id": "9106104aef959daa70",
+      "url": "/articles/9106104aef959daa70/",
+      "title": "田中泰輔のマネーは語る：【ゆく投資 くる投資】2027年世界経済･市場総予測。米日2大シナリオから解く投資パズル（田中 泰輔）【楽天証券 トウシル】",
+      "channelName": "トウシル（楽天証券）",
+      "channelKey": "トウシル（楽天証券）",
+      "channelTab": "トウシル",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IENYAKxjyZs",
+      "thumbnail": "https://i.ytimg.com/vi/IENYAKxjyZs/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T09:24:05.219748",
+      "recordedLabel": "2026.12.17 09:24",
+      "timeLabel": "2026.12.17 09:24",
+      "persons": [
+        "田中泰輔"
+      ],
+      "lastModified": "2026-12-17T09:24:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2344da03521d43f6a327076fd3ec9e8e"
+    },
     {
       "id": "7c796ea62caa798846",
       "url": "/articles/7c796ea62caa798846/",
@@ -13424,6 +13445,27 @@
     }
   ],
   "articles": {
+    "9106104aef959daa70": {
+      "id": "9106104aef959daa70",
+      "url": "/articles/9106104aef959daa70/",
+      "title": "田中泰輔のマネーは語る：【ゆく投資 くる投資】2027年世界経済･市場総予測。米日2大シナリオから解く投資パズル（田中 泰輔）【楽天証券 トウシル】",
+      "channelName": "トウシル（楽天証券）",
+      "channelKey": "トウシル（楽天証券）",
+      "channelTab": "トウシル",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IENYAKxjyZs",
+      "thumbnail": "https://i.ytimg.com/vi/IENYAKxjyZs/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-17T09:24:05.219748",
+      "recordedLabel": "2026.12.17 09:24",
+      "timeLabel": "2026.12.17 09:24",
+      "persons": [
+        "田中泰輔"
+      ],
+      "lastModified": "2026-12-17T09:24:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2344da03521d43f6a327076fd3ec9e8e"
+    },
     "7c796ea62caa798846": {
       "id": "7c796ea62caa798846",
       "url": "/articles/7c796ea62caa798846/",
@@ -26848,6 +26890,11 @@
   },
   "channels": [
     {
+      "name": "トウシル（楽天証券）",
+      "tab": "トウシル",
+      "latestAt": "2026-12-17T09:24:05.219748"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-16T23:37:47.531945"
@@ -26881,11 +26928,6 @@
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-11T11:28:40.696959"
-    },
-    {
-      "name": "トウシル（楽天証券）",
-      "tab": "トウシル",
-      "latestAt": "2026-12-10T09:24:29.360920"
     },
     {
       "name": "マネーフォワード ME イベント&セミナー",
