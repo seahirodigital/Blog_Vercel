@@ -21519,7 +21519,7 @@
   },
   {
     "id": "a5edbf92-a432-4a20-a6c2-646d2e4f9307",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc19d25dbacaa4ebfaccec4cf1cfd3ab6",
     "title": "HiKOKI UL18DE 36L レビュー比較まとめ",
     "name": "HiKOKI UL18DE 36L レビュー比較まとめ.md",
@@ -21528,10 +21528,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T01:40:27.625546+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "71ea7239-98f6-4323-aa4f-527ec0351e93",
