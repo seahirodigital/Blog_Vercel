@@ -21671,7 +21671,7 @@
   },
   {
     "id": "40d0e9bf-2db6-48e0-9187-fd35e091db16",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s77c3769b115842d295d0f91edb92d391",
     "title": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 1500+220w 軽量両面ソーラーパネル 2点セ",
     "name": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 1500+220w 軽量両面ソーラーパネル 2点セ.md",
@@ -21680,10 +21680,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T11:40:07.375776+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5fc58f53-a006-4ea6-912d-fb8fee78c178",
