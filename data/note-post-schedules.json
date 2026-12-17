@@ -21766,7 +21766,7 @@
   },
   {
     "id": "926294cc-feea-457e-a2fb-29b2a331e0fa",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3f8f95563a6a46939f4cff147e55d0d0",
     "title": "シャープ EC-FR9-B ラクティブエア サイクロン 着脱式バッテリー 掃除機 レビュー比較まとめ",
     "name": "シャープ EC-FR9-B ラクティブエア サイクロン 着脱式バッテリー 掃除機 レビュー比較まとめ.md",
@@ -21775,10 +21775,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T20:40:13.943904+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "468b743b-c355-43dd-a34b-8c25ee52a57c",
