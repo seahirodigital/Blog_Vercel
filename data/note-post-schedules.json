@@ -21804,7 +21804,7 @@
   },
   {
     "id": "240189bd-ffc4-43de-99e9-d6cfafd0b152",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s98ad616463cd49fea6beef2c0894403c",
     "title": "東芝 GF-W14HS(HT) レビュー比較まとめ",
     "name": "東芝 GF-W14HS(HT) レビュー比較まとめ.md",
@@ -21813,10 +21813,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T22:40:01.619317+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "31720f8f-39b0-4598-8594-c8d311618181",
