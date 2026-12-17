@@ -740,6 +740,10 @@ a {
   display: none;
 }
 
+.column-resizer {
+  display: none;
+}
+
 .viewer-preview .article-page {
   width: 100%;
   min-height: 100vh;
@@ -769,7 +773,7 @@ a {
   font-size: clamp(1.4rem, 2.2vw, 2rem);
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   body:has(.list-page) {
     padding: 0;
   }
@@ -793,11 +797,43 @@ a {
   }
 
   .viewer-columns {
+    position: relative;
     display: grid;
     min-height: 0;
     flex: 1;
-    grid-template-columns: minmax(420px, 38%) minmax(0, 1fr);
+    grid-template-columns: var(--viewer-list-width, 42%) minmax(0, 1fr);
   }
+
+  .column-resizer {
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    bottom: 0;
+    display: block;
+    width: 14px;
+    cursor: col-resize;
+    touch-action: none;
+    transform: translateX(-50%);
+  }
+
+  .column-resizer::after {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 6px;
+    width: 2px;
+    background: transparent;
+    content: "";
+  }
+
+  .column-resizer:hover::after,
+  .column-resizer:focus-visible::after,
+  .column-resizer.is-dragging::after {
+    background: var(--blue);
+  }
+
+  .column-resizer--thumbnail { left: var(--viewer-thumbnail-width, 160px); }
+  .column-resizer--list { left: var(--viewer-list-width, 42%); }
 
   .viewer-list-pane {
     min-width: 0;
@@ -812,7 +848,7 @@ a {
   }
 
   .list-page .article-card {
-    grid-template-columns: minmax(140px, 38%) minmax(0, 1fr);
+    grid-template-columns: var(--viewer-thumbnail-width, 160px) minmax(0, 1fr);
     min-height: 112px;
   }
 
@@ -841,7 +877,7 @@ a {
   body:has(.list-page) .tool-footer {
     right: auto;
     left: 0;
-    width: max(420px, 38%);
+    width: var(--viewer-list-width, 42%);
     transform: none;
     border-radius: 0;
   }

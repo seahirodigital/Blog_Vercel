@@ -15,6 +15,8 @@ const PRIMARY_FOLDER =
 const LEGACY_FOLDER = 'Obsidian in Onedrive 202602/Vercel_Blog/情報取得/info_viewer';
 const STATE_RELATIVE_PATH = 'state/pipeline_state.json';
 const ASSET_RELATIVE_FOLDER = 'assets';
+const SPREADSHEET_VARIABLE = 'INFO_VIEWER_SPREADSHEET_ID';
+const DEFAULT_SPREADSHEET_ID = '1cw6RC1XX4nAYvfZrBq7nmTtrr2oGFsSI0r_pVIxGxAc';
 
 function matchesSecret(expectedValue, suppliedValue) {
   const expected = Buffer.from(String(expectedValue || ''));
@@ -725,6 +727,39 @@ async function handlePriorityRequest(req, res) {
   });
 }
 
+async function handleSpreadsheetSettings(req, res) {
+  if (!isAdminRequest(req)) {
+    return res.status(401).json({ success: false, error: '管理シークレットが正しくありません。' });
+  }
+  const githubToken = process.env.GITHUB_TOKEN;
+  if (!githubToken) return res.status(503).json({ success: false, error: '設定の保存先を利用できません。' });
+  const repo = process.env.GITHUB_REPO || 'seahirodigital/Blog_Vercel';
+  const base = `https://api.github.com/repos/${repo}/actions/variables`;
+  const headers = { Authorization: `Bearer ${githubToken}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' };
+  if (req.method === 'GET') {
+    const response = await fetch(`${base}/${SPREADSHEET_VARIABLE}`, { headers });
+    if (response.status === 404) return res.status(200).json({ success: true, spreadsheetId: DEFAULT_SPREADSHEET_ID, configured: false });
+    if (!response.ok) throw new Error(`取得先の設定を読み込めませんでした (${response.status})`);
+    const data = await response.json();
+    return res.status(200).json({ success: true, spreadsheetId: data.value, configured: true });
+  }
+  if (req.method !== 'PUT') return res.status(405).json({ success: false, error: 'Method not allowed' });
+  let url;
+  try { url = new URL(String(req.body?.url || '')); } catch { return res.status(400).json({ success: false, error: 'スプレッドシートのURLを入力してください。' }); }
+  const match = url.hostname === 'docs.google.com' && url.protocol === 'https:' && url.pathname.match(/^\/spreadsheets\/d\/([a-zA-Z0-9_-]+)(?:\/|$)/);
+  if (!match) return res.status(400).json({ success: false, error: 'Google スプレッドシートのURLを入力してください。' });
+  const value = match[1];
+  const existing = await fetch(`${base}/${SPREADSHEET_VARIABLE}`, { headers });
+  if (!existing.ok && existing.status !== 404) throw new Error(`取得先の設定を確認できませんでした (${existing.status})`);
+  const response = await fetch(existing.status === 404 ? base : `${base}/${SPREADSHEET_VARIABLE}`, {
+    method: existing.status === 404 ? 'POST' : 'PATCH',
+    headers,
+    body: JSON.stringify({ name: SPREADSHEET_VARIABLE, value }),
+  });
+  if (!response.ok) throw new Error(`取得先を保存できませんでした (${response.status})`);
+  return res.status(200).json({ success: true, spreadsheetId: value });
+}
+
 async function handleArticleDeleteRequest(req, res, token) {
   const articleId = req.body?.articleId || '';
   if (!articleId) {
@@ -789,6 +824,10 @@ export default async function handler(req, res) {
     const resource = resolveResource(req);
     if (resource === 'notion') {
       return await notionHandler(req, res);
+    }
+
+    if (resource === 'spreadsheet-settings') {
+      return await handleSpreadsheetSettings(req, res);
     }
 
     if (req.method === 'POST' && resource === 'priority') {

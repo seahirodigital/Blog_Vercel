@@ -107,6 +107,7 @@
       window.setTimeout(() => searchInput?.focus(), 30);
     }
     if (name === "settings" || name === "submit") restoreAdminSecret();
+    if (name === "settings") loadSpreadsheetSettings();
   }
 
   toolButtons.forEach((button) => {
@@ -182,7 +183,7 @@
     syncPreview();
   }
 
-  const desktopView = window.matchMedia("(min-width: 1024px)");
+  const desktopView = window.matchMedia("(min-width: 768px)");
   const preview = document.getElementById("article-preview");
   const previewEmpty = document.getElementById("preview-empty");
   let selectedCard = null;
@@ -243,6 +244,50 @@
     selectPreview(card);
   });
   desktopView.addEventListener("change", syncPreview);
+
+  function initializeColumnResizing() {
+    const container = document.querySelector(".viewer-columns");
+    if (!container) return;
+    const root = document.documentElement;
+    let widths = { thumbnail: 160, list: Math.round(window.innerWidth * 0.42) };
+    try { widths = { ...widths, ...JSON.parse(localStorage.getItem("info-viewer.column-widths.v1") || "{}") }; } catch {}
+    const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+    function apply() {
+      if (!desktopView.matches) return;
+      const total = container.clientWidth;
+      widths.list = clamp(Number(widths.list) || total * 0.42, 330, Math.max(330, total - 280));
+      widths.thumbnail = clamp(Number(widths.thumbnail) || 160, 90, Math.max(90, widths.list - 180));
+      root.style.setProperty("--viewer-list-width", `${widths.list}px`);
+      root.style.setProperty("--viewer-thumbnail-width", `${widths.thumbnail}px`);
+    }
+    function save() { try { localStorage.setItem("info-viewer.column-widths.v1", JSON.stringify(widths)); } catch {} }
+    document.querySelectorAll(".column-resizer").forEach((handle) => {
+      const key = handle.classList.contains("column-resizer--thumbnail") ? "thumbnail" : "list";
+      handle.addEventListener("pointerdown", (event) => {
+        event.preventDefault();
+        handle.setPointerCapture(event.pointerId);
+        handle.classList.add("is-dragging");
+      });
+      handle.addEventListener("pointermove", (event) => {
+        if (!handle.hasPointerCapture(event.pointerId)) return;
+        widths[key] = event.clientX - container.getBoundingClientRect().left;
+        apply();
+      });
+      const finish = () => { handle.classList.remove("is-dragging"); save(); };
+      handle.addEventListener("pointerup", finish);
+      handle.addEventListener("pointercancel", finish);
+      handle.addEventListener("keydown", (event) => {
+        if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+        event.preventDefault();
+        widths[key] += event.key === "ArrowLeft" ? -10 : 10;
+        apply();
+        save();
+      });
+    });
+    window.addEventListener("resize", apply);
+    apply();
+  }
+  initializeColumnResizing();
 
   function syncListUrl() {
     if (pageKind === "list") window.history.replaceState({}, "", listUrl());
@@ -392,6 +437,57 @@
       return false;
     }
   }
+
+  function spreadsheetSettingsEndpoint() {
+    const endpoint = new URL(body.dataset.triggerEndpoint);
+    endpoint.searchParams.set("resource", "spreadsheet-settings");
+    return endpoint.href;
+  }
+
+  async function loadSpreadsheetSettings() {
+    const input = document.getElementById("spreadsheet-url");
+    const status = document.getElementById("spreadsheet-status");
+    const secret = document.getElementById("admin-secret")?.value.trim() || storedAdminSecret();
+    if (!input || !secret) return;
+    try {
+      const response = await fetch(spreadsheetSettingsEndpoint(), { headers: { "x-info-viewer-admin-secret": secret } });
+      const payload = await response.json();
+      if (!response.ok || !payload.success) throw new Error(payload.error || "取得先を読み込めませんでした。");
+      input.value = `https://docs.google.com/spreadsheets/d/${payload.spreadsheetId}/edit`;
+      status.textContent = payload.configured
+        ? "保存済みの取得先です。変更は次回の取得処理から反映されます。"
+        : "候補のURLです。現在の取得先は既存のサーバー設定を使用しています。";
+    } catch (error) {
+      status.textContent = error.message || "取得先を読み込めませんでした。";
+    }
+  }
+
+  async function saveSpreadsheetSettings() {
+    const input = document.getElementById("spreadsheet-url");
+    const status = document.getElementById("spreadsheet-status");
+    const button = document.getElementById("save-spreadsheet");
+    const secret = document.getElementById("admin-secret")?.value.trim() || storedAdminSecret();
+    if (!secret) { status.textContent = "管理シークレットを入力してください。"; return; }
+    button.disabled = true;
+    status.textContent = "取得先を保存しています…";
+    try {
+      const response = await fetch(spreadsheetSettingsEndpoint(), {
+        method: "PUT",
+        headers: { "Content-Type": "application/json", "x-info-viewer-admin-secret": secret },
+        body: JSON.stringify({ url: input.value.trim() }),
+      });
+      const payload = await response.json();
+      if (!response.ok || !payload.success) throw new Error(payload.error || "取得先を保存できませんでした。");
+      input.value = `https://docs.google.com/spreadsheets/d/${payload.spreadsheetId}/edit`;
+      saveAdminSecret(secret);
+      status.textContent = "保存しました。次回の取得処理から新しい取得先を使用します。";
+    } catch (error) {
+      status.textContent = error.message || "取得先を保存できませんでした。";
+    } finally { button.disabled = false; }
+  }
+
+  document.getElementById("save-spreadsheet")?.addEventListener("click", saveSpreadsheetSettings);
+  document.getElementById("admin-secret")?.addEventListener("change", loadSpreadsheetSettings);
 
   async function submitVideo() {
     const input = document.getElementById("video-url");

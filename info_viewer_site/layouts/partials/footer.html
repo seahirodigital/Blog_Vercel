@@ -46,6 +46,12 @@
         </button>
       </div>
     </section>
+    <section class="settings-section" aria-labelledby="spreadsheet-setting-title">
+      <label id="spreadsheet-setting-title" class="field-label" for="spreadsheet-url">取得元スプレッドシートのURL</label>
+      <input id="spreadsheet-url" class="text-input" type="url" inputmode="url" autocomplete="url" value="https://docs.google.com/spreadsheets/d/1cw6RC1XX4nAYvfZrBq7nmTtrr2oGFsSI0r_pVIxGxAc/edit">
+      <button id="save-spreadsheet" class="submit-button" type="button">取得先を保存</button>
+      <p class="tool-help" id="spreadsheet-status">表示中のURLは候補です。管理シークレットを入力すると保存済みの設定を確認できます。</p>
+    </section>
     <section class="settings-section" aria-labelledby="secret-setting-title">
       <h3 id="secret-setting-title" class="field-label">管理シークレット</h3>
       <input id="admin-secret" class="text-input" type="password" placeholder="Vercelの INFO_VIEWER_ADMIN_SECRET" autocomplete="current-password">
