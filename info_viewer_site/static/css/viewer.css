@@ -736,6 +736,117 @@ a {
   }
 }
 
+.viewer-preview {
+  display: none;
+}
+
+.viewer-preview .article-page {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0 0 48px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.viewer-preview .article-page article {
+  padding: 24px clamp(24px, 4vw, 56px);
+}
+
+.viewer-preview .article-header {
+  justify-content: flex-end;
+  padding: 0 clamp(24px, 4vw, 56px);
+}
+
+.viewer-preview .back-link,
+.viewer-preview .article-hero,
+.viewer-preview .swipe-hint {
+  display: none;
+}
+
+.viewer-preview .article-page h1 {
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
+}
+
+@media (min-width: 1024px) {
+  body:has(.list-page) {
+    padding: 0;
+  }
+
+  .list-page.app-shell {
+    display: flex;
+    width: 100%;
+    height: 100dvh;
+    min-height: 0;
+    flex-direction: column;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .list-page .channel-tabs {
+    flex: 0 0 auto;
+    margin: 0;
+    padding-left: 16px;
+  }
+
+  .viewer-columns {
+    display: grid;
+    min-height: 0;
+    flex: 1;
+    grid-template-columns: minmax(420px, 38%) minmax(0, 1fr);
+  }
+
+  .viewer-list-pane {
+    min-width: 0;
+    overflow-y: auto;
+    padding-bottom: var(--footer-height);
+    border-right: 1px solid var(--line);
+  }
+
+  .list-page .article-list {
+    margin: 0;
+    border-top: 0;
+  }
+
+  .list-page .article-card {
+    grid-template-columns: minmax(140px, 38%) minmax(0, 1fr);
+    min-height: 112px;
+  }
+
+  .list-page .article-card:hover,
+  .list-page .article-card.is-selected {
+    background: var(--blue-soft);
+  }
+
+  .list-page .article-card.is-selected {
+    box-shadow: inset 3px 0 var(--blue);
+  }
+
+  .viewer-preview {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    background: var(--surface);
+  }
+
+  .viewer-preview__empty {
+    margin: auto;
+    color: var(--muted);
+  }
+
+  body:has(.list-page) .tool-footer {
+    right: auto;
+    left: 0;
+    width: max(420px, 38%);
+    transform: none;
+    border-radius: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

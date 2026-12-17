@@ -179,7 +179,70 @@
     if (empty) empty.hidden = visible !== 0;
     updateArticleLinks();
     syncToolButtons();
+    syncPreview();
   }
+
+  const desktopView = window.matchMedia("(min-width: 1024px)");
+  const preview = document.getElementById("article-preview");
+  const previewEmpty = document.getElementById("preview-empty");
+  let selectedCard = null;
+  let previewRequest = 0;
+
+  async function selectPreview(card) {
+    if (!preview || !card) return;
+    selectedCard?.classList.remove("is-selected");
+    selectedCard?.removeAttribute("aria-current");
+    selectedCard = card;
+    card.classList.add("is-selected");
+    card.setAttribute("aria-current", "true");
+    const request = ++previewRequest;
+    preview.hidden = true;
+    if (previewEmpty) {
+      previewEmpty.hidden = false;
+      previewEmpty.textContent = "記事を読み込んでいます…";
+    }
+    try {
+      const response = await fetch(card.href);
+      if (!response.ok) throw new Error("記事を取得できませんでした");
+      const html = await response.text();
+      if (request !== previewRequest) return;
+      const page = new DOMParser().parseFromString(html, "text/html");
+      const content = page.querySelector(".article-page");
+      if (!content) throw new Error("記事本文が見つかりませんでした");
+      preview.replaceChildren(...content.childNodes);
+      preview.hidden = false;
+      if (previewEmpty) previewEmpty.hidden = true;
+      preview.parentElement.scrollTop = 0;
+    } catch (error) {
+      if (request !== previewRequest) return;
+      if (previewEmpty) {
+        previewEmpty.textContent = "記事を読み込めませんでした。タイトルを新しいタブで開いてください。";
+      }
+    }
+  }
+
+  function syncPreview() {
+    if (!preview || !desktopView.matches) return;
+    if (selectedCard && !selectedCard.hidden) return;
+    const first = activeCards().find((card) => !card.hidden);
+    if (first) selectPreview(first);
+    else {
+      previewRequest += 1;
+      selectedCard?.classList.remove("is-selected");
+      selectedCard?.removeAttribute("aria-current");
+      selectedCard = null;
+      preview.hidden = true;
+      if (previewEmpty) previewEmpty.hidden = false;
+    }
+  }
+
+  document.getElementById("article-list")?.addEventListener("click", (event) => {
+    const card = event.target.closest(".article-card");
+    if (!card || !desktopView.matches || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    selectPreview(card);
+  });
+  desktopView.addEventListener("change", syncPreview);
 
   function syncListUrl() {
     if (pageKind === "list") window.history.replaceState({}, "", listUrl());

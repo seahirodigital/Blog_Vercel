@@ -8,6 +8,8 @@
     {{ end }}{{ end }}
   </nav>
 
+  <div class="viewer-columns">
+  <div class="viewer-list-pane">
   <section class="article-list" id="article-list" aria-label="記事一覧">
     {{ with $index }}{{ range .articleList }}
     <a
@@ -36,5 +38,11 @@
   </section>
 
   <p class="empty-state" id="empty-state" hidden>該当する記事はありません。</p>
+  </div>
+  <section class="viewer-preview" aria-label="記事本文">
+    <p class="viewer-preview__empty" id="preview-empty">記事を選択してください。</p>
+    <div id="article-preview" class="article-page viewer-preview__article" hidden></div>
+  </section>
+  </div>
 </main>
 {{ end }}
