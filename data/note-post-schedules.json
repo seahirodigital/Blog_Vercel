@@ -21785,7 +21785,7 @@
   },
   {
     "id": "468b743b-c355-43dd-a34b-8c25ee52a57c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4b95d9e7f50f4cd2a693afb0c0767791",
     "title": "リファ リファパワーストレートアイロンプロ レビュー比較まとめ",
     "name": "リファ リファパワーストレートアイロンプロ レビュー比較まとめ.md",
@@ -21794,10 +21794,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-17T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-17T21:40:24.927522+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "240189bd-ffc4-43de-99e9-d6cfafd0b152",
