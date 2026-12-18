@@ -22032,7 +22032,7 @@
   },
   {
     "id": "43ee8c75-3fa6-4f44-a77c-a59517b8a557",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sccae9692d6474370b03cf35d5b07dd63",
     "title": "東芝 石窯ドーム ER-D70A(W) スチームオーブン・レンジ レビュー比較まとめ",
     "name": "東芝 石窯ドーム ER-D70A(W) スチームオーブン・レンジ レビュー比較まとめ.md",
@@ -22041,10 +22041,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T14:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T13:40:39.358282+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "be72adcf-a5dd-4e60-826d-b06afb6b40b9",
