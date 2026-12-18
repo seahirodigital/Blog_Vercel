@@ -21994,7 +21994,7 @@
   },
   {
     "id": "0bb65881-d114-4760-878f-b731263a0221",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sed8be62db05a44288cf1d4bcade657c4",
     "title": "東芝 GR-Y510FK(EC) レビュー比較まとめ",
     "name": "東芝 GR-Y510FK(EC) レビュー比較まとめ.md",
@@ -22003,10 +22003,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T11:40:16.015175+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f6bd72a7-36c0-4d45-8f05-421962edac03",
