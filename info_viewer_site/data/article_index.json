@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-18T04:24:54.776757+00:00",
+  "generatedAt": "2026-12-18T07:27:20.211304+00:00",
   "articleList": [
+    {
+      "id": "b5aa2300c93e275f09",
+      "url": "/articles/b5aa2300c93e275f09/",
+      "title": "【本日15:30〜大引け速報LIVE】日銀会合＆マイクロン決算を受けて日本株はどう動いた！？週末の日本市場を徹底解説！来週の相場展望と注目銘柄も！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aEm1lgifTDw",
+      "thumbnail": "https://i.ytimg.com/vi/aEm1lgifTDw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T07:26:09.246853",
+      "recordedLabel": "2026.12.18 07:26",
+      "timeLabel": "2026.12.18 07:26",
+      "persons": [],
+      "lastModified": "2026-12-18T07:26:13Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2f114a1a5589444ab87f75ef86a78495"
+    },
     {
       "id": "b55141da34fe65e404",
       "url": "/articles/b55141da34fe65e404/",
@@ -13584,6 +13603,25 @@
     }
   ],
   "articles": {
+    "b5aa2300c93e275f09": {
+      "id": "b5aa2300c93e275f09",
+      "url": "/articles/b5aa2300c93e275f09/",
+      "title": "【本日15:30〜大引け速報LIVE】日銀会合＆マイクロン決算を受けて日本株はどう動いた！？週末の日本市場を徹底解説！来週の相場展望と注目銘柄も！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aEm1lgifTDw",
+      "thumbnail": "https://i.ytimg.com/vi/aEm1lgifTDw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T07:26:09.246853",
+      "recordedLabel": "2026.12.18 07:26",
+      "timeLabel": "2026.12.18 07:26",
+      "persons": [],
+      "lastModified": "2026-12-18T07:26:13Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2f114a1a5589444ab87f75ef86a78495"
+    },
     "b55141da34fe65e404": {
       "id": "b55141da34fe65e404",
       "url": "/articles/b55141da34fe65e404/",
@@ -27168,14 +27206,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-18T07:26:09.246853"
+    },
+    {
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-18T04:23:50.283956"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-17T23:56:35.613018"
     },
     {
       "name": "YTの投資銀行",
