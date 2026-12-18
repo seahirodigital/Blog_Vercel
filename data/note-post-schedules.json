@@ -22127,7 +22127,7 @@
   },
   {
     "id": "14fa213f-7c7a-485e-88c7-6df9d5113218",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf732fac51b52496e84c20218d2e9e881",
     "title": "HiKOKI(ハイコーキ) GP36DA レビュー比較まとめ",
     "name": "HiKOKI(ハイコーキ) GP36DA レビュー比較まとめ.md",
@@ -22136,10 +22136,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T23:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T22:40:03.743722+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d9330e92-01f0-462d-81de-d385bd3d14f4",
