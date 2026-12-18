@@ -22108,7 +22108,7 @@
   },
   {
     "id": "30cea9ad-7ac5-4172-a041-4f06906abc04",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfbbc45a5ad894762a53aca149b839bf3",
     "title": "Dyson Supersonic Nural™ Shine ヘアドライヤー レビュー比較まとめ",
     "name": "Dyson Supersonic Nural™ Shine ヘアドライヤー レビュー比較まとめ.md",
@@ -22117,10 +22117,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T22:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T21:40:34.509161+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "14fa213f-7c7a-485e-88c7-6df9d5113218",
