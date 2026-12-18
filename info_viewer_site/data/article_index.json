@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-18T11:24:18.560789+00:00",
+  "generatedAt": "2026-12-18T13:24:52.755774+00:00",
   "articleList": [
+    {
+      "id": "229c55dc1dec5eb0ce",
+      "url": "/articles/229c55dc1dec5eb0ce/",
+      "title": "LIVE  マーケットアップデート. マイクロン好決算でも下落. 耐えた日本株",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iSwXdOE7rGg",
+      "thumbnail": "https://i.ytimg.com/vi/iSwXdOE7rGg/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T13:23:52.045985",
+      "recordedLabel": "2026.12.18 13:23",
+      "timeLabel": "2026.12.18 13:23",
+      "persons": [],
+      "lastModified": "2026-12-18T13:23:55Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sae93ba64066d47d58d7348e2ddc6ed4a"
+    },
     {
       "id": "952f8a6d6ae15f2a19",
       "url": "/articles/952f8a6d6ae15f2a19/",
@@ -13664,6 +13683,25 @@
     }
   ],
   "articles": {
+    "229c55dc1dec5eb0ce": {
+      "id": "229c55dc1dec5eb0ce",
+      "url": "/articles/229c55dc1dec5eb0ce/",
+      "title": "LIVE  マーケットアップデート. マイクロン好決算でも下落. 耐えた日本株",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iSwXdOE7rGg",
+      "thumbnail": "https://i.ytimg.com/vi/iSwXdOE7rGg/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T13:23:52.045985",
+      "recordedLabel": "2026.12.18 13:23",
+      "timeLabel": "2026.12.18 13:23",
+      "persons": [],
+      "lastModified": "2026-12-18T13:23:55Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sae93ba64066d47d58d7348e2ddc6ed4a"
+    },
     "952f8a6d6ae15f2a19": {
       "id": "952f8a6d6ae15f2a19",
       "url": "/articles/952f8a6d6ae15f2a19/",
@@ -27328,6 +27366,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-18T13:23:52.045985"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-18T11:23:14.775104"
@@ -27346,11 +27389,6 @@
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-18T04:23:50.283956"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-17T13:29:25.469952"
     },
     {
       "name": "トウシル（楽天証券）",
