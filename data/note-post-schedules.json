@@ -22013,7 +22013,7 @@
   },
   {
     "id": "f6bd72a7-36c0-4d45-8f05-421962edac03",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfaf17f947d29427db98f21f80b492f45",
     "title": "Sony PS-LX3BT レコードプレーヤー レビュー比較まとめ",
     "name": "Sony PS-LX3BT レコードプレーヤー レビュー比較まとめ.md",
@@ -22022,10 +22022,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T12:40:58.295367+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "43ee8c75-3fa6-4f44-a77c-a59517b8a557",
