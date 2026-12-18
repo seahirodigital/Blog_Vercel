@@ -22146,7 +22146,7 @@
   },
   {
     "id": "d9330e92-01f0-462d-81de-d385bd3d14f4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7e0e8983ba10498c904c5b95de9d0bd8",
     "title": "ベンキュージャパン BenQ GW2790T レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ GW2790T レビュー比較まとめ.md",
@@ -22155,10 +22155,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T00:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T23:40:09.758794+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "95a4dbfa-06bc-4205-9e43-e25df030be54",
