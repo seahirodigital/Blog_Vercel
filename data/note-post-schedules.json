@@ -22051,7 +22051,7 @@
   },
   {
     "id": "be72adcf-a5dd-4e60-826d-b06afb6b40b9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sceb8dafb53574227a4c9f7790474b268",
     "title": "Braun シリーズ9 PRO+ 9615si レビュー比較まとめ",
     "name": "Braun シリーズ9 PRO+ 9615si レビュー比較まとめ.md",
@@ -22060,10 +22060,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T15:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T15:48:40.321259+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5c49d579-abc7-43ff-8ca9-66f09f72da9a",
