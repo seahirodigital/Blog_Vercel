@@ -21937,7 +21937,7 @@
   },
   {
     "id": "70b2d8be-281f-4024-a236-27a1b93dc5af",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfca810dbcb174927a65c1925ba473f7d",
     "title": "東芝 ER-X18(W) オーブンレンジ レビュー比較まとめ",
     "name": "東芝 ER-X18(W) オーブンレンジ レビュー比較まとめ.md",
@@ -21946,10 +21946,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T09:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T08:40:26.813912+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e17dc403-d281-48b3-b778-2c5fd2fc206a",
