@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-18T08:57:27.745968+00:00",
+  "generatedAt": "2026-12-18T10:57:03.500005+00:00",
   "articleList": [
+    {
+      "id": "19971b9bc74d1317ac",
+      "url": "/articles/19971b9bc74d1317ac/",
+      "title": "20261218 木野内栄治【信用期日 損出し売り国内需給注意｜年明けると様変わりに｜蓄電池燃料電池関連株｜米電力株軟化｜2027暦年展望カレンダープレゼント】スズキノチャンネル♯64 12/18配信",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kJDoqVleph8",
+      "thumbnail": "https://i.ytimg.com/vi/kJDoqVleph8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T10:55:58.759618",
+      "recordedLabel": "2026.12.18 10:55",
+      "timeLabel": "2026.12.18 10:55",
+      "persons": [
+        "木野内栄治"
+      ],
+      "lastModified": "2026-12-18T10:56:02Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s739d293236cc4742b35709a6de2d0b56"
+    },
     {
       "id": "b761a0c567067db1a9",
       "url": "/articles/b761a0c567067db1a9/",
@@ -13624,6 +13645,27 @@
     }
   ],
   "articles": {
+    "19971b9bc74d1317ac": {
+      "id": "19971b9bc74d1317ac",
+      "url": "/articles/19971b9bc74d1317ac/",
+      "title": "20261218 木野内栄治【信用期日 損出し売り国内需給注意｜年明けると様変わりに｜蓄電池燃料電池関連株｜米電力株軟化｜2027暦年展望カレンダープレゼント】スズキノチャンネル♯64 12/18配信",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kJDoqVleph8",
+      "thumbnail": "https://i.ytimg.com/vi/kJDoqVleph8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T10:55:58.759618",
+      "recordedLabel": "2026.12.18 10:55",
+      "timeLabel": "2026.12.18 10:55",
+      "persons": [
+        "木野内栄治"
+      ],
+      "lastModified": "2026-12-18T10:56:02Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s739d293236cc4742b35709a6de2d0b56"
+    },
     "b761a0c567067db1a9": {
       "id": "b761a0c567067db1a9",
       "url": "/articles/b761a0c567067db1a9/",
@@ -27250,7 +27292,7 @@
     {
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
-      "latestAt": "2026-12-18T08:56:05.396156"
+      "latestAt": "2026-12-18T10:55:58.759618"
     },
     {
       "name": "後田泰孝のマーケット解説",
