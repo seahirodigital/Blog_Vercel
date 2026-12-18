@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-18T07:27:20.211304+00:00",
+  "generatedAt": "2026-12-18T08:57:27.745968+00:00",
   "articleList": [
+    {
+      "id": "b761a0c567067db1a9",
+      "url": "/articles/b761a0c567067db1a9/",
+      "title": "岡崎良介×永濱利廣【金利差では説明出来ない為替｜生成AIで為替に地殻変動『25年第2-4四半期に何があったのか』経常下方修正ワースト5｜鈴木銘柄分析】12月18日公開※1月30日名古屋セミナー",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PW7DUM9o-yw",
+      "thumbnail": "https://i.ytimg.com/vi/PW7DUM9o-yw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T08:56:05.396156",
+      "recordedLabel": "2026.12.18 08:56",
+      "timeLabel": "2026.12.18 08:56",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-18T08:56:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sa0cd1227fe364b7e87930ae60b7dd4cc"
+    },
     {
       "id": "b5aa2300c93e275f09",
       "url": "/articles/b5aa2300c93e275f09/",
@@ -13603,6 +13624,27 @@
     }
   ],
   "articles": {
+    "b761a0c567067db1a9": {
+      "id": "b761a0c567067db1a9",
+      "url": "/articles/b761a0c567067db1a9/",
+      "title": "岡崎良介×永濱利廣【金利差では説明出来ない為替｜生成AIで為替に地殻変動『25年第2-4四半期に何があったのか』経常下方修正ワースト5｜鈴木銘柄分析】12月18日公開※1月30日名古屋セミナー",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PW7DUM9o-yw",
+      "thumbnail": "https://i.ytimg.com/vi/PW7DUM9o-yw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T08:56:05.396156",
+      "recordedLabel": "2026.12.18 08:56",
+      "timeLabel": "2026.12.18 08:56",
+      "persons": [
+        "岡崎良介"
+      ],
+      "lastModified": "2026-12-18T08:56:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sa0cd1227fe364b7e87930ae60b7dd4cc"
+    },
     "b5aa2300c93e275f09": {
       "id": "b5aa2300c93e275f09",
       "url": "/articles/b5aa2300c93e275f09/",
@@ -27206,6 +27248,11 @@
   },
   "channels": [
     {
+      "name": "マーケットマスターズ",
+      "tab": "マーケッ",
+      "latestAt": "2026-12-18T08:56:05.396156"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-18T07:26:09.246853"
@@ -27239,11 +27286,6 @@
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-14T09:23:13.615323"
-    },
-    {
-      "name": "マーケットマスターズ",
-      "tab": "マーケッ",
-      "latestAt": "2026-12-11T11:28:40.696959"
     },
     {
       "name": "マネーフォワード ME イベント&セミナー",
