@@ -21861,7 +21861,7 @@
   },
   {
     "id": "1ca0a7bd-c7ee-4ccc-b6f2-9278b21923c6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb87d743e533f459cae8d681e70016daa",
     "title": "Sony KJ-85X81L テレビ レビュー比較まとめ",
     "name": "Sony KJ-85X81L テレビ レビュー比較まとめ.md",
@@ -21870,10 +21870,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T02:40:06.682075+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b109df52-7f50-4bf3-b666-cb038d4a3ae2",
