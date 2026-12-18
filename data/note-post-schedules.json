@@ -21880,7 +21880,7 @@
   },
   {
     "id": "b109df52-7f50-4bf3-b666-cb038d4a3ae2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0820d7e147794222920b453b2a8e86c2",
     "title": "EF ECOFLOW EcoFlow DELTA Pro3 レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow DELTA Pro3 レビュー比較まとめ.md",
@@ -21889,10 +21889,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T04:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T03:40:12.226069+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "91d931b7-37d5-4999-9a23-6de5652e67bc",
