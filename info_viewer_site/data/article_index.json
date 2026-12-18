@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-18T10:57:03.500005+00:00",
+  "generatedAt": "2026-12-18T11:24:18.560789+00:00",
   "articleList": [
+    {
+      "id": "952f8a6d6ae15f2a19",
+      "url": "/articles/952f8a6d6ae15f2a19/",
+      "title": "日銀37年ぶり利上げで相場どうなる？",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fI-z0lUTnsY",
+      "thumbnail": "https://i.ytimg.com/vi/fI-z0lUTnsY/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T11:23:14.775104",
+      "recordedLabel": "2026.12.18 11:23",
+      "timeLabel": "2026.12.18 11:23",
+      "persons": [],
+      "lastModified": "2026-12-18T11:23:18Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s82ac7a81667c4a2e88cce3ff72439d65"
+    },
     {
       "id": "19971b9bc74d1317ac",
       "url": "/articles/19971b9bc74d1317ac/",
@@ -13645,6 +13664,25 @@
     }
   ],
   "articles": {
+    "952f8a6d6ae15f2a19": {
+      "id": "952f8a6d6ae15f2a19",
+      "url": "/articles/952f8a6d6ae15f2a19/",
+      "title": "日銀37年ぶり利上げで相場どうなる？",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fI-z0lUTnsY",
+      "thumbnail": "https://i.ytimg.com/vi/fI-z0lUTnsY/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-18T11:23:14.775104",
+      "recordedLabel": "2026.12.18 11:23",
+      "timeLabel": "2026.12.18 11:23",
+      "persons": [],
+      "lastModified": "2026-12-18T11:23:18Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s82ac7a81667c4a2e88cce3ff72439d65"
+    },
     "19971b9bc74d1317ac": {
       "id": "19971b9bc74d1317ac",
       "url": "/articles/19971b9bc74d1317ac/",
@@ -27290,6 +27328,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-18T11:23:14.775104"
+    },
+    {
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-18T10:55:58.759618"
@@ -27308,11 +27351,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-17T13:29:25.469952"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-17T10:01:18.320148"
     },
     {
       "name": "トウシル（楽天証券）",
