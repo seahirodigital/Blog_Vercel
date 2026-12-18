@@ -22089,7 +22089,7 @@
   },
   {
     "id": "48f1ca29-25a0-4fff-abd2-c8b0ab635562",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa92d618b1f9844948e8ca38ff8390a4d",
     "title": "Dyson 掃除機 レビュー比較まとめ",
     "name": "Dyson 掃除機 レビュー比較まとめ.md",
@@ -22098,10 +22098,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T21:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T20:40:04.226709+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "30cea9ad-7ac5-4172-a041-4f06906abc04",
