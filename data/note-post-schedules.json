@@ -21842,7 +21842,7 @@
   },
   {
     "id": "cb24e8c9-6636-4996-81de-2fe189866724",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s224000bebcdf4c359a4a9b596fe07461",
     "title": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 Max +1枚 220W両面軽量 ソーラーパネル",
     "name": "EF ECOFLOW EcoFlow ポータブル電源 DELTA 3 Max +1枚 220W両面軽量 ソーラーパネル.md",
@@ -21851,10 +21851,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-18T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-18T01:40:58.158113+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1ca0a7bd-c7ee-4ccc-b6f2-9278b21923c6",
