@@ -22374,7 +22374,7 @@
   },
   {
     "id": "598cc34a-387c-40a3-ac5d-c3003f544ebc",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s75d224d08c184fef9c464a91c4a49c38",
     "title": "RayNeo iO レビュー比較まとめ",
     "name": "RayNeo iO レビュー比較まとめ.md",
@@ -22383,10 +22383,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T23:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T22:25:23.734523+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "15324800-e858-4dff-b816-a32cb3ff0054",
