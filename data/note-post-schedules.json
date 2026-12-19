@@ -22241,7 +22241,7 @@
   },
   {
     "id": "b24fe875-8ae8-45ac-981d-2d0b4b7d44c8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s641e4250d1bd4aa088710c0d7021236f",
     "title": "アイリスオーヤマ IWC-C511A-B レビュー比較まとめ",
     "name": "アイリスオーヤマ IWC-C511A-B レビュー比較まとめ.md",
@@ -22250,10 +22250,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T08:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T07:40:29.487886+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3822e1ae-e5c3-4b46-b30a-d6d30ec8bf78",
