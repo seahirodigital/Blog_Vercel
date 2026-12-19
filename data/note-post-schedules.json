@@ -22165,7 +22165,7 @@
   },
   {
     "id": "95a4dbfa-06bc-4205-9e43-e25df030be54",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1e00756225fa4dae8b1521631697fbe8",
     "title": "EF ECOFLOW EcoFlow RIVER 3 レビュー比較まとめ",
     "name": "EF ECOFLOW EcoFlow RIVER 3 レビュー比較まとめ.md",
@@ -22174,10 +22174,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T02:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T01:40:34.591654+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "cff11fa7-3207-4cc0-8d6e-1c6484038359",
