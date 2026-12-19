@@ -801,6 +801,35 @@
       touch-action: pan-y;
     }
 
+    .article-navigation-button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 5;
+      width: 44px;
+      height: 48px;
+      border: 1px solid #ddd6fe;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.94);
+      color: #651fff;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.16);
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .article-navigation-button:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    .article-navigation-button:focus-visible {
+      outline: 3px solid #7c4dff;
+      outline-offset: 2px;
+    }
+
+    .article-navigation-button--previous { left: 4px; }
+    .article-navigation-button--next { right: 4px; }
+
     .mobile-drawer {
       position: fixed;
       top: 0;
@@ -3161,6 +3190,8 @@
           return visibleArticles.some((video) => video.id === selectedVideoId) ? visibleArticles : latestVideos;
         }, [currentVideoList, latestVideos, selectedChannelId, selectedVideoId]);
 
+        const articleNavigationIndex = swipeSequence.findIndex((video) => video.id === selectedVideoId);
+
         const moveBySwipe = useCallback((direction) => {
           const currentIndex = swipeSequence.findIndex((video) => video.id === selectedVideoId);
           if (currentIndex === -1) return;
@@ -3640,6 +3671,7 @@
                           <VideoGlyph size={10} />
                         </a>
                       </div>
+                      <div className="relative flex flex-1 min-h-0">
                       {editorMarkdown ? (
                         <div
                           ref={previewRef}
@@ -3661,6 +3693,23 @@
                           プレビューは空です。
                         </div>
                       )}
+                        <button
+                          type="button"
+                          className="article-navigation-button article-navigation-button--previous"
+                          onClick={() => moveBySwipe('prev')}
+                          disabled={articleNavigationIndex <= 0 || hasPendingImages}
+                          aria-label="前の記事へ"
+                          title="前の記事へ"
+                        >◀</button>
+                        <button
+                          type="button"
+                          className="article-navigation-button article-navigation-button--next"
+                          onClick={() => moveBySwipe('next')}
+                          disabled={articleNavigationIndex < 0 || articleNavigationIndex >= swipeSequence.length - 1 || hasPendingImages}
+                          aria-label="次の記事へ"
+                          title="次の記事へ"
+                        >▶</button>
+                      </div>
                     </div>
                   </div>
                 </>
