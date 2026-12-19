@@ -22336,7 +22336,7 @@
   },
   {
     "id": "b7ff2ea9-e201-487d-9071-fce8ee947cea",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0a78d4f60e134658ab8e18d8d06307c7",
     "title": "HiKOKI CR13VC レシプロソー レビュー比較まとめ",
     "name": "HiKOKI CR13VC レシプロソー レビュー比較まとめ.md",
@@ -22345,10 +22345,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T13:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T12:40:21.891085+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "dd33da38-57ff-4aef-ab73-53a4264bdc3f",
