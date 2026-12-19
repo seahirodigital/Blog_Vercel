@@ -22184,7 +22184,7 @@
   },
   {
     "id": "cff11fa7-3207-4cc0-8d6e-1c6484038359",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!seed25853f47c43948da83a79404bb270",
     "title": "DeLonghi(デロンギ) MDHU09-BK レビュー比較まとめ",
     "name": "DeLonghi(デロンギ) MDHU09-BK レビュー比較まとめ.md",
@@ -22193,10 +22193,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T03:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T02:40:05.509386+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "56a56c59-79fe-40ca-883b-f477a391ad3b",
