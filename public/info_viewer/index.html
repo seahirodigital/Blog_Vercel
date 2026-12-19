@@ -2138,6 +2138,7 @@
         const videoStartW = useRef(0);
         const touchStartX = useRef(null);
         const touchStartY = useRef(null);
+        const touchGestureAxis = useRef(null);
         const selectedChannelIdRef = useRef('');
         const selectedVideoIdRef = useRef('');
         const lastClickedVideoIdRef = useRef('');
@@ -3178,6 +3179,7 @@
         }, [desktopVideoFilter, handleSelectVideoAcrossChannels, latestVideos, selectedVideoId]);
 
         const handlePreviewTouchStart = useCallback((event) => {
+          touchGestureAxis.current = null;
           if (event.touches.length !== 1) {
             touchStartX.current = null;
             touchStartY.current = null;
@@ -3207,7 +3209,33 @@
         const handlePreviewTouchCancel = useCallback(() => {
           touchStartX.current = null;
           touchStartY.current = null;
+          touchGestureAxis.current = null;
         }, []);
+
+        useEffect(() => {
+          const surface = editorAreaRef.current;
+          if (!surface) return;
+
+          const handleTouchMove = (event) => {
+            if (touchStartX.current === null || touchStartY.current === null || event.touches.length !== 1) return;
+            const touch = event.touches[0];
+            const deltaX = touch.clientX - touchStartX.current;
+            const deltaY = touch.clientY - touchStartY.current;
+            if (!touchGestureAxis.current && Math.max(Math.abs(deltaX), Math.abs(deltaY)) >= 8) {
+              touchGestureAxis.current = Math.abs(deltaX) > Math.abs(deltaY) * 1.5 ? 'horizontal' : 'vertical';
+            }
+            if (touchGestureAxis.current !== 'horizontal') return;
+            if (event.cancelable) event.preventDefault();
+            if (Math.abs(deltaX) < 60) return;
+            touchStartX.current = null;
+            touchStartY.current = null;
+            touchGestureAxis.current = null;
+            moveBySwipe(deltaX < 0 ? 'next' : 'prev');
+          };
+
+          surface.addEventListener('touchmove', handleTouchMove, { passive: false });
+          return () => surface.removeEventListener('touchmove', handleTouchMove);
+        }, [canEditSelectedArticle, moveBySwipe, selectedArticleIsLoading]);
 
         useEffect(() => {
           let cancelled = false;
