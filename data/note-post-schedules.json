@@ -22222,7 +22222,7 @@
   },
   {
     "id": "ee91cf24-816b-4dde-9dd7-09226a44eb86",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdb25ba5f8d0e4f65b7cb91c0ca454da7",
     "title": "東芝 GR-Y460FZ(ZH) レビュー比較まとめ",
     "name": "東芝 GR-Y460FZ(ZH) レビュー比較まとめ.md",
@@ -22231,10 +22231,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T07:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T06:40:29.316427+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b24fe875-8ae8-45ac-981d-2d0b4b7d44c8",
