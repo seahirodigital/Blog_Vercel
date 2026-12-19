@@ -22317,7 +22317,7 @@
   },
   {
     "id": "98961692-a00c-4623-92b4-f0216d761daa",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfcd5972bf18d482ab49786b8a61abd41",
     "title": "De'Longhi ベルカルド RHJ75V0815-CR オイルヒーター レビュー比較まとめ",
     "name": "De'Longhi ベルカルド RHJ75V0815-CR オイルヒーター レビュー比較まとめ.md",
@@ -22326,10 +22326,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T12:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T11:40:59.571886+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b7ff2ea9-e201-487d-9071-fce8ee947cea",
