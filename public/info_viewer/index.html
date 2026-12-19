@@ -3159,14 +3159,15 @@
         }, [allVideosByDate, latestVideos, selectedVideoId]);
 
         const moveBySwipe = useCallback((direction) => {
-          if (typeof window !== 'undefined' && window.innerWidth >= 1024) return;
           const currentIndex = swipeSequence.findIndex((video) => video.id === selectedVideoId);
           if (currentIndex === -1) return;
           const nextIndex = direction === 'next' ? currentIndex + 1 : currentIndex - 1;
           const nextVideo = swipeSequence[nextIndex];
           if (!nextVideo) return;
+          if (hasPendingImages) return;
+          if (editorDirty && !window.confirm('未保存の変更があります。記事を切り替えますか？')) return;
           handleSelectVideoAcrossChannels(nextVideo.channelId, nextVideo.id);
-        }, [handleSelectVideoAcrossChannels, selectedVideoId, swipeSequence]);
+        }, [editorDirty, handleSelectVideoAcrossChannels, hasPendingImages, selectedVideoId, swipeSequence]);
 
         useEffect(() => {
           if (desktopVideoFilter !== 'latest' || !latestVideos.length) return;
@@ -3175,16 +3176,24 @@
         }, [desktopVideoFilter, handleSelectVideoAcrossChannels, latestVideos, selectedVideoId]);
 
         const handlePreviewTouchStart = useCallback((event) => {
-          if (typeof window !== 'undefined' && window.innerWidth >= 1024) return;
+          if (event.touches.length !== 1) {
+            touchStartX.current = null;
+            touchStartY.current = null;
+            return;
+          }
           const touch = event.touches[0];
           touchStartX.current = touch.clientX;
           touchStartY.current = touch.clientY;
         }, []);
 
         const handlePreviewTouchEnd = useCallback((event) => {
-          if (typeof window !== 'undefined' && window.innerWidth >= 1024) return;
           if (touchStartX.current === null || touchStartY.current === null) return;
           const touch = event.changedTouches[0];
+          if (!touch || event.touches.length !== 0) {
+            touchStartX.current = null;
+            touchStartY.current = null;
+            return;
+          }
           const deltaX = touch.clientX - touchStartX.current;
           const deltaY = touch.clientY - touchStartY.current;
           touchStartX.current = null;
@@ -3192,6 +3201,11 @@
           if (Math.abs(deltaX) < 70 || Math.abs(deltaY) > 60) return;
           moveBySwipe(deltaX < 0 ? 'next' : 'prev');
         }, [moveBySwipe]);
+
+        const handlePreviewTouchCancel = useCallback(() => {
+          touchStartX.current = null;
+          touchStartY.current = null;
+        }, []);
 
         useEffect(() => {
           let cancelled = false;
@@ -3599,6 +3613,7 @@
                           onScroll={handlePreviewScroll}
                           onTouchStart={handlePreviewTouchStart}
                           onTouchEnd={handlePreviewTouchEnd}
+                          onTouchCancel={handlePreviewTouchCancel}
                           className="flex-1 overflow-y-auto p-6 markdown-preview animate-fade-in bg-white mobile-swipe-surface"
                           dangerouslySetInnerHTML={{ __html: renderedHTML }}
                         />
@@ -3608,6 +3623,7 @@
                           className="flex-1 overflow-y-auto p-6 bg-white text-sm text-slate-400"
                           onTouchStart={handlePreviewTouchStart}
                           onTouchEnd={handlePreviewTouchEnd}
+                          onTouchCancel={handlePreviewTouchCancel}
                         >
                           プレビューは空です。
                         </div>
