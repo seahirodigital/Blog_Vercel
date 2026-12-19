@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-19T00:24:46.071010+00:00",
+  "generatedAt": "2026-12-19T09:25:18.882358+00:00",
   "articleList": [
+    {
+      "id": "76bd16165dc862d5c3",
+      "url": "/articles/76bd16165dc862d5c3/",
+      "title": "【インサイダーやり放題？】政治家の株の売買は誰でも見られます。マネして儲ける「政治家コバンザメ投資」｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fErrSBcEsx8",
+      "thumbnail": "https://i.ytimg.com/vi/fErrSBcEsx8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-19T09:24:14.154236",
+      "recordedLabel": "2026.12.19 09:24",
+      "timeLabel": "2026.12.19 09:24",
+      "persons": [],
+      "lastModified": "2026-12-19T09:24:17Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s7650cfd5ba1a48b2814b33af3a547107"
+    },
     {
       "id": "fa49b0eb53c1b639e4",
       "url": "/articles/fa49b0eb53c1b639e4/",
@@ -13702,6 +13721,25 @@
     }
   ],
   "articles": {
+    "76bd16165dc862d5c3": {
+      "id": "76bd16165dc862d5c3",
+      "url": "/articles/76bd16165dc862d5c3/",
+      "title": "【インサイダーやり放題？】政治家の株の売買は誰でも見られます。マネして儲ける「政治家コバンザメ投資」｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fErrSBcEsx8",
+      "thumbnail": "https://i.ytimg.com/vi/fErrSBcEsx8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-19T09:24:14.154236",
+      "recordedLabel": "2026.12.19 09:24",
+      "timeLabel": "2026.12.19 09:24",
+      "persons": [],
+      "lastModified": "2026-12-19T09:24:17Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s7650cfd5ba1a48b2814b33af3a547107"
+    },
     "fa49b0eb53c1b639e4": {
       "id": "fa49b0eb53c1b639e4",
       "url": "/articles/fa49b0eb53c1b639e4/",
@@ -27404,6 +27442,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-19T09:24:14.154236"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-19T00:23:39.909881"
@@ -27412,11 +27455,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-18T13:23:52.045985"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-18T11:23:14.775104"
     },
     {
       "name": "マーケットマスターズ",
