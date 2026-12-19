@@ -3154,9 +3154,11 @@
         }, []);
 
         const swipeSequence = useMemo(() => {
-          const isCurrentInLatest = latestVideos.some((video) => video.id === selectedVideoId);
-          return isCurrentInLatest ? latestVideos : allVideosByDate;
-        }, [allVideosByDate, latestVideos, selectedVideoId]);
+          const visibleArticles = currentVideoList
+            .filter((video) => Boolean(video.markdown || video.articleId || video.hasArticle))
+            .map((video) => ({ ...video, channelId: video.channelId || selectedChannelId }));
+          return visibleArticles.some((video) => video.id === selectedVideoId) ? visibleArticles : latestVideos;
+        }, [currentVideoList, latestVideos, selectedChannelId, selectedVideoId]);
 
         const moveBySwipe = useCallback((direction) => {
           const currentIndex = swipeSequence.findIndex((video) => video.id === selectedVideoId);
@@ -3198,7 +3200,7 @@
           const deltaY = touch.clientY - touchStartY.current;
           touchStartX.current = null;
           touchStartY.current = null;
-          if (Math.abs(deltaX) < 70 || Math.abs(deltaY) > 60) return;
+          if (Math.abs(deltaX) < 60 || Math.abs(deltaX) < Math.abs(deltaY) * 1.5) return;
           moveBySwipe(deltaX < 0 ? 'next' : 'prev');
         }, [moveBySwipe]);
 
@@ -3569,6 +3571,9 @@
                       <textarea
                         ref={textareaRef}
                         onScroll={handleEditorScroll}
+                        onTouchStart={handlePreviewTouchStart}
+                        onTouchEnd={handlePreviewTouchEnd}
+                        onTouchCancel={handlePreviewTouchCancel}
                         onKeyDown={handleEditorKeyDown}
                         onPaste={handleEditorPaste}
                         value={editorMarkdown}
@@ -3576,7 +3581,7 @@
                           setEditorMarkdown(event.target.value);
                           setCopiedArticle(false);
                         }}
-                        className={`editor-textarea flex-1 w-full p-4 bg-white text-slate-700 focus:outline-none ${draggingImage ? 'editor-drop-active' : ''}`}
+                        className={`editor-textarea mobile-swipe-surface flex-1 w-full p-4 bg-white text-slate-700 focus:outline-none ${draggingImage ? 'editor-drop-active' : ''}`}
                         placeholder="Markdownを入力..."
                         spellCheck={false}
                       />
@@ -3620,7 +3625,7 @@
                       ) : (
                         <div
                           ref={previewRef}
-                          className="flex-1 overflow-y-auto p-6 bg-white text-sm text-slate-400"
+                          className="flex-1 overflow-y-auto p-6 bg-white text-sm text-slate-400 mobile-swipe-surface"
                           onTouchStart={handlePreviewTouchStart}
                           onTouchEnd={handlePreviewTouchEnd}
                           onTouchCancel={handlePreviewTouchCancel}
