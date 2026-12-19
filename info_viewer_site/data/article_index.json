@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-18T13:24:52.755774+00:00",
+  "generatedAt": "2026-12-19T00:24:46.071010+00:00",
   "articleList": [
+    {
+      "id": "fa49b0eb53c1b639e4",
+      "url": "/articles/fa49b0eb53c1b639e4/",
+      "title": "【日経先物＋713円急伸！】米主要3指数大幅高！マイクロン決算後の動きは？アンソロピック上場来高値更新！サイバーセキュリティ株連騰！来週の日米重要経済スケジュール徹底解説【12月19日(土)朝会】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WRL5Z0M8pfg",
+      "thumbnail": "https://i.ytimg.com/vi/WRL5Z0M8pfg/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-19T00:23:39.909881",
+      "recordedLabel": "2026.12.19 00:23",
+      "timeLabel": "2026.12.19 00:23",
+      "persons": [],
+      "lastModified": "2026-12-19T00:23:43Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sd42048749da7494e86776884c67b23d9"
+    },
     {
       "id": "229c55dc1dec5eb0ce",
       "url": "/articles/229c55dc1dec5eb0ce/",
@@ -13683,6 +13702,25 @@
     }
   ],
   "articles": {
+    "fa49b0eb53c1b639e4": {
+      "id": "fa49b0eb53c1b639e4",
+      "url": "/articles/fa49b0eb53c1b639e4/",
+      "title": "【日経先物＋713円急伸！】米主要3指数大幅高！マイクロン決算後の動きは？アンソロピック上場来高値更新！サイバーセキュリティ株連騰！来週の日米重要経済スケジュール徹底解説【12月19日(土)朝会】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WRL5Z0M8pfg",
+      "thumbnail": "https://i.ytimg.com/vi/WRL5Z0M8pfg/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-19T00:23:39.909881",
+      "recordedLabel": "2026.12.19 00:23",
+      "timeLabel": "2026.12.19 00:23",
+      "persons": [],
+      "lastModified": "2026-12-19T00:23:43Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sd42048749da7494e86776884c67b23d9"
+    },
     "229c55dc1dec5eb0ce": {
       "id": "229c55dc1dec5eb0ce",
       "url": "/articles/229c55dc1dec5eb0ce/",
@@ -27366,6 +27404,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-19T00:23:39.909881"
+    },
+    {
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-18T13:23:52.045985"
@@ -27379,11 +27422,6 @@
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-18T10:55:58.759618"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-18T07:26:09.246853"
     },
     {
       "name": "ゆたかTV",
