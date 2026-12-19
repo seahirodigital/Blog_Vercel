@@ -22279,7 +22279,7 @@
   },
   {
     "id": "dbe1df06-c6da-4fd3-8856-709f387c29a2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7285cdfd3bba4a66bab43097ffac539e",
     "title": "パナソニック EZ1PD1 スタンダードセット 【ONE ATTACH対応】 インパクトドライバー レビュー比較まとめ",
     "name": "パナソニック EZ1PD1 スタンダードセット 【ONE ATTACH対応】 インパクトドライバー レビュー比較まとめ.md",
@@ -22288,10 +22288,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T10:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T09:40:45.409108+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3cecd296-20b3-4a42-a9ce-0aa90d304cba",
