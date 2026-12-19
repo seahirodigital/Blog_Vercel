@@ -22355,7 +22355,7 @@
   },
   {
     "id": "dd33da38-57ff-4aef-ab73-53a4264bdc3f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf7b9d519ff874bfbb54f03ab50f344a7",
     "title": "HUION Kamvas Pro24 (4K) ペンタブレット レビュー比較まとめ",
     "name": "HUION Kamvas Pro24 (4K) ペンタブレット レビュー比較まとめ.md",
@@ -22364,10 +22364,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T22:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T21:25:41.806618+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "598cc34a-387c-40a3-ac5d-c3003f544ebc",
