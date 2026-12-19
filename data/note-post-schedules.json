@@ -22298,7 +22298,7 @@
   },
   {
     "id": "3cecd296-20b3-4a42-a9ce-0aa90d304cba",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s857f462648e9429d9267a0f212186597",
     "title": "ベンキュージャパン BenQ MOBIUZ EX321UZ 31.5 ゲーミングモニター レビュー比較まとめ",
     "name": "ベンキュージャパン BenQ MOBIUZ EX321UZ 31.5 ゲーミングモニター レビュー比較まとめ.md",
@@ -22307,10 +22307,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-19T11:15:00.000Z",
     "createdAt": "2026-11-26T02:55:49.470Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-19T10:40:21.437221+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "98961692-a00c-4623-92b4-f0216d761daa",
