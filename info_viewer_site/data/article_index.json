@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-19T09:25:18.882358+00:00",
+  "generatedAt": "2026-12-20T00:54:43.847686+00:00",
   "articleList": [
+    {
+      "id": "755f2f5843106017a1",
+      "url": "/articles/755f2f5843106017a1/",
+      "title": "来週の日本株展望(2026/12/21~)半導体リバウンド！　機関投資家が意識「持たざるリスク」",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=w1wJQZ5X9Ts",
+      "thumbnail": "https://i.ytimg.com/vi/w1wJQZ5X9Ts/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-20T00:53:41.952663",
+      "recordedLabel": "2026.12.20 00:53",
+      "timeLabel": "2026.12.20 00:53",
+      "persons": [],
+      "lastModified": "2026-12-20T00:53:46Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se39502dc6f56461fa0bf3965b5a72588"
+    },
     {
       "id": "76bd16165dc862d5c3",
       "url": "/articles/76bd16165dc862d5c3/",
@@ -13721,6 +13740,25 @@
     }
   ],
   "articles": {
+    "755f2f5843106017a1": {
+      "id": "755f2f5843106017a1",
+      "url": "/articles/755f2f5843106017a1/",
+      "title": "来週の日本株展望(2026/12/21~)半導体リバウンド！　機関投資家が意識「持たざるリスク」",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=w1wJQZ5X9Ts",
+      "thumbnail": "https://i.ytimg.com/vi/w1wJQZ5X9Ts/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-20T00:53:41.952663",
+      "recordedLabel": "2026.12.20 00:53",
+      "timeLabel": "2026.12.20 00:53",
+      "persons": [],
+      "lastModified": "2026-12-20T00:53:46Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se39502dc6f56461fa0bf3965b5a72588"
+    },
     "76bd16165dc862d5c3": {
       "id": "76bd16165dc862d5c3",
       "url": "/articles/76bd16165dc862d5c3/",
@@ -27442,6 +27480,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-20T00:53:41.952663"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-19T09:24:14.154236"
@@ -27450,11 +27493,6 @@
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-19T00:23:39.909881"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-18T13:23:52.045985"
     },
     {
       "name": "マーケットマスターズ",
