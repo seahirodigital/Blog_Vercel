@@ -22642,7 +22642,7 @@
   },
   {
     "id": "7cbb3dbe-9803-4d34-b44a-3d00ffcb966a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s286e50bda8f94611825549e0f932a996",
     "title": "SOOHAO レビュー比較まとめ",
     "name": "SOOHAO レビュー比較まとめ.md",
@@ -22651,10 +22651,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T15:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T14:25:38.442813+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7d6760e4-560f-4e6c-bc93-936bd73ff7b8",
