@@ -22583,7 +22583,7 @@
   },
   {
     "id": "18a21e3b-0bd5-459d-b249-9fc476d188f7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s57ad40e840f64ec788c6c16acc48f23b",
     "title": "HiKOKI(ハイコーキ) NC1840DA(2XPZ) + コンクリート釘 C3015M2 1000本入 レビュー比較",
     "name": "HiKOKI(ハイコーキ) NC1840DA(2XPZ) + コンクリート釘 C3015M2 1000本入 レビュー比較.md",
@@ -22592,10 +22592,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T12:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T11:25:52.575318+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7206fd3b-67f1-48a3-8826-125c873a1768",
