@@ -22602,7 +22602,7 @@
   },
   {
     "id": "7206fd3b-67f1-48a3-8826-125c873a1768",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s95489ae4ef1f42c2bb089a26df351473",
     "title": "LiberNovo Omni SE 人間工学オフィスチェア レビュー比較まとめ",
     "name": "LiberNovo Omni SE 人間工学オフィスチェア レビュー比較まとめ.md",
@@ -22611,10 +22611,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T13:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T12:25:12.365314+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3d169376-3956-4205-a383-9bad2b24d0d4",
