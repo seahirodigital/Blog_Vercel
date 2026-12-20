@@ -22488,7 +22488,7 @@
   },
   {
     "id": "f5a8be19-df06-4df7-a4c9-dfa309fd7f01",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s64bbbbbb00184e93bd60ddca00173b15",
     "title": "ELITEWHEELS エッジカーボン 超軽量 ロードディスクブレーキ カーボン セット ホイール レビュー比較まとめ",
     "name": "ELITEWHEELS エッジカーボン 超軽量 ロードディスクブレーキ カーボン セット ホイール レビュー比較まとめ.md",
@@ -22497,10 +22497,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T07:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T06:25:51.643095+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5ce81c3c-65ed-49f4-b7b1-6cdf074069c8",
