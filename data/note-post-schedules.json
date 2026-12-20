@@ -22661,7 +22661,7 @@
   },
   {
     "id": "7d6760e4-560f-4e6c-bc93-936bd73ff7b8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s550f07dc6dd743f19a5310bd7f95209c",
     "title": "ELITEWHEELS エッジカーボン ホイール レビュー比較まとめ",
     "name": "ELITEWHEELS エッジカーボン ホイール レビュー比較まとめ.md",
@@ -22670,10 +22670,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T16:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T15:25:19.672412+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "61d8128c-c43e-4048-bc24-6fe6a9a2fa15",
