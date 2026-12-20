@@ -22412,7 +22412,7 @@
   },
   {
     "id": "af23b3a5-b45d-4757-9995-e8d40f04d01d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9b0e7cb2a3534be4bc83b4ca17d56aad",
     "title": "V VOICE Model-G8 レーザー墨出し器 レビュー比較まとめ",
     "name": "V VOICE Model-G8 レーザー墨出し器 レビュー比較まとめ.md",
@@ -22421,10 +22421,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T03:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T02:25:19.416561+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "da11ffe8-3625-4a02-a832-5e9f23a6d6a4",
