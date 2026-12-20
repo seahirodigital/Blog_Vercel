@@ -22564,7 +22564,7 @@
   },
   {
     "id": "e928138a-1bd0-4953-ad80-2cabd310d948",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa01bf3a8b71947aeb00cf9818b902d6d",
     "title": "レグザ 50V型 50E770S 4K MiniLED 倍速 60W音響 液晶テレビ レビュー比較まとめ",
     "name": "レグザ 50V型 50E770S 4K MiniLED 倍速 60W音響 液晶テレビ レビュー比較まとめ.md",
@@ -22573,10 +22573,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T11:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T10:25:51.184934+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "18a21e3b-0bd5-459d-b249-9fc476d188f7",
