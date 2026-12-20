@@ -22699,7 +22699,7 @@
   },
   {
     "id": "4634373f-457f-4375-b3f4-eab720cf5777",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s16ec5d4625a34899ab3c9a3e35c8bb4f",
     "title": "森風ShinrinKaze 業務用 約240L 冷蔵ショーケース レビュー比較まとめ",
     "name": "森風ShinrinKaze 業務用 約240L 冷蔵ショーケース レビュー比較まとめ.md",
@@ -22708,10 +22708,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T23:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T22:25:21.036836+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f623f8f1-01eb-49f8-af7f-4f5b171cef2e",
