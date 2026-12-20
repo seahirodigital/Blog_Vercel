@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-20T09:24:34.431702+00:00",
+  "generatedAt": "2026-12-20T22:54:03.164761+00:00",
   "articleList": [
+    {
+      "id": "07fae065782cda3eba",
+      "url": "/articles/07fae065782cda3eba/",
+      "title": "【12/21 朝会LIVE】日経平均先物＋799円急伸！日本株は本格上昇トレンド回帰へ！？クリスマスラリー到来か！今週の日米重要経済スケジュールを徹底解説【感謝！登録者5万人突破】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HFEK4_u7ymU",
+      "thumbnail": "https://i.ytimg.com/vi/HFEK4_u7ymU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-20T22:53:07.644913",
+      "recordedLabel": "2026.12.20 22:53",
+      "timeLabel": "2026.12.20 22:53",
+      "persons": [],
+      "lastModified": "2026-12-20T22:53:11Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2cfb75448f69408db6e79ce22111b1ae"
+    },
     {
       "id": "6bbfa1631320c0d986",
       "url": "/articles/6bbfa1631320c0d986/",
@@ -13759,6 +13778,25 @@
     }
   ],
   "articles": {
+    "07fae065782cda3eba": {
+      "id": "07fae065782cda3eba",
+      "url": "/articles/07fae065782cda3eba/",
+      "title": "【12/21 朝会LIVE】日経平均先物＋799円急伸！日本株は本格上昇トレンド回帰へ！？クリスマスラリー到来か！今週の日米重要経済スケジュールを徹底解説【感謝！登録者5万人突破】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HFEK4_u7ymU",
+      "thumbnail": "https://i.ytimg.com/vi/HFEK4_u7ymU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-20T22:53:07.644913",
+      "recordedLabel": "2026.12.20 22:53",
+      "timeLabel": "2026.12.20 22:53",
+      "persons": [],
+      "lastModified": "2026-12-20T22:53:11Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2cfb75448f69408db6e79ce22111b1ae"
+    },
     "6bbfa1631320c0d986": {
       "id": "6bbfa1631320c0d986",
       "url": "/articles/6bbfa1631320c0d986/",
@@ -27518,6 +27556,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-20T22:53:07.644913"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-20T09:23:36.863467"
@@ -27526,11 +27569,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-20T00:53:41.952663"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-19T00:23:39.909881"
     },
     {
       "name": "マーケットマスターズ",
