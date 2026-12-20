@@ -22450,7 +22450,7 @@
   },
   {
     "id": "6a62261d-ea41-4981-8bac-cf8a69887aa8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0d4845d7924d46ad9420102f4f616821",
     "title": "GARMIN fēnix 9 Pro inReach Sapphire AMOLED レビュー比較まとめ",
     "name": "GARMIN fēnix 9 Pro inReach Sapphire AMOLED レビュー比較まとめ.md",
@@ -22459,10 +22459,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T05:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T04:25:04.337643+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "bd0c2221-b76a-409e-8d39-342e303c11ac",
