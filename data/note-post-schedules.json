@@ -22545,7 +22545,7 @@
   },
   {
     "id": "89328e24-ea66-411d-a29c-f8f7e613a33a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0cd4ef9a7d6345e2962f0b8d5738ff8d",
     "title": "レグザ 85E350N テレビ レビュー比較まとめ",
     "name": "レグザ 85E350N テレビ レビュー比較まとめ.md",
@@ -22554,10 +22554,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T10:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T09:25:09.319036+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e928138a-1bd0-4953-ad80-2cabd310d948",
