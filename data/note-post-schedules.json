@@ -22623,7 +22623,7 @@
   },
   {
     "id": "3d169376-3956-4205-a383-9bad2b24d0d4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sed434d5d440a4149910aa24faca77582",
     "title": "Creality K2 Plus Combo レビュー比較まとめ",
     "name": "Creality K2 Plus Combo レビュー比較まとめ.md",
@@ -22632,10 +22632,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T14:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T13:37:03.663873+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7cbb3dbe-9803-4d34-b44a-3d00ffcb966a",
