@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-20T00:54:43.847686+00:00",
+  "generatedAt": "2026-12-20T09:24:34.431702+00:00",
   "articleList": [
+    {
+      "id": "6bbfa1631320c0d986",
+      "url": "/articles/6bbfa1631320c0d986/",
+      "title": "【今すぐ備えて】株式投資の配当・売却益が「所得」に入る時代へ。医療費・介護費が増える人と、取られる額を減らす方法｜元機関投資家が解説【新NISA/日本株/米国株】",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8cgtZjPfl0Y",
+      "thumbnail": "https://i.ytimg.com/vi/8cgtZjPfl0Y/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-20T09:23:36.863467",
+      "recordedLabel": "2026.12.20 09:23",
+      "timeLabel": "2026.12.20 09:23",
+      "persons": [],
+      "lastModified": "2026-12-20T09:23:40Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s27a8fe42dc2d4adabce882aee0200320"
+    },
     {
       "id": "755f2f5843106017a1",
       "url": "/articles/755f2f5843106017a1/",
@@ -13740,6 +13759,25 @@
     }
   ],
   "articles": {
+    "6bbfa1631320c0d986": {
+      "id": "6bbfa1631320c0d986",
+      "url": "/articles/6bbfa1631320c0d986/",
+      "title": "【今すぐ備えて】株式投資の配当・売却益が「所得」に入る時代へ。医療費・介護費が増える人と、取られる額を減らす方法｜元機関投資家が解説【新NISA/日本株/米国株】",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8cgtZjPfl0Y",
+      "thumbnail": "https://i.ytimg.com/vi/8cgtZjPfl0Y/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-20T09:23:36.863467",
+      "recordedLabel": "2026.12.20 09:23",
+      "timeLabel": "2026.12.20 09:23",
+      "persons": [],
+      "lastModified": "2026-12-20T09:23:40Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s27a8fe42dc2d4adabce882aee0200320"
+    },
     "755f2f5843106017a1": {
       "id": "755f2f5843106017a1",
       "url": "/articles/755f2f5843106017a1/",
@@ -27480,14 +27518,14 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-20T09:23:36.863467"
+    },
+    {
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-20T00:53:41.952663"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-19T09:24:14.154236"
     },
     {
       "name": "後田泰孝のマーケット解説",
