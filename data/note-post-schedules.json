@@ -22393,7 +22393,7 @@
   },
   {
     "id": "15324800-e858-4dff-b816-a32cb3ff0054",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5592ff4d45c74b64b4c7ae2490b216f4",
     "title": "RASIK コンカーサ レビュー比較まとめ",
     "name": "RASIK コンカーサ レビュー比較まとめ.md",
@@ -22402,10 +22402,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T02:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T01:25:26.080249+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "af23b3a5-b45d-4757-9995-e8d40f04d01d",
