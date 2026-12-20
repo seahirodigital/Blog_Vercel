@@ -22680,7 +22680,7 @@
   },
   {
     "id": "61d8128c-c43e-4048-bc24-6fe6a9a2fa15",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc6e11592e0cd4ade8202664192789863",
     "title": "TOP FILM 全自動麻雀卓 レビュー比較まとめ",
     "name": "TOP FILM 全自動麻雀卓 レビュー比較まとめ.md",
@@ -22689,10 +22689,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T22:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T21:25:03.665960+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4634373f-457f-4375-b3f4-eab720cf5777",
