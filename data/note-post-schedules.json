@@ -22431,7 +22431,7 @@
   },
   {
     "id": "da11ffe8-3625-4a02-a832-5e9f23a6d6a4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sddc8388913194c98a1d5bd83c1259fb2",
     "title": "EENOUR PA800 ポータブルエアコン レビュー比較まとめ",
     "name": "EENOUR PA800 ポータブルエアコン レビュー比較まとめ.md",
@@ -22440,10 +22440,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T04:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T03:25:02.581526+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6a62261d-ea41-4981-8bac-cf8a69887aa8",
