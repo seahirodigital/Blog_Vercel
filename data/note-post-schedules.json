@@ -22469,7 +22469,7 @@
   },
   {
     "id": "bd0c2221-b76a-409e-8d39-342e303c11ac",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!secaddad5ee744478a2995ba7a03758d5",
     "title": "E MOTORAD - RIDE THE ELECTRIC REVOLUTION Doodle レビュー比較まとめ",
     "name": "E MOTORAD - RIDE THE ELECTRIC REVOLUTION Doodle レビュー比較まとめ.md",
@@ -22478,10 +22478,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-20T06:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-20T05:25:14.169486+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f5a8be19-df06-4df7-a4c9-dfa309fd7f01",
