@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-21T17:01:42.736012+00:00",
+  "generatedAt": "2026-12-21T22:55:22.499962+00:00",
   "articleList": [
+    {
+      "id": "0845cd0628fb6f6186",
+      "url": "/articles/0845cd0628fb6f6186/",
+      "title": "【12月22日 朝会LIVE】アルファベット（GOOGL）大幅上昇！米主要3指数続伸！日経平均は200日移動平均線突破なるか！？フィジカルAI・サイバーセキュリティ最新ニュース徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9cu7tKTDTtU",
+      "thumbnail": "https://i.ytimg.com/vi/9cu7tKTDTtU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T22:54:06.883257",
+      "recordedLabel": "2026.12.21 22:54",
+      "timeLabel": "2026.12.21 22:54",
+      "persons": [],
+      "lastModified": "2026-12-21T22:54:11Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s00dc0166d0b249bb849a766cb89100a8"
+    },
     {
       "id": "4cb7ed3545c8131ad7",
       "url": "/articles/4cb7ed3545c8131ad7/",
@@ -13873,6 +13892,25 @@
     }
   ],
   "articles": {
+    "0845cd0628fb6f6186": {
+      "id": "0845cd0628fb6f6186",
+      "url": "/articles/0845cd0628fb6f6186/",
+      "title": "【12月22日 朝会LIVE】アルファベット（GOOGL）大幅上昇！米主要3指数続伸！日経平均は200日移動平均線突破なるか！？フィジカルAI・サイバーセキュリティ最新ニュース徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9cu7tKTDTtU",
+      "thumbnail": "https://i.ytimg.com/vi/9cu7tKTDTtU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T22:54:06.883257",
+      "recordedLabel": "2026.12.21 22:54",
+      "timeLabel": "2026.12.21 22:54",
+      "persons": [],
+      "lastModified": "2026-12-21T22:54:11Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s00dc0166d0b249bb849a766cb89100a8"
+    },
     "4cb7ed3545c8131ad7": {
       "id": "4cb7ed3545c8131ad7",
       "url": "/articles/4cb7ed3545c8131ad7/",
@@ -27746,6 +27784,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-21T22:54:06.883257"
+    },
+    {
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-21T17:00:02.279492"
@@ -27759,11 +27802,6 @@
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-21T11:23:50.736528"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-21T10:55:00.458658"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
