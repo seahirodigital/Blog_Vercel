@@ -22946,7 +22946,7 @@
   },
   {
     "id": "823ab5a7-77d5-4195-a0d2-d2764001fa95",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbee5880e61344a02bba6f09cc30170a5",
     "title": "シャオミ Xiaomi S Pro Mini 65V テレビ レビュー比較まとめ",
     "name": "シャオミ Xiaomi S Pro Mini 65V テレビ レビュー比較まとめ.md",
@@ -22955,10 +22955,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T14:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T13:25:32.115118+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "90a4af02-e645-4bfb-aee5-a38a96f72928",
