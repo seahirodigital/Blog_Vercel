@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-21T10:56:08.282902+00:00",
+  "generatedAt": "2026-12-21T11:24:52.786656+00:00",
   "articleList": [
+    {
+      "id": "db24b473b6b9075b62",
+      "url": "/articles/db24b473b6b9075b62/",
+      "title": "あの大手機関投資家が何と2000億円の自社株買いを要求...大波が来てます",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6qtl4lkM8J4",
+      "thumbnail": "https://i.ytimg.com/vi/6qtl4lkM8J4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T11:23:50.736528",
+      "recordedLabel": "2026.12.21 11:23",
+      "timeLabel": "2026.12.21 11:23",
+      "persons": [],
+      "lastModified": "2026-12-21T11:23:54Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s28d2a04c4a2a4cd9b50a71ccf904732d"
+    },
     {
       "id": "38fb769823ea32d7d3",
       "url": "/articles/38fb769823ea32d7d3/",
@@ -13816,6 +13835,25 @@
     }
   ],
   "articles": {
+    "db24b473b6b9075b62": {
+      "id": "db24b473b6b9075b62",
+      "url": "/articles/db24b473b6b9075b62/",
+      "title": "あの大手機関投資家が何と2000億円の自社株買いを要求...大波が来てます",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6qtl4lkM8J4",
+      "thumbnail": "https://i.ytimg.com/vi/6qtl4lkM8J4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T11:23:50.736528",
+      "recordedLabel": "2026.12.21 11:23",
+      "timeLabel": "2026.12.21 11:23",
+      "persons": [],
+      "lastModified": "2026-12-21T11:23:54Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s28d2a04c4a2a4cd9b50a71ccf904732d"
+    },
     "38fb769823ea32d7d3": {
       "id": "38fb769823ea32d7d3",
       "url": "/articles/38fb769823ea32d7d3/",
@@ -27632,6 +27670,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-21T11:23:50.736528"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-21T10:55:00.458658"
@@ -27640,11 +27683,6 @@
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
       "latestAt": "2026-12-21T07:00:04.509900"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-20T09:23:36.863467"
     },
     {
       "name": "YTの投資銀行",
