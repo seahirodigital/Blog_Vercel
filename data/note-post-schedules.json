@@ -22756,7 +22756,7 @@
   },
   {
     "id": "66bb5c44-de5c-4b8d-97d5-3b337d78367d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdd1ce513591a414b8019c2f4fb75b16a",
     "title": "日立 BW-DX90J タテ型洗濯乾燥機 レビュー比較まとめ",
     "name": "日立 BW-DX90J タテ型洗濯乾燥機 レビュー比較まとめ.md",
@@ -22765,10 +22765,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T04:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T03:25:06.977834+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4697c4cd-ffd3-411b-ac46-6245d747a37e",
