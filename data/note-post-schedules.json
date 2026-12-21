@@ -22870,7 +22870,7 @@
   },
   {
     "id": "cb950946-cb41-486a-803c-19cddd613d0d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3dc80726971e46a6be8a50479cfaa900",
     "title": "JSAUX FlipGo Pro ポータブルモニタ 2.5K デュアルモニタ、 用スクリーンエクステンダ ノートパソコン",
     "name": "JSAUX FlipGo Pro ポータブルモニタ 2.5K デュアルモニタ、 用スクリーンエクステンダ ノートパソコン.md",
@@ -22879,10 +22879,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T10:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T09:25:06.851306+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f8164b84-069e-4f72-a8db-a0dcfc269451",
