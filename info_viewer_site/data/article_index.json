@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-20T22:54:03.164761+00:00",
+  "generatedAt": "2026-12-21T07:01:12.569905+00:00",
   "articleList": [
+    {
+      "id": "fb6865e6db13c88264",
+      "url": "/articles/fb6865e6db13c88264/",
+      "title": "【プラチナフォーカス】プラチナの現状と今後、WPIC四半期レポートQ3より＜2026年12月度＞",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dulM8LJkQZg",
+      "thumbnail": "https://i.ytimg.com/vi/dulM8LJkQZg/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T07:00:04.509900",
+      "recordedLabel": "2026.12.21 07:00",
+      "timeLabel": "2026.12.21 07:00",
+      "persons": [],
+      "lastModified": "2026-12-21T07:00:08Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s79b390fd437346cb8b1b27c8e657715d"
+    },
     {
       "id": "07fae065782cda3eba",
       "url": "/articles/07fae065782cda3eba/",
@@ -13778,6 +13797,25 @@
     }
   ],
   "articles": {
+    "fb6865e6db13c88264": {
+      "id": "fb6865e6db13c88264",
+      "url": "/articles/fb6865e6db13c88264/",
+      "title": "【プラチナフォーカス】プラチナの現状と今後、WPIC四半期レポートQ3より＜2026年12月度＞",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dulM8LJkQZg",
+      "thumbnail": "https://i.ytimg.com/vi/dulM8LJkQZg/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T07:00:04.509900",
+      "recordedLabel": "2026.12.21 07:00",
+      "timeLabel": "2026.12.21 07:00",
+      "persons": [],
+      "lastModified": "2026-12-21T07:00:08Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s79b390fd437346cb8b1b27c8e657715d"
+    },
     "07fae065782cda3eba": {
       "id": "07fae065782cda3eba",
       "url": "/articles/07fae065782cda3eba/",
@@ -27556,6 +27594,11 @@
   },
   "channels": [
     {
+      "name": "なるほど投資ゼミ（大橋ひろこ",
+      "tab": "なるほど",
+      "latestAt": "2026-12-21T07:00:04.509900"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-20T22:53:07.644913"
@@ -27584,11 +27627,6 @@
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-17T09:24:05.219748"
-    },
-    {
-      "name": "なるほど投資ゼミ（大橋ひろこ",
-      "tab": "なるほど",
-      "latestAt": "2026-12-16T07:24:00.492157"
     },
     {
       "name": "イズミダイズム",
