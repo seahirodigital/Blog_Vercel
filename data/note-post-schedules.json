@@ -22813,7 +22813,7 @@
   },
   {
     "id": "4a0bfc33-0760-46aa-afbf-2c9e78564211",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9f749b3f78c345729cbad25d8df8181a",
     "title": "アイリスオーヤマ DKC85A1-W レビュー比較まとめ",
     "name": "アイリスオーヤマ DKC85A1-W レビュー比較まとめ.md",
@@ -22822,10 +22822,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T07:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T06:25:30.557914+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3d64569a-0b93-4e30-af61-9dda99166d7e",
