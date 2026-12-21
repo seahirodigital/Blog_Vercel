@@ -22832,7 +22832,7 @@
   },
   {
     "id": "3d64569a-0b93-4e30-af61-9dda99166d7e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf2a82ed07b4e4baf9251404cfa588dc1",
     "title": "Dyson V12s Detect Slim Submarine (SV46 SU AM) コードレス掃除機 レビュー比",
     "name": "Dyson V12s Detect Slim Submarine (SV46 SU AM) コードレス掃除機 レビュー比.md",
@@ -22841,10 +22841,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T08:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T07:25:14.612453+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "711c9e5a-87aa-4352-bd52-46f6098f371c",
