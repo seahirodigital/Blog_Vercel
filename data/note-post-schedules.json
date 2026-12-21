@@ -22737,7 +22737,7 @@
   },
   {
     "id": "efdb3e3c-b891-4641-bf1e-e3ef4db7faf5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7cf0a5c4fa254a6c8cee3294fa22f64c",
     "title": "ECOVACS DEEBOT T50S OMNI ロボット掃除機 レビュー比較まとめ",
     "name": "ECOVACS DEEBOT T50S OMNI ロボット掃除機 レビュー比較まとめ.md",
@@ -22746,10 +22746,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T03:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T02:25:29.546405+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "66bb5c44-de5c-4b8d-97d5-3b337d78367d",
