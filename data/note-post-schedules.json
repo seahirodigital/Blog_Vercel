@@ -22908,7 +22908,7 @@
   },
   {
     "id": "759d9002-ea6f-4ff5-b00e-11d617353fc6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8eb039d023054cf4b2fec82fac4f439d",
     "title": "ICECO APL35 アルミ製 ポータブル冷蔵庫 35L -20℃～20℃ 車載冷蔵庫 レビュー比較まとめ",
     "name": "ICECO APL35 アルミ製 ポータブル冷蔵庫 35L -20℃～20℃ 車載冷蔵庫 レビュー比較まとめ.md",
@@ -22917,10 +22917,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T12:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T11:25:11.465717+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8de3055f-d485-4cd8-8c77-7cdb8a799ad7",
