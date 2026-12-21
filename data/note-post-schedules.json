@@ -22927,7 +22927,7 @@
   },
   {
     "id": "8de3055f-d485-4cd8-8c77-7cdb8a799ad7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s17430a1b2c9e4f369e341c35b8fc1b72",
     "title": "日立 R-GXCC67W H レビュー比較まとめ",
     "name": "日立 R-GXCC67W H レビュー比較まとめ.md",
@@ -22936,10 +22936,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T13:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T12:25:04.986000+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "823ab5a7-77d5-4195-a0d2-d2764001fa95",
