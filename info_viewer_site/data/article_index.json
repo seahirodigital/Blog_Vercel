@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-21T11:54:52.363750+00:00",
+  "generatedAt": "2026-12-21T17:01:42.736012+00:00",
   "articleList": [
+    {
+      "id": "4cb7ed3545c8131ad7",
+      "url": "/articles/4cb7ed3545c8131ad7/",
+      "title": "LIVE  マーケットアップデート 日経平均3連騰. 海外投資家が動いてる？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=A--qbP9gX3M",
+      "thumbnail": "https://i.ytimg.com/vi/A--qbP9gX3M/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T17:00:02.279492",
+      "recordedLabel": "2026.12.21 17:00",
+      "timeLabel": "2026.12.21 17:00",
+      "persons": [],
+      "lastModified": "2026-12-21T17:00:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9281292f970d4018a909e368ebf9ba08"
+    },
     {
       "id": "ba92f3de0e64d8f847",
       "url": "/articles/ba92f3de0e64d8f847/",
@@ -13854,6 +13873,25 @@
     }
   ],
   "articles": {
+    "4cb7ed3545c8131ad7": {
+      "id": "4cb7ed3545c8131ad7",
+      "url": "/articles/4cb7ed3545c8131ad7/",
+      "title": "LIVE  マーケットアップデート 日経平均3連騰. 海外投資家が動いてる？",
+      "channelName": "YTの投資銀行",
+      "channelKey": "YTの投資銀行",
+      "channelTab": "YTの投",
+      "youtubeUrl": "https://www.youtube.com/watch?v=A--qbP9gX3M",
+      "thumbnail": "https://i.ytimg.com/vi/A--qbP9gX3M/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-21T17:00:02.279492",
+      "recordedLabel": "2026.12.21 17:00",
+      "timeLabel": "2026.12.21 17:00",
+      "persons": [],
+      "lastModified": "2026-12-21T17:00:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9281292f970d4018a909e368ebf9ba08"
+    },
     "ba92f3de0e64d8f847": {
       "id": "ba92f3de0e64d8f847",
       "url": "/articles/ba92f3de0e64d8f847/",
@@ -27708,6 +27746,11 @@
   },
   "channels": [
     {
+      "name": "YTの投資銀行",
+      "tab": "YTの投",
+      "latestAt": "2026-12-21T17:00:02.279492"
+    },
+    {
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-21T11:53:52.353307"
@@ -27726,11 +27769,6 @@
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
       "latestAt": "2026-12-21T07:00:04.509900"
-    },
-    {
-      "name": "YTの投資銀行",
-      "tab": "YTの投",
-      "latestAt": "2026-12-20T00:53:41.952663"
     },
     {
       "name": "マーケットマスターズ",
