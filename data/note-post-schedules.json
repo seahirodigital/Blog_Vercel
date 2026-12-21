@@ -22889,7 +22889,7 @@
   },
   {
     "id": "f8164b84-069e-4f72-a8db-a0dcfc269451",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s000981a9e9be4886866f48a5850156b6",
     "title": "Hisense HWF-KB90SS-W 洗濯乾燥機 レビュー比較まとめ",
     "name": "Hisense HWF-KB90SS-W 洗濯乾燥機 レビュー比較まとめ.md",
@@ -22898,10 +22898,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T11:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T10:25:33.032958+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "759d9002-ea6f-4ff5-b00e-11d617353fc6",
