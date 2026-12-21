@@ -23022,7 +23022,7 @@
   },
   {
     "id": "10c57c34-082c-4fa4-9eaf-21a46dbcd8e3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa968e34ea391426eb77a3dfbbeaa428b",
     "title": "HiKOKI(ハイコーキ) 18V充電式 UL18DE(LMG) + マルチボルト蓄電池 BSL36B18X 冷温庫 レ",
     "name": "HiKOKI(ハイコーキ) 18V充電式 UL18DE(LMG) + マルチボルト蓄電池 BSL36B18X 冷温庫 レ.md",
@@ -23031,10 +23031,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T23:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T22:25:08.404884+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5030c80e-ba0a-4345-8a38-8bd2c6f3b917",
