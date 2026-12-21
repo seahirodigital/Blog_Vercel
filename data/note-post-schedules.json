@@ -22965,7 +22965,7 @@
   },
   {
     "id": "90a4af02-e645-4bfb-aee5-a38a96f72928",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc52df9d1374b4e539cdb83e2fa2aae4c",
     "title": "BLUETTI AORA100 V2 130Wソーラーパネル セット レビュー比較まとめ",
     "name": "BLUETTI AORA100 V2 130Wソーラーパネル セット レビュー比較まとめ.md",
@@ -22974,10 +22974,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-21T15:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-21T16:59:37.729641+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6dba2f44-56c8-419d-ac6d-5846ca864a33",
