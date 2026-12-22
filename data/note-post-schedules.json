@@ -23174,7 +23174,7 @@
   },
   {
     "id": "48a3fe6b-8415-4865-9103-68db72cb1ca1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se9fc4bb3016c46008d2adac1eee93901",
     "title": "JUKI SL-100 職業用ミシン レビュー比較まとめ",
     "name": "JUKI SL-100 職業用ミシン レビュー比較まとめ.md",
@@ -23183,10 +23183,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-22T09:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-22T08:25:26.002452+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2cf23148-8705-47bc-aded-c38018f7ec04",
