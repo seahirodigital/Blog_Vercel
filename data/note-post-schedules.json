@@ -23155,7 +23155,7 @@
   },
   {
     "id": "865f5a6f-fcd5-4975-b0b4-de0e4daf6d7f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8343a26d511243b3a9ef25e417fabc79",
     "title": "Jackery ポータブル電源 3000 Pro レビュー比較まとめ",
     "name": "Jackery ポータブル電源 3000 Pro レビュー比較まとめ.md",
@@ -23164,10 +23164,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-22T08:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-22T07:25:07.817309+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "48a3fe6b-8415-4865-9103-68db72cb1ca1",
