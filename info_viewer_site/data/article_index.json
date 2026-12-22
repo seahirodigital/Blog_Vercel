@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-21T22:55:22.499962+00:00",
+  "generatedAt": "2026-12-22T00:25:11.110269+00:00",
   "articleList": [
+    {
+      "id": "f8ebd70bf1958a704e",
+      "url": "/articles/f8ebd70bf1958a704e/",
+      "title": "【​『2027年お年玉銘柄』「守り」  キャッシュリッチ割安株でインカムゲイン確保「攻め」 AIロボット関連市場の本格的拡大】鈴木一之×鎌田伸一（12月22日公開）1/30名古屋セミナー",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=v63Xdws2TXI",
+      "thumbnail": "https://i.ytimg.com/vi/v63Xdws2TXI/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-22T00:23:53.906433",
+      "recordedLabel": "2026.12.22 00:23",
+      "timeLabel": "2026.12.22 00:23",
+      "persons": [],
+      "lastModified": "2026-12-22T00:23:58Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8719018d53824c86a175e4a0e894597a"
+    },
     {
       "id": "0845cd0628fb6f6186",
       "url": "/articles/0845cd0628fb6f6186/",
@@ -13892,6 +13911,25 @@
     }
   ],
   "articles": {
+    "f8ebd70bf1958a704e": {
+      "id": "f8ebd70bf1958a704e",
+      "url": "/articles/f8ebd70bf1958a704e/",
+      "title": "【​『2027年お年玉銘柄』「守り」  キャッシュリッチ割安株でインカムゲイン確保「攻め」 AIロボット関連市場の本格的拡大】鈴木一之×鎌田伸一（12月22日公開）1/30名古屋セミナー",
+      "channelName": "ゆたかTV",
+      "channelKey": "ゆたかTV",
+      "channelTab": "ゆたかT",
+      "youtubeUrl": "https://www.youtube.com/watch?v=v63Xdws2TXI",
+      "thumbnail": "https://i.ytimg.com/vi/v63Xdws2TXI/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-22T00:23:53.906433",
+      "recordedLabel": "2026.12.22 00:23",
+      "timeLabel": "2026.12.22 00:23",
+      "persons": [],
+      "lastModified": "2026-12-22T00:23:58Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8719018d53824c86a175e4a0e894597a"
+    },
     "0845cd0628fb6f6186": {
       "id": "0845cd0628fb6f6186",
       "url": "/articles/0845cd0628fb6f6186/",
@@ -27784,6 +27822,11 @@
   },
   "channels": [
     {
+      "name": "ゆたかTV",
+      "tab": "ゆたかT",
+      "latestAt": "2026-12-22T00:23:53.906433"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-21T22:54:06.883257"
@@ -27792,11 +27835,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-21T17:00:02.279492"
-    },
-    {
-      "name": "ゆたかTV",
-      "tab": "ゆたかT",
-      "latestAt": "2026-12-21T11:53:52.353307"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
