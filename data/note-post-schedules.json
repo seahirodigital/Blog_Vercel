@@ -23288,7 +23288,7 @@
   },
   {
     "id": "44c7de90-85d4-4434-9703-05c39043a08c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8f4bbff237924c7ab7af4a9540c0697d",
     "title": "日立 BD-SV120ML W ドラム式洗濯乾燥機 レビュー比較まとめ",
     "name": "日立 BD-SV120ML W ドラム式洗濯乾燥機 レビュー比較まとめ.md",
@@ -23297,10 +23297,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-22T15:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-22T15:03:50.832891+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4e739ef5-dee0-402b-a670-dd62e6df588c",
