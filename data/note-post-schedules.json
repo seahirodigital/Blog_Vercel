@@ -23136,7 +23136,7 @@
   },
   {
     "id": "88c418c1-7af3-401b-b318-03c7d090293b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s85418f365c2f4777862a0696278dbb0d",
     "title": "コンフィー COMFEE' 全自動 ドラム式 洗濯 乾燥 洗濯乾燥機 レビュー比較まとめ",
     "name": "コンフィー COMFEE' 全自動 ドラム式 洗濯 乾燥 洗濯乾燥機 レビュー比較まとめ.md",
@@ -23145,10 +23145,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-22T07:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-22T06:25:09.961884+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "865f5a6f-fcd5-4975-b0b4-de0e4daf6d7f",
