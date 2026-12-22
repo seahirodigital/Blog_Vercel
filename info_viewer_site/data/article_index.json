@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-22T00:25:11.110269+00:00",
+  "generatedAt": "2026-12-22T09:55:09.284374+00:00",
   "articleList": [
+    {
+      "id": "829e3b60fdb13f9b63",
+      "url": "/articles/829e3b60fdb13f9b63/",
+      "title": "【12/22 夜の振り返りLIVE】日経平均−425円！4営業日ぶり反落もTOPIXはプラス引け！トヨタ・ホンダ大幅高！不動産・ゼネコン急伸！宇宙・サイバーセキュリティに資金流入継続！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ywlahF7uQOE",
+      "thumbnail": "https://i.ytimg.com/vi/ywlahF7uQOE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-22T09:54:02.997546",
+      "recordedLabel": "2026.12.22 09:54",
+      "timeLabel": "2026.12.22 09:54",
+      "persons": [],
+      "lastModified": "2026-12-22T09:54:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s6e70f364d1854b65ac73fb26d2fe871b"
+    },
     {
       "id": "f8ebd70bf1958a704e",
       "url": "/articles/f8ebd70bf1958a704e/",
@@ -13911,6 +13930,25 @@
     }
   ],
   "articles": {
+    "829e3b60fdb13f9b63": {
+      "id": "829e3b60fdb13f9b63",
+      "url": "/articles/829e3b60fdb13f9b63/",
+      "title": "【12/22 夜の振り返りLIVE】日経平均−425円！4営業日ぶり反落もTOPIXはプラス引け！トヨタ・ホンダ大幅高！不動産・ゼネコン急伸！宇宙・サイバーセキュリティに資金流入継続！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ywlahF7uQOE",
+      "thumbnail": "https://i.ytimg.com/vi/ywlahF7uQOE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-22T09:54:02.997546",
+      "recordedLabel": "2026.12.22 09:54",
+      "timeLabel": "2026.12.22 09:54",
+      "persons": [],
+      "lastModified": "2026-12-22T09:54:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s6e70f364d1854b65ac73fb26d2fe871b"
+    },
     "f8ebd70bf1958a704e": {
       "id": "f8ebd70bf1958a704e",
       "url": "/articles/f8ebd70bf1958a704e/",
@@ -27822,14 +27860,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-22T09:54:02.997546"
+    },
+    {
       "name": "ゆたかTV",
       "tab": "ゆたかT",
       "latestAt": "2026-12-22T00:23:53.906433"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-21T22:54:06.883257"
     },
     {
       "name": "YTの投資銀行",
