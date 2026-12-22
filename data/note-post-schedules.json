@@ -23269,7 +23269,7 @@
   },
   {
     "id": "e5d74c9b-f670-46a5-a7c0-ecfca701ed59",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s404a253aed3140fe84634b43996ca52a",
     "title": "PETKIT 自動トイレMAX P9903 レビュー比較まとめ",
     "name": "PETKIT 自動トイレMAX P9903 レビュー比較まとめ.md",
@@ -23278,10 +23278,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-22T14:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-22T13:25:40.884435+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "44c7de90-85d4-4434-9703-05c39043a08c",
