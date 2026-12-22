@@ -23079,7 +23079,7 @@
   },
   {
     "id": "94c9180a-9c35-4173-8f64-69685eae822c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s12e6b99205c1428d92c9beef1f748061",
     "title": "EENOUR DK3000iSDF 発電機 レビュー比較まとめ",
     "name": "EENOUR DK3000iSDF 発電機 レビュー比較まとめ.md",
@@ -23088,10 +23088,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-22T04:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-22T03:25:27.537455+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "51a08b86-c034-4df1-9372-ee3764db0b61",
