@@ -23098,7 +23098,7 @@
   },
   {
     "id": "51a08b86-c034-4df1-9372-ee3764db0b61",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se521117115654b39bc4ea5ffbbc3435a",
     "title": "BLUETTI AORA300 ポータブル電源 レビュー比較まとめ",
     "name": "BLUETTI AORA300 ポータブル電源 レビュー比較まとめ.md",
@@ -23107,10 +23107,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-22T05:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-22T04:25:22.634614+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4d060b92-44f1-4789-92e7-ebd27f8c04ca",
