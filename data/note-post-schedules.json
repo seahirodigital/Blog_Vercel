@@ -23554,7 +23554,7 @@
   },
   {
     "id": "62b8ebf8-4d23-4a23-8120-75b8cfa5efa5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc083ec01ddd94bc88dab6283a2ff8748",
     "title": "EENOUR GS2200iD-B 発電機 レビュー比較まとめ",
     "name": "EENOUR GS2200iD-B 発電機 レビュー比較まとめ.md",
@@ -23563,10 +23563,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T12:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T11:25:22.710238+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c6d31041-1c79-4ef5-aba9-cf54dfb55ad4",
