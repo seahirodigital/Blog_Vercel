@@ -23478,7 +23478,7 @@
   },
   {
     "id": "e4342f92-e461-47bd-9be0-dad21442c2e8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scc90bcc97b1e4048943fb68fa49fbdbc",
     "title": "EENOUR H4000iE 発電機 レビュー比較まとめ",
     "name": "EENOUR H4000iE 発電機 レビュー比較まとめ.md",
@@ -23487,10 +23487,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T08:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T07:53:59.475742+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3f2d4984-feca-4628-9514-c3b411248854",
