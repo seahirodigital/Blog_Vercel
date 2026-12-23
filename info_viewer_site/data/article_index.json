@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-23T11:24:45.360353+00:00",
+  "generatedAt": "2026-12-23T22:55:45.610439+00:00",
   "articleList": [
+    {
+      "id": "61e09ea406e1d0e9bf",
+      "url": "/articles/61e09ea406e1d0e9bf/",
+      "title": "【12/24(木)朝会LIVE】やはり心配無し！閑散に売り無し！日経平均先物＋500円超！米国株全面高・SOX指数大幅反発！クリスマスラリーへ🎄AI半導体・サイバーセキュリティ・フィジカルAIに注目！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AVlCTlImWM4",
+      "thumbnail": "https://i.ytimg.com/vi/AVlCTlImWM4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T22:54:35.147366",
+      "recordedLabel": "2026.12.23 22:54",
+      "timeLabel": "2026.12.23 22:54",
+      "persons": [],
+      "lastModified": "2026-12-23T22:54:39Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sb476e8dc475c4d159cfece590740c786"
+    },
     {
       "id": "74911a06b6f13fba5f",
       "url": "/articles/74911a06b6f13fba5f/",
@@ -14028,6 +14047,25 @@
     }
   ],
   "articles": {
+    "61e09ea406e1d0e9bf": {
+      "id": "61e09ea406e1d0e9bf",
+      "url": "/articles/61e09ea406e1d0e9bf/",
+      "title": "【12/24(木)朝会LIVE】やはり心配無し！閑散に売り無し！日経平均先物＋500円超！米国株全面高・SOX指数大幅反発！クリスマスラリーへ🎄AI半導体・サイバーセキュリティ・フィジカルAIに注目！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=AVlCTlImWM4",
+      "thumbnail": "https://i.ytimg.com/vi/AVlCTlImWM4/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T22:54:35.147366",
+      "recordedLabel": "2026.12.23 22:54",
+      "timeLabel": "2026.12.23 22:54",
+      "persons": [],
+      "lastModified": "2026-12-23T22:54:39Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sb476e8dc475c4d159cfece590740c786"
+    },
     "74911a06b6f13fba5f": {
       "id": "74911a06b6f13fba5f",
       "url": "/articles/74911a06b6f13fba5f/",
@@ -28056,14 +28094,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-23T22:54:35.147366"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-23T11:23:45.589837"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-23T10:55:55.911802"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
