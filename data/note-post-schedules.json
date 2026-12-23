@@ -23421,7 +23421,7 @@
   },
   {
     "id": "50035ada-a66a-4e18-99cb-fe4729ba2021",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3f008b4b41c0481992b3f428675dbbb1",
     "title": "EHOMEWEI XQ-160PW レビュー比較まとめ",
     "name": "EHOMEWEI XQ-160PW レビュー比較まとめ.md",
@@ -23430,10 +23430,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T05:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T04:25:26.924611+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "46566a04-40ab-45cc-9a83-f938d786151d",
