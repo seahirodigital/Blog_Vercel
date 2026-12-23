@@ -23611,7 +23611,7 @@
   },
   {
     "id": "dd40aa7e-c699-4c73-b7e6-e4a4187300ae",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc12c9ec4d511492282d90a14c32ae25c",
     "title": "Jackery 3000 New V2 レビュー比較まとめ",
     "name": "Jackery 3000 New V2 レビュー比較まとめ.md",
@@ -23620,10 +23620,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T15:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T15:02:10.877487+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b478dbea-26ac-43d1-ac92-eae74ec7c3c2",
