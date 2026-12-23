@@ -1,6 +1,47 @@
 {
-  "generatedAt": "2026-12-22T22:53:32.292673+00:00",
+  "generatedAt": "2026-12-23T08:26:07.424124+00:00",
   "articleList": [
+    {
+      "id": "0dfba62614b6b09d34",
+      "url": "/articles/0dfba62614b6b09d34/",
+      "title": "【ザキオカ☆オプションゼミ＃46】2026年振り返り＆金融流行語大賞2026結果発表！（岡崎良介×大橋ひろこ）",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6HVoxDN9CxA",
+      "thumbnail": "https://i.ytimg.com/vi/6HVoxDN9CxA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T08:24:54.432154",
+      "recordedLabel": "2026.12.23 08:24",
+      "timeLabel": "2026.12.23 08:24",
+      "persons": [
+        "岡崎良介",
+        "大橋ひろこ"
+      ],
+      "lastModified": "2026-12-23T08:24:58Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s863c3dfa8e4045a6bd24969098ed58b9"
+    },
+    {
+      "id": "6ec0fdfe987a9c0017",
+      "url": "/articles/6ec0fdfe987a9c0017/",
+      "title": "【コモディティアナリスト小菅努が選ぶ！】2026年ゴールド10大ニュース！（マーケットエッジ代表 小菅努さん） [ウィークリーゴールド]",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LRcswB7Tu2s",
+      "thumbnail": "https://i.ytimg.com/vi/LRcswB7Tu2s/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T08:24:08.030865",
+      "recordedLabel": "2026.12.23 08:24",
+      "timeLabel": "2026.12.23 08:24",
+      "persons": [],
+      "lastModified": "2026-12-23T08:24:11Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sbf26801ecdd34e20ac21983b09ced444"
+    },
     {
       "id": "1b9a4bc55366592d97",
       "url": "/articles/1b9a4bc55366592d97/",
@@ -13949,6 +13990,47 @@
     }
   ],
   "articles": {
+    "0dfba62614b6b09d34": {
+      "id": "0dfba62614b6b09d34",
+      "url": "/articles/0dfba62614b6b09d34/",
+      "title": "【ザキオカ☆オプションゼミ＃46】2026年振り返り＆金融流行語大賞2026結果発表！（岡崎良介×大橋ひろこ）",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6HVoxDN9CxA",
+      "thumbnail": "https://i.ytimg.com/vi/6HVoxDN9CxA/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T08:24:54.432154",
+      "recordedLabel": "2026.12.23 08:24",
+      "timeLabel": "2026.12.23 08:24",
+      "persons": [
+        "岡崎良介",
+        "大橋ひろこ"
+      ],
+      "lastModified": "2026-12-23T08:24:58Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s863c3dfa8e4045a6bd24969098ed58b9"
+    },
+    "6ec0fdfe987a9c0017": {
+      "id": "6ec0fdfe987a9c0017",
+      "url": "/articles/6ec0fdfe987a9c0017/",
+      "title": "【コモディティアナリスト小菅努が選ぶ！】2026年ゴールド10大ニュース！（マーケットエッジ代表 小菅努さん） [ウィークリーゴールド]",
+      "channelName": "なるほど投資ゼミ（大橋ひろこ",
+      "channelKey": "なるほど投資ゼミ（大橋ひろこ",
+      "channelTab": "なるほど",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LRcswB7Tu2s",
+      "thumbnail": "https://i.ytimg.com/vi/LRcswB7Tu2s/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T08:24:08.030865",
+      "recordedLabel": "2026.12.23 08:24",
+      "timeLabel": "2026.12.23 08:24",
+      "persons": [],
+      "lastModified": "2026-12-23T08:24:11Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sbf26801ecdd34e20ac21983b09ced444"
+    },
     "1b9a4bc55366592d97": {
       "id": "1b9a4bc55366592d97",
       "url": "/articles/1b9a4bc55366592d97/",
@@ -27898,6 +27980,11 @@
   },
   "channels": [
     {
+      "name": "なるほど投資ゼミ（大橋ひろこ",
+      "tab": "なるほど",
+      "latestAt": "2026-12-23T08:24:54.432154"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-22T22:52:18.205173"
@@ -27916,11 +28003,6 @@
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-21T11:23:50.736528"
-    },
-    {
-      "name": "なるほど投資ゼミ（大橋ひろこ",
-      "tab": "なるほど",
-      "latestAt": "2026-12-21T07:00:04.509900"
     },
     {
       "name": "マーケットマスターズ",
