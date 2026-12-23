@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-23T10:56:53.056463+00:00",
+  "generatedAt": "2026-12-23T11:24:45.360353+00:00",
   "articleList": [
+    {
+      "id": "74911a06b6f13fba5f",
+      "url": "/articles/74911a06b6f13fba5f/",
+      "title": "中長期戦略なら、2027年は〇〇を見てください",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tWnHexWQWxo",
+      "thumbnail": "https://i.ytimg.com/vi/tWnHexWQWxo/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T11:23:45.589837",
+      "recordedLabel": "2026.12.23 11:23",
+      "timeLabel": "2026.12.23 11:23",
+      "persons": [],
+      "lastModified": "2026-12-23T11:23:49Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sa8106360c67243fe9d4238e7644e7f3a"
+    },
     {
       "id": "0db11ac8e6bd55ef44",
       "url": "/articles/0db11ac8e6bd55ef44/",
@@ -14009,6 +14028,25 @@
     }
   ],
   "articles": {
+    "74911a06b6f13fba5f": {
+      "id": "74911a06b6f13fba5f",
+      "url": "/articles/74911a06b6f13fba5f/",
+      "title": "中長期戦略なら、2027年は〇〇を見てください",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tWnHexWQWxo",
+      "thumbnail": "https://i.ytimg.com/vi/tWnHexWQWxo/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T11:23:45.589837",
+      "recordedLabel": "2026.12.23 11:23",
+      "timeLabel": "2026.12.23 11:23",
+      "persons": [],
+      "lastModified": "2026-12-23T11:23:49Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sa8106360c67243fe9d4238e7644e7f3a"
+    },
     "0db11ac8e6bd55ef44": {
       "id": "0db11ac8e6bd55ef44",
       "url": "/articles/0db11ac8e6bd55ef44/",
@@ -28018,6 +28056,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-23T11:23:45.589837"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-23T10:55:55.911802"
@@ -28036,11 +28079,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-21T17:00:02.279492"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-21T11:23:50.736528"
     },
     {
       "name": "マーケットマスターズ",
