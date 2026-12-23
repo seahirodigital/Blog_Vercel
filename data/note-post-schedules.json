@@ -23383,7 +23383,7 @@
   },
   {
     "id": "84d490af-4924-430f-a7cf-09e35d93ac44",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd094633593e34d65be0e7f82f09c22bf",
     "title": "Dell S3225QC 有機EL モニター レビュー比較まとめ",
     "name": "Dell S3225QC 有機EL モニター レビュー比較まとめ.md",
@@ -23392,10 +23392,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T03:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T02:25:01.263228+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9510d92e-bbf5-46bb-a848-2b63103f939a",
