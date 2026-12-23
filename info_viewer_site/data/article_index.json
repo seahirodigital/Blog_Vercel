@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-23T08:26:07.424124+00:00",
+  "generatedAt": "2026-12-23T10:56:53.056463+00:00",
   "articleList": [
+    {
+      "id": "0db11ac8e6bd55ef44",
+      "url": "/articles/0db11ac8e6bd55ef44/",
+      "title": "【日経平均−816円も心配なし！】売買代金6兆2,437億円「閑散に売り無し」クリスマスラリーへの期待は継続！ソフトバンクG・キオクシアを徹底解説【12月23日 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=c8O_73pDhHE",
+      "thumbnail": "https://i.ytimg.com/vi/c8O_73pDhHE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T10:55:55.911802",
+      "recordedLabel": "2026.12.23 10:55",
+      "timeLabel": "2026.12.23 10:55",
+      "persons": [],
+      "lastModified": "2026-12-23T10:55:59Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sfb180c66d2cd4a658ef57311af714917"
+    },
     {
       "id": "0dfba62614b6b09d34",
       "url": "/articles/0dfba62614b6b09d34/",
@@ -13990,6 +14009,25 @@
     }
   ],
   "articles": {
+    "0db11ac8e6bd55ef44": {
+      "id": "0db11ac8e6bd55ef44",
+      "url": "/articles/0db11ac8e6bd55ef44/",
+      "title": "【日経平均−816円も心配なし！】売買代金6兆2,437億円「閑散に売り無し」クリスマスラリーへの期待は継続！ソフトバンクG・キオクシアを徹底解説【12月23日 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=c8O_73pDhHE",
+      "thumbnail": "https://i.ytimg.com/vi/c8O_73pDhHE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-23T10:55:55.911802",
+      "recordedLabel": "2026.12.23 10:55",
+      "timeLabel": "2026.12.23 10:55",
+      "persons": [],
+      "lastModified": "2026-12-23T10:55:59Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sfb180c66d2cd4a658ef57311af714917"
+    },
     "0dfba62614b6b09d34": {
       "id": "0dfba62614b6b09d34",
       "url": "/articles/0dfba62614b6b09d34/",
@@ -27980,14 +28018,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-23T10:55:55.911802"
+    },
+    {
       "name": "なるほど投資ゼミ（大橋ひろこ",
       "tab": "なるほど",
       "latestAt": "2026-12-23T08:24:54.432154"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-22T22:52:18.205173"
     },
     {
       "name": "ゆたかTV",
