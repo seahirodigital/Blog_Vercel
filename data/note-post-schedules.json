@@ -23668,7 +23668,7 @@
   },
   {
     "id": "1fddea91-9553-487e-b571-0e16d1691367",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa3a1d2c9872d48e3a941a1c1a3f41380",
     "title": "Hisense HR-KC45L-W レビュー比較まとめ",
     "name": "Hisense HR-KC45L-W レビュー比較まとめ.md",
@@ -23677,10 +23677,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T23:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T22:25:34.677564+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "edf70fba-b1b3-4bc9-815e-3ce4987c5a57",
