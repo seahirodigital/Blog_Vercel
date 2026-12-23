@@ -23630,7 +23630,7 @@
   },
   {
     "id": "b478dbea-26ac-43d1-ac92-eae74ec7c3c2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9710e7efc9f742148d6171cc21d34442",
     "title": "Dabbsson 2000L レビュー比較まとめ",
     "name": "Dabbsson 2000L レビュー比較まとめ.md",
@@ -23639,10 +23639,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T16:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T15:25:41.971802+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4f4138cf-d9ed-4f52-ab88-cc2a213f2b6f",
