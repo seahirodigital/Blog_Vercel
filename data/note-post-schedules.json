@@ -23440,7 +23440,7 @@
   },
   {
     "id": "46566a04-40ab-45cc-9a83-f938d786151d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7480fffb9c3f4500873acb4b72c27465",
     "title": "アイリスオーヤマ IRSN-37A-W レビュー比較まとめ",
     "name": "アイリスオーヤマ IRSN-37A-W レビュー比較まとめ.md",
@@ -23449,10 +23449,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T06:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T05:25:11.481477+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b233db87-8272-4bb0-8624-533217851831",
