@@ -23535,7 +23535,7 @@
   },
   {
     "id": "ab065ef1-18c4-4c81-85a9-21846696a887",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s45c26d6746ed4579a197acb30810a574",
     "title": "SKK 麻雀 レビュー比較まとめ",
     "name": "SKK 麻雀 レビュー比較まとめ.md",
@@ -23544,10 +23544,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T11:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T10:25:06.916459+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "62b8ebf8-4d23-4a23-8120-75b8cfa5efa5",
