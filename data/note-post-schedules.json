@@ -23459,7 +23459,7 @@
   },
   {
     "id": "b233db87-8272-4bb0-8624-533217851831",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s97433903bb634596b124877ae93294fb",
     "title": "Jackery 2000 New V2 ポータブル電源 200W ソーラーパネル 1枚 2点セット レビュー比較まとめ",
     "name": "Jackery 2000 New V2 ポータブル電源 200W ソーラーパネル 1枚 2点セット レビュー比較まとめ.md",
@@ -23468,10 +23468,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T07:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T06:25:37.413305+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e4342f92-e461-47bd-9be0-dad21442c2e8",
