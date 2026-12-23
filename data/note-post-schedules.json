@@ -23573,7 +23573,7 @@
   },
   {
     "id": "c6d31041-1c79-4ef5-aba9-cf54dfb55ad4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!seea87ec418d840ca969080ef65fd0491",
     "title": "ACEMAGIC Retro X3ミニpc AMD Ryzen 7 H255 レビュー比較まとめ",
     "name": "ACEMAGIC Retro X3ミニpc AMD Ryzen 7 H255 レビュー比較まとめ.md",
@@ -23582,10 +23582,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-23T13:00:00.000Z",
     "createdAt": "2026-12-18T03:33:33.287Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-23T12:25:06.565697+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3b7f8dcf-7020-46af-9be6-c46769b84824",
