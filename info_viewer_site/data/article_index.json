@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-24T09:55:19.141556+00:00",
+  "generatedAt": "2026-12-24T10:25:01.358191+00:00",
   "articleList": [
+    {
+      "id": "c7e942ec1b07d2f229",
+      "url": "/articles/c7e942ec1b07d2f229/",
+      "title": "【機関の手口】ニュースもないのに株価が急に動く理由。機関投資家の売買の裏側を全部話します｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=feWS45sgoLE",
+      "thumbnail": "https://i.ytimg.com/vi/feWS45sgoLE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T10:24:05.761323",
+      "recordedLabel": "2026.12.24 10:24",
+      "timeLabel": "2026.12.24 10:24",
+      "persons": [],
+      "lastModified": "2026-12-24T10:24:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s4e147790bcd642ab88140c2820963eda"
+    },
     {
       "id": "59a6fed9da310181ce",
       "url": "/articles/59a6fed9da310181ce/",
@@ -14068,6 +14087,25 @@
     }
   ],
   "articles": {
+    "c7e942ec1b07d2f229": {
+      "id": "c7e942ec1b07d2f229",
+      "url": "/articles/c7e942ec1b07d2f229/",
+      "title": "【機関の手口】ニュースもないのに株価が急に動く理由。機関投資家の売買の裏側を全部話します｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=feWS45sgoLE",
+      "thumbnail": "https://i.ytimg.com/vi/feWS45sgoLE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T10:24:05.761323",
+      "recordedLabel": "2026.12.24 10:24",
+      "timeLabel": "2026.12.24 10:24",
+      "persons": [],
+      "lastModified": "2026-12-24T10:24:09Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s4e147790bcd642ab88140c2820963eda"
+    },
     "59a6fed9da310181ce": {
       "id": "59a6fed9da310181ce",
       "url": "/articles/59a6fed9da310181ce/",
@@ -28136,6 +28174,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-24T10:24:05.761323"
+    },
+    {
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-24T09:54:21.590256"
@@ -28144,11 +28187,6 @@
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-23T22:54:35.147366"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-23T11:23:45.589837"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
