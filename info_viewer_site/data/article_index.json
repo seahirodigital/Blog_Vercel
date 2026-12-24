@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-24T11:07:45.009138+00:00",
+  "generatedAt": "2026-12-24T23:30:51.667507+00:00",
   "articleList": [
+    {
+      "id": "78fdd29f0338c22b2e",
+      "url": "/articles/78fdd29f0338c22b2e/",
+      "title": "【メリークリスマス🎄】日経平均先物＋100円！米主要3指数続伸も半導体株は軟調！フィジカルAI・サイバーセキュリティ・金融株に注目！年末ラリーは続くのか！？【12月25日 朝会LIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qG6KIElEBLE",
+      "thumbnail": "https://i.ytimg.com/vi/qG6KIElEBLE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T23:29:49.555721",
+      "recordedLabel": "2026.12.24 23:29",
+      "timeLabel": "2026.12.24 23:29",
+      "persons": [],
+      "lastModified": "2026-12-24T23:29:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sa657f0164513423ca8027afbd3eeb09e"
+    },
     {
       "id": "e6b8c3ec47eecb409a",
       "url": "/articles/e6b8c3ec47eecb409a/",
@@ -14106,6 +14125,25 @@
     }
   ],
   "articles": {
+    "78fdd29f0338c22b2e": {
+      "id": "78fdd29f0338c22b2e",
+      "url": "/articles/78fdd29f0338c22b2e/",
+      "title": "【メリークリスマス🎄】日経平均先物＋100円！米主要3指数続伸も半導体株は軟調！フィジカルAI・サイバーセキュリティ・金融株に注目！年末ラリーは続くのか！？【12月25日 朝会LIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=qG6KIElEBLE",
+      "thumbnail": "https://i.ytimg.com/vi/qG6KIElEBLE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T23:29:49.555721",
+      "recordedLabel": "2026.12.24 23:29",
+      "timeLabel": "2026.12.24 23:29",
+      "persons": [],
+      "lastModified": "2026-12-24T23:29:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sa657f0164513423ca8027afbd3eeb09e"
+    },
     "e6b8c3ec47eecb409a": {
       "id": "e6b8c3ec47eecb409a",
       "url": "/articles/e6b8c3ec47eecb409a/",
@@ -28214,7 +28252,7 @@
     {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
-      "latestAt": "2026-12-24T11:06:40.758468"
+      "latestAt": "2026-12-24T23:29:49.555721"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
