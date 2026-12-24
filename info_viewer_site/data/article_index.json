@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-24T10:25:01.358191+00:00",
+  "generatedAt": "2026-12-24T11:07:45.009138+00:00",
   "articleList": [
+    {
+      "id": "e6b8c3ec47eecb409a",
+      "url": "/articles/e6b8c3ec47eecb409a/",
+      "title": "【日経平均＋418円】クリスマスイブから年末ラリー開始！？フィジカルAI・サイバーセキュリティ・レアアース関連株が大幅上昇！明日の日本株はどうなる？【12月24日 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=d0z8BpigE78",
+      "thumbnail": "https://i.ytimg.com/vi/d0z8BpigE78/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T11:06:40.758468",
+      "recordedLabel": "2026.12.24 11:06",
+      "timeLabel": "2026.12.24 11:06",
+      "persons": [],
+      "lastModified": "2026-12-24T11:06:43Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s6b300759f31544718c7512731405991f"
+    },
     {
       "id": "c7e942ec1b07d2f229",
       "url": "/articles/c7e942ec1b07d2f229/",
@@ -14087,6 +14106,25 @@
     }
   ],
   "articles": {
+    "e6b8c3ec47eecb409a": {
+      "id": "e6b8c3ec47eecb409a",
+      "url": "/articles/e6b8c3ec47eecb409a/",
+      "title": "【日経平均＋418円】クリスマスイブから年末ラリー開始！？フィジカルAI・サイバーセキュリティ・レアアース関連株が大幅上昇！明日の日本株はどうなる？【12月24日 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=d0z8BpigE78",
+      "thumbnail": "https://i.ytimg.com/vi/d0z8BpigE78/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T11:06:40.758468",
+      "recordedLabel": "2026.12.24 11:06",
+      "timeLabel": "2026.12.24 11:06",
+      "persons": [],
+      "lastModified": "2026-12-24T11:06:43Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s6b300759f31544718c7512731405991f"
+    },
     "c7e942ec1b07d2f229": {
       "id": "c7e942ec1b07d2f229",
       "url": "/articles/c7e942ec1b07d2f229/",
@@ -28174,6 +28212,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-24T11:06:40.758468"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-24T10:24:05.761323"
@@ -28182,11 +28225,6 @@
       "name": "トウシル（楽天証券）",
       "tab": "トウシル",
       "latestAt": "2026-12-24T09:54:21.590256"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-23T22:54:35.147366"
     },
     {
       "name": "なるほど投資ゼミ（大橋ひろこ",
