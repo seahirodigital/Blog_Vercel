@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-23T22:55:45.610439+00:00",
+  "generatedAt": "2026-12-24T09:55:19.141556+00:00",
   "articleList": [
+    {
+      "id": "59a6fed9da310181ce",
+      "url": "/articles/59a6fed9da310181ce/",
+      "title": "田中泰輔のマネーは語る：【米国株】2027年 AI相場復調への視座。「持つ恐怖」vs.「持たざる恐怖」（田中 泰輔）【楽天証券 トウシル】",
+      "channelName": "トウシル（楽天証券）",
+      "channelKey": "トウシル（楽天証券）",
+      "channelTab": "トウシル",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vR15zxdmQtc",
+      "thumbnail": "https://i.ytimg.com/vi/vR15zxdmQtc/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T09:54:21.590256",
+      "recordedLabel": "2026.12.24 09:54",
+      "timeLabel": "2026.12.24 09:54",
+      "persons": [
+        "田中泰輔"
+      ],
+      "lastModified": "2026-12-24T09:54:26Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s719fe76770994bf68d5424037c38288d"
+    },
     {
       "id": "61e09ea406e1d0e9bf",
       "url": "/articles/61e09ea406e1d0e9bf/",
@@ -14047,6 +14068,27 @@
     }
   ],
   "articles": {
+    "59a6fed9da310181ce": {
+      "id": "59a6fed9da310181ce",
+      "url": "/articles/59a6fed9da310181ce/",
+      "title": "田中泰輔のマネーは語る：【米国株】2027年 AI相場復調への視座。「持つ恐怖」vs.「持たざる恐怖」（田中 泰輔）【楽天証券 トウシル】",
+      "channelName": "トウシル（楽天証券）",
+      "channelKey": "トウシル（楽天証券）",
+      "channelTab": "トウシル",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vR15zxdmQtc",
+      "thumbnail": "https://i.ytimg.com/vi/vR15zxdmQtc/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-24T09:54:21.590256",
+      "recordedLabel": "2026.12.24 09:54",
+      "timeLabel": "2026.12.24 09:54",
+      "persons": [
+        "田中泰輔"
+      ],
+      "lastModified": "2026-12-24T09:54:26Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s719fe76770994bf68d5424037c38288d"
+    },
     "61e09ea406e1d0e9bf": {
       "id": "61e09ea406e1d0e9bf",
       "url": "/articles/61e09ea406e1d0e9bf/",
@@ -28094,6 +28136,11 @@
   },
   "channels": [
     {
+      "name": "トウシル（楽天証券）",
+      "tab": "トウシル",
+      "latestAt": "2026-12-24T09:54:21.590256"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-23T22:54:35.147366"
@@ -28122,11 +28169,6 @@
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-18T10:55:58.759618"
-    },
-    {
-      "name": "トウシル（楽天証券）",
-      "tab": "トウシル",
-      "latestAt": "2026-12-17T09:24:05.219748"
     },
     {
       "name": "イズミダイズム",
