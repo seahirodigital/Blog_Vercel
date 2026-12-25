@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-25T10:28:38.399892+00:00",
+  "generatedAt": "2026-12-25T10:53:00.707574+00:00",
   "articleList": [
+    {
+      "id": "e884d648dbe2db399c",
+      "url": "/articles/e884d648dbe2db399c/",
+      "title": "今、あの機関たちが動き出してます...",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Pfxmx3UDX_A",
+      "thumbnail": "https://i.ytimg.com/vi/Pfxmx3UDX_A/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T10:52:02.620865",
+      "recordedLabel": "2026.12.25 10:52",
+      "timeLabel": "2026.12.25 10:52",
+      "persons": [],
+      "lastModified": "2026-12-25T10:52:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8f10c176617047d9a7744fce6292d38b"
+    },
     {
       "id": "0c056f9a0b50670bcb",
       "url": "/articles/0c056f9a0b50670bcb/",
@@ -14165,6 +14184,25 @@
     }
   ],
   "articles": {
+    "e884d648dbe2db399c": {
+      "id": "e884d648dbe2db399c",
+      "url": "/articles/e884d648dbe2db399c/",
+      "title": "今、あの機関たちが動き出してます...",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Pfxmx3UDX_A",
+      "thumbnail": "https://i.ytimg.com/vi/Pfxmx3UDX_A/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T10:52:02.620865",
+      "recordedLabel": "2026.12.25 10:52",
+      "timeLabel": "2026.12.25 10:52",
+      "persons": [],
+      "lastModified": "2026-12-25T10:52:06Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8f10c176617047d9a7744fce6292d38b"
+    },
     "0c056f9a0b50670bcb": {
       "id": "0c056f9a0b50670bcb",
       "url": "/articles/0c056f9a0b50670bcb/",
@@ -28330,6 +28368,11 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-25T10:52:02.620865"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-25T10:26:32.322558"
@@ -28338,11 +28381,6 @@
       "name": "マーケットマスターズ",
       "tab": "マーケッ",
       "latestAt": "2026-12-25T10:24:46.896587"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-24T10:24:05.761323"
     },
     {
       "name": "トウシル（楽天証券）",
