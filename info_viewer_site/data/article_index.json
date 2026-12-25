@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-25T10:53:00.707574+00:00",
+  "generatedAt": "2026-12-25T22:54:09.649055+00:00",
   "articleList": [
+    {
+      "id": "c3f80f56e610e42e34",
+      "url": "/articles/c3f80f56e610e42e34/",
+      "title": "【土曜の朝会】半導体の次はフィジカルAIか？年末年始の株式相場を徹底予想！日経平均・S&P500・SOX指数の週間比較検証｜米経済指標・利上げ観測・サイバーセキュリティ・レアアース【12月26日】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3m7brcM1cJw",
+      "thumbnail": "https://i.ytimg.com/vi/3m7brcM1cJw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T22:53:00.581116",
+      "recordedLabel": "2026.12.25 22:53",
+      "timeLabel": "2026.12.25 22:53",
+      "persons": [],
+      "lastModified": "2026-12-25T22:53:10Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sc3cff5119e2947be830217eb975c197d"
+    },
     {
       "id": "e884d648dbe2db399c",
       "url": "/articles/e884d648dbe2db399c/",
@@ -14184,6 +14203,25 @@
     }
   ],
   "articles": {
+    "c3f80f56e610e42e34": {
+      "id": "c3f80f56e610e42e34",
+      "url": "/articles/c3f80f56e610e42e34/",
+      "title": "【土曜の朝会】半導体の次はフィジカルAIか？年末年始の株式相場を徹底予想！日経平均・S&P500・SOX指数の週間比較検証｜米経済指標・利上げ観測・サイバーセキュリティ・レアアース【12月26日】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=3m7brcM1cJw",
+      "thumbnail": "https://i.ytimg.com/vi/3m7brcM1cJw/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T22:53:00.581116",
+      "recordedLabel": "2026.12.25 22:53",
+      "timeLabel": "2026.12.25 22:53",
+      "persons": [],
+      "lastModified": "2026-12-25T22:53:10Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sc3cff5119e2947be830217eb975c197d"
+    },
     "e884d648dbe2db399c": {
       "id": "e884d648dbe2db399c",
       "url": "/articles/e884d648dbe2db399c/",
@@ -28368,14 +28406,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-25T22:53:00.581116"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-25T10:52:02.620865"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-25T10:26:32.322558"
     },
     {
       "name": "マーケットマスターズ",
