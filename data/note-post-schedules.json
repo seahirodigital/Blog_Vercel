@@ -23801,7 +23801,7 @@
   },
   {
     "id": "0b41ec92-6635-44c0-b938-5e9553ee2e69",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6e2ced35b2254dfe8d87461fccf25fe7",
     "title": "KEEPTIME デュアルモニター 15.6 上下2画面 1080P モバイルモニター レビュー比較まとめ",
     "name": "KEEPTIME デュアルモニター 15.6 上下2画面 1080P モバイルモニター レビュー比較まとめ.md",
@@ -23810,10 +23810,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T07:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T06:25:09.668390+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d99f287e-7b93-4952-9ceb-8cb7075e78b2",
