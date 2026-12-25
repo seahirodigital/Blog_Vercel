@@ -23744,7 +23744,7 @@
   },
   {
     "id": "6dd9f411-30b2-41d4-b1af-8a5e2bb56800",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4a19bbd05f0040008c1a12217d39e87f",
     "title": "HIFIMAN Ananda Nano オーバーイヤー平面駆動Hi-Fiヘッドフォン レビュー比較まとめ",
     "name": "HIFIMAN Ananda Nano オーバーイヤー平面駆動Hi-Fiヘッドフォン レビュー比較まとめ.md",
@@ -23753,10 +23753,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T04:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T03:25:45.172527+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5286ba62-adda-457f-b21b-23e79ff119fc",
