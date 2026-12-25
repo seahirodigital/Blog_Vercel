@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-24T23:30:51.667507+00:00",
+  "generatedAt": "2026-12-25T10:28:38.399892+00:00",
   "articleList": [
+    {
+      "id": "0c056f9a0b50670bcb",
+      "url": "/articles/0c056f9a0b50670bcb/",
+      "title": "【クリスマスLIVE🎄本日は30分に短縮】サイバーセキュリティ関連株が大幅高！アサカ理研ストップ高！レアアース関連にも資金集中！来週の日本株はどうなる？【12月25日 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6bax44jQweM",
+      "thumbnail": "https://i.ytimg.com/vi/6bax44jQweM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T10:26:32.322558",
+      "recordedLabel": "2026.12.25 10:26",
+      "timeLabel": "2026.12.25 10:26",
+      "persons": [],
+      "lastModified": "2026-12-25T10:26:35Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s3f99658bba204fc68661eeaa2605b46f"
+    },
+    {
+      "id": "53e10faede6a1a109d",
+      "url": "/articles/53e10faede6a1a109d/",
+      "title": "木野内栄治【国内需給は陰の極｜大発会 利食い押し多い｜米利上げ残りあと2,3回で米株底か｜東京エレクトロン売上1割減か｜2027年は8万9千円？｜プレゼント】スズキノチャンネル♯65 12/25配信",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h2me41G_awU",
+      "thumbnail": "https://i.ytimg.com/vi/h2me41G_awU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T10:24:46.896587",
+      "recordedLabel": "2026.12.25 10:24",
+      "timeLabel": "2026.12.25 10:24",
+      "persons": [
+        "木野内栄治"
+      ],
+      "lastModified": "2026-12-25T10:24:50Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sd01f66d03d6c4160b7d6851b4eda0409"
+    },
     {
       "id": "78fdd29f0338c22b2e",
       "url": "/articles/78fdd29f0338c22b2e/",
@@ -14125,6 +14165,46 @@
     }
   ],
   "articles": {
+    "0c056f9a0b50670bcb": {
+      "id": "0c056f9a0b50670bcb",
+      "url": "/articles/0c056f9a0b50670bcb/",
+      "title": "【クリスマスLIVE🎄本日は30分に短縮】サイバーセキュリティ関連株が大幅高！アサカ理研ストップ高！レアアース関連にも資金集中！来週の日本株はどうなる？【12月25日 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6bax44jQweM",
+      "thumbnail": "https://i.ytimg.com/vi/6bax44jQweM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T10:26:32.322558",
+      "recordedLabel": "2026.12.25 10:26",
+      "timeLabel": "2026.12.25 10:26",
+      "persons": [],
+      "lastModified": "2026-12-25T10:26:35Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s3f99658bba204fc68661eeaa2605b46f"
+    },
+    "53e10faede6a1a109d": {
+      "id": "53e10faede6a1a109d",
+      "url": "/articles/53e10faede6a1a109d/",
+      "title": "木野内栄治【国内需給は陰の極｜大発会 利食い押し多い｜米利上げ残りあと2,3回で米株底か｜東京エレクトロン売上1割減か｜2027年は8万9千円？｜プレゼント】スズキノチャンネル♯65 12/25配信",
+      "channelName": "マーケットマスターズ",
+      "channelKey": "マーケットマスターズ",
+      "channelTab": "マーケッ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h2me41G_awU",
+      "thumbnail": "https://i.ytimg.com/vi/h2me41G_awU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-25T10:24:46.896587",
+      "recordedLabel": "2026.12.25 10:24",
+      "timeLabel": "2026.12.25 10:24",
+      "persons": [
+        "木野内栄治"
+      ],
+      "lastModified": "2026-12-25T10:24:50Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sd01f66d03d6c4160b7d6851b4eda0409"
+    },
     "78fdd29f0338c22b2e": {
       "id": "78fdd29f0338c22b2e",
       "url": "/articles/78fdd29f0338c22b2e/",
@@ -28252,7 +28332,12 @@
     {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
-      "latestAt": "2026-12-24T23:29:49.555721"
+      "latestAt": "2026-12-25T10:26:32.322558"
+    },
+    {
+      "name": "マーケットマスターズ",
+      "tab": "マーケッ",
+      "latestAt": "2026-12-25T10:24:46.896587"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
@@ -28278,11 +28363,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-21T17:00:02.279492"
-    },
-    {
-      "name": "マーケットマスターズ",
-      "tab": "マーケッ",
-      "latestAt": "2026-12-18T10:55:58.759618"
     },
     {
       "name": "イズミダイズム",
