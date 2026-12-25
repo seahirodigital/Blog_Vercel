@@ -23725,7 +23725,7 @@
   },
   {
     "id": "c3f7d655-ccd7-499a-8067-5bcf5a7832d6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s454c27b058e84a6792eb50516810e502",
     "title": "HiKOKI DH18DPA(NN) レビュー比較まとめ",
     "name": "HiKOKI DH18DPA(NN) レビュー比較まとめ.md",
@@ -23734,10 +23734,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T03:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T02:25:57.529022+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6dd9f411-30b2-41d4-b1af-8a5e2bb56800",
