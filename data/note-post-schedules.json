@@ -23763,7 +23763,7 @@
   },
   {
     "id": "5286ba62-adda-457f-b21b-23e79ff119fc",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1adb345c479c4ac98c2ee27a1123f122",
     "title": "ガーミン Instinct 3 Dual Power レビュー比較まとめ",
     "name": "ガーミン Instinct 3 Dual Power レビュー比較まとめ.md",
@@ -23772,10 +23772,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T05:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T04:25:53.241078+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8dc18fa3-b70c-4727-891e-08c44fb544ac",
