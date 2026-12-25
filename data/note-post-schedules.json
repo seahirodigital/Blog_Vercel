@@ -23953,7 +23953,7 @@
   },
   {
     "id": "a07c89c8-210e-4e35-b44b-c4cd01629b34",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb49d8d53bab643e7b9f134815983807e",
     "title": "HiKOKI(ハイコーキ) 36V充電式刈払機 CG36DC(DLN)(NN) + 刈払アタッチメント 0038-280",
     "name": "HiKOKI(ハイコーキ) 36V充電式刈払機 CG36DC(DLN)(NN) + 刈払アタッチメント 0038-280.md",
@@ -23962,10 +23962,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T15:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T14:25:49.006002+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ccac823f-17b9-45a1-b675-a6e9b742d2d5",
