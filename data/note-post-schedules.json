@@ -23877,7 +23877,7 @@
   },
   {
     "id": "b73659a1-b55e-4426-a043-aec4060cdb46",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3aae2546f2c64708b3c7bdd740a49be5",
     "title": "シャープ AX-XJ1-W ウォーターオーブン レビュー比較まとめ",
     "name": "シャープ AX-XJ1-W ウォーターオーブン レビュー比較まとめ.md",
@@ -23886,10 +23886,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T11:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T10:25:10.094566+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5b521928-43c8-46c1-ad0f-389822704fd3",
