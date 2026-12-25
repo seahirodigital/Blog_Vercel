@@ -23934,7 +23934,7 @@
   },
   {
     "id": "499981e5-a6b9-4525-8f51-349aff87d03e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s965636746c5e47e6b32f96c33a04f39b",
     "title": "WiMiUS K14 プロジェクター レビュー比較まとめ",
     "name": "WiMiUS K14 プロジェクター レビュー比較まとめ.md",
@@ -23943,10 +23943,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T14:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T13:25:44.152956+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a07c89c8-210e-4e35-b44b-c4cd01629b34",
