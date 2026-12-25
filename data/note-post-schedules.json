@@ -23820,7 +23820,7 @@
   },
   {
     "id": "d99f287e-7b93-4952-9ceb-8cb7075e78b2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s982d31ba99b6428697c113d02ac57c17",
     "title": "HiKOKI 36V充電式 WH36DD(XPSLZ) + ビットセット インパクトドライバー レビュー比較まとめ",
     "name": "HiKOKI 36V充電式 WH36DD(XPSLZ) + ビットセット インパクトドライバー レビュー比較まとめ.md",
@@ -23829,10 +23829,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T08:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T07:25:17.661259+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5db0f420-b8c3-451e-b510-118f18c745c9",
