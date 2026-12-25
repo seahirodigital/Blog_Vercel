@@ -23782,7 +23782,7 @@
   },
   {
     "id": "8dc18fa3-b70c-4727-891e-08c44fb544ac",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s381c6bdb08614596bed120aca45b72ba",
     "title": "ULTIMEA Poseidon D80 Boom サウンドバー レビュー比較まとめ",
     "name": "ULTIMEA Poseidon D80 Boom サウンドバー レビュー比較まとめ.md",
@@ -23791,10 +23791,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-25T06:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-25T05:25:00.737515+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0b41ec92-6635-44c0-b938-5e9553ee2e69",
