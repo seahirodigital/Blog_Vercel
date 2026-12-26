@@ -24200,7 +24200,7 @@
   },
   {
     "id": "3862526c-8884-435e-9784-16fdb94303af",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4d278be84c0843debff4e44ab6884306",
     "title": "V VOICE Model-G5 レーザー墨出し器 レビュー比較まとめ",
     "name": "V VOICE Model-G5 レーザー墨出し器 レビュー比較まとめ.md",
@@ -24209,10 +24209,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-26T11:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-26T10:25:26.240502+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "cc6dc9f4-51a6-48b3-8759-26e746dfab8b",
