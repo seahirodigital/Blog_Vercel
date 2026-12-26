@@ -24067,7 +24067,7 @@
   },
   {
     "id": "9c89d632-6dd1-4c8e-9756-3f927f4090c7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sddf2593113a84d35b080987ee27d7e06",
     "title": "HiFiGo DUNU Da Vinci VITRUVIAN イヤモニ 有線 2DD+5BA ハイブリッドIEM レビュ",
     "name": "HiFiGo DUNU Da Vinci VITRUVIAN イヤモニ 有線 2DD+5BA ハイブリッドIEM レビュ.md",
@@ -24076,10 +24076,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-26T04:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-26T03:25:37.095307+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3ed16dbf-98b7-45f4-acf0-69293685f712",
