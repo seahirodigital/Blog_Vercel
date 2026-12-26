@@ -24124,7 +24124,7 @@
   },
   {
     "id": "5569251f-2ce4-40d5-aa79-950a701bb389",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s027214ca975e459f8719ef339177e05f",
     "title": "HiKOKI(ハイコーキ) 36V充電式 WR36DH(XPSZ) + マルチボルト蓄電池 BSL36B18X インパク",
     "name": "HiKOKI(ハイコーキ) 36V充電式 WR36DH(XPSZ) + マルチボルト蓄電池 BSL36B18X インパク.md",
@@ -24133,10 +24133,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-26T07:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-26T06:25:59.040935+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "67a32d79-1c08-4a82-922d-f1903680afd3",
