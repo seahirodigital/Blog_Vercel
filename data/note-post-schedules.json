@@ -24162,7 +24162,7 @@
   },
   {
     "id": "3eb72d0c-4391-4c54-b11c-5a9e61afe275",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s27db978a52534bd294821838d2ea1beb",
     "title": "Ulike Air10 Max 脱毛器 レビュー比較まとめ",
     "name": "Ulike Air10 Max 脱毛器 レビュー比較まとめ.md",
@@ -24171,10 +24171,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-26T09:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-26T08:44:06.506451+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5362622e-d7f1-4cab-a8e6-e89eb033c41d",
