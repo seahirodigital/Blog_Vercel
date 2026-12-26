@@ -24048,7 +24048,7 @@
   },
   {
     "id": "34fd36e3-1f7a-4c72-9554-77528610caf8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s270d44ff55f24ea0b260e7f441176f22",
     "title": "Timekettle W4 Pro 翻訳機 レビュー比較まとめ",
     "name": "Timekettle W4 Pro 翻訳機 レビュー比較まとめ.md",
@@ -24057,10 +24057,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-26T03:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-26T02:25:25.900259+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9c89d632-6dd1-4c8e-9756-3f927f4090c7",
