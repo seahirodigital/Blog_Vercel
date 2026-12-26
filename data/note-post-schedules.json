@@ -24219,7 +24219,7 @@
   },
   {
     "id": "cc6dc9f4-51a6-48b3-8759-26e746dfab8b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa8363a08aefb4dd8b444d74416377044",
     "title": "ファインビーム 88HOUSE ITO-42000 L1416 ジャンプスターター レビュー比較まとめ",
     "name": "ファインビーム 88HOUSE ITO-42000 L1416 ジャンプスターター レビュー比較まとめ.md",
@@ -24228,10 +24228,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-26T12:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-26T11:25:05.666733+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f6e31439-abf3-48b9-b1e9-bcf2826aacc2",
