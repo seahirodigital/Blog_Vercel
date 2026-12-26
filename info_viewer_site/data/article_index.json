@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-26T09:25:08.560309+00:00",
+  "generatedAt": "2026-12-26T23:24:55.068270+00:00",
   "articleList": [
+    {
+      "id": "29c01429bdf37d294d",
+      "url": "/articles/29c01429bdf37d294d/",
+      "title": "大納会の日、証券マンは何をしている？後田泰孝が個人投資家にすすめる年末年始の過ごし方",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Jccc8rGZ1Qk",
+      "thumbnail": "https://i.ytimg.com/vi/Jccc8rGZ1Qk/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-26T23:23:49.454958",
+      "recordedLabel": "2026.12.26 23:23",
+      "timeLabel": "2026.12.26 23:23",
+      "persons": [],
+      "lastModified": "2026-12-26T23:23:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8c7da6cc193741aba7ee761f969602b9"
+    },
     {
       "id": "3781338ab339885da2",
       "url": "/articles/3781338ab339885da2/",
@@ -14222,6 +14241,25 @@
     }
   ],
   "articles": {
+    "29c01429bdf37d294d": {
+      "id": "29c01429bdf37d294d",
+      "url": "/articles/29c01429bdf37d294d/",
+      "title": "大納会の日、証券マンは何をしている？後田泰孝が個人投資家にすすめる年末年始の過ごし方",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Jccc8rGZ1Qk",
+      "thumbnail": "https://i.ytimg.com/vi/Jccc8rGZ1Qk/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-26T23:23:49.454958",
+      "recordedLabel": "2026.12.26 23:23",
+      "timeLabel": "2026.12.26 23:23",
+      "persons": [],
+      "lastModified": "2026-12-26T23:23:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8c7da6cc193741aba7ee761f969602b9"
+    },
     "3781338ab339885da2": {
       "id": "3781338ab339885da2",
       "url": "/articles/3781338ab339885da2/",
@@ -28444,14 +28482,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-26T23:23:49.454958"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-26T09:24:01.424319"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-25T22:53:00.581116"
     },
     {
       "name": "マーケットマスターズ",
