@@ -24105,7 +24105,7 @@
   },
   {
     "id": "91023e71-002e-487c-806a-d506a3f2bfc5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6e4b650195b449948965847af29cb5f1",
     "title": "HiKOKI(ハイコーキ) 36V充電式 CV36DMA(XPZ) + マルチボルト蓄電池 BSL36B18X マルチツ",
     "name": "HiKOKI(ハイコーキ) 36V充電式 CV36DMA(XPZ) + マルチボルト蓄電池 BSL36B18X マルチツ.md",
@@ -24114,10 +24114,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-26T06:00:00.000Z",
     "createdAt": "2026-12-18T09:14:13.682Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-26T05:25:00.523994+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5569251f-2ce4-40d5-aa79-950a701bb389",
