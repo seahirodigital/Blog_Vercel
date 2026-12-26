@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-25T22:54:09.649055+00:00",
+  "generatedAt": "2026-12-26T09:25:08.560309+00:00",
   "articleList": [
+    {
+      "id": "3781338ab339885da2",
+      "url": "/articles/3781338ab339885da2/",
+      "title": "【個人投資家必見】サラリーマンが株で資産を大きく増やした割安株の探し方。使ったのは誰でも見られる「2つの数字」｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DjY26MGjEEQ",
+      "thumbnail": "https://i.ytimg.com/vi/DjY26MGjEEQ/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-26T09:24:01.424319",
+      "recordedLabel": "2026.12.26 09:24",
+      "timeLabel": "2026.12.26 09:24",
+      "persons": [],
+      "lastModified": "2026-12-26T09:24:05Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s298c9e902eed4a30874391920cdc368f"
+    },
     {
       "id": "c3f80f56e610e42e34",
       "url": "/articles/c3f80f56e610e42e34/",
@@ -14203,6 +14222,25 @@
     }
   ],
   "articles": {
+    "3781338ab339885da2": {
+      "id": "3781338ab339885da2",
+      "url": "/articles/3781338ab339885da2/",
+      "title": "【個人投資家必見】サラリーマンが株で資産を大きく増やした割安株の探し方。使ったのは誰でも見られる「2つの数字」｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DjY26MGjEEQ",
+      "thumbnail": "https://i.ytimg.com/vi/DjY26MGjEEQ/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-26T09:24:01.424319",
+      "recordedLabel": "2026.12.26 09:24",
+      "timeLabel": "2026.12.26 09:24",
+      "persons": [],
+      "lastModified": "2026-12-26T09:24:05Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s298c9e902eed4a30874391920cdc368f"
+    },
     "c3f80f56e610e42e34": {
       "id": "c3f80f56e610e42e34",
       "url": "/articles/c3f80f56e610e42e34/",
@@ -28406,14 +28444,14 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-26T09:24:01.424319"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-25T22:53:00.581116"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-25T10:52:02.620865"
     },
     {
       "name": "マーケットマスターズ",
