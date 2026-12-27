@@ -1402,7 +1402,7 @@
   },
   {
     "id": "5209b8f4-1393-423c-8fc1-8c717d3e4eca",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6798bcee98624ce691b6d5f6accd26a6",
     "title": "Makita ２４ミリ充電式ハンマドリル 18V バッテリ・充電器別売・ケース付 HR244DZKV レビュー比較まとめ",
     "name": "Makita ２４ミリ充電式ハンマドリル 18V バッテリ・充電器別売・ケース付 HR244DZKV レビュー比較まとめ.md",
@@ -1411,10 +1411,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T23:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T23:10:41.462458+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "309c2cf4-c097-4708-b7ec-1836e9d6e412",
