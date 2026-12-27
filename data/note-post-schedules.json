@@ -1231,7 +1231,7 @@
   },
   {
     "id": "12cf6b4d-4f14-4595-a8bf-935b77a29687",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s34eabfa3416648e18bd12e8cedc89735",
     "title": "Tapo Tapo 全自動All-in-One 毛絡み除去 自動 Tapo RV50 Pro Omni ロボット掃除機",
     "name": "Tapo Tapo 全自動All-in-One 毛絡み除去 自動 Tapo RV50 Pro Omni ロボット掃除機.md",
@@ -1240,10 +1240,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T10:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T10:10:12.153845+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ada3b63f-0268-406b-a2fd-278cb2dfe88b",
