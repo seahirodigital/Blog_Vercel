@@ -1307,7 +1307,7 @@
   },
   {
     "id": "20b71b16-8660-47ea-8ef9-de6044b588fb",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s44c106847b46458baaab93d77c70507c",
     "title": "Yuuscc バッテリー付き コードレス掃除機 レビュー比較まとめ",
     "name": "Yuuscc バッテリー付き コードレス掃除機 レビュー比較まとめ.md",
@@ -1316,10 +1316,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T14:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T14:10:20.057189+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "849b7e70-d1f1-4680-b558-34d9e2fb401b",
