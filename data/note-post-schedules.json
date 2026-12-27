@@ -1212,7 +1212,7 @@
   },
   {
     "id": "01ec451f-a25d-476e-83c9-66313c49b3a0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc15af1b9faec468eaf0ac08ebc1363db",
     "title": "ASTRA 【 コードレス掃除機 レビュー比較まとめ",
     "name": "ASTRA 【 コードレス掃除機 レビュー比較まとめ.md",
@@ -1221,10 +1221,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T09:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T09:29:49.686278+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "12cf6b4d-4f14-4595-a8bf-935b77a29687",
