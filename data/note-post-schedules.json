@@ -1194,7 +1194,7 @@
   },
   {
     "id": "d004ebba-1f8b-4d70-b7fd-9737439214e5",
-    "status": "queued",
+    "status": "published",
     "fileId": "FFCC26DEDBBA4E70!sfe2c9e4337224e1baca13a179c35c1fa",
     "title": "Eufy(ユーフィ) Anker Eufy (ユーフィ) Robot Vacuum Omni C28 ロボット掃除機 レ",
     "name": "Eufy(ユーフィ) Anker Eufy (ユーフィ) Robot Vacuum Omni C28 ロボット掃除機 レ.md",
@@ -1204,8 +1204,8 @@
     "publishAt": "2026-12-27T08:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
     "queuedAt": "2026-12-27T08:27:39.692Z",
-    "publishedAt": "",
-    "publishedUrl": "",
+    "publishedAt": "2026-12-27T08:47:34.808639+00:00",
+    "publishedUrl": "https://note.com/startupm/n/nbd4c9472e94e?app_launch=false",
     "error": "",
     "queuedBy": "github-reservation-direct",
     "dispatchAttempts": 1
