@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-27T09:30:59.915263+00:00",
+  "generatedAt": "2026-12-27T23:43:46.734130+00:00",
   "articleList": [
+    {
+      "id": "26aa36861f866e7d5a",
+      "url": "/articles/26aa36861f866e7d5a/",
+      "title": "【12/28 朝会LIVE】2026年相場も残り3営業日！本日が年内受渡の最終売買日！損益通算の売り一巡で年末ラリーへ？今週の経済スケジュール＆年末相場を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hhPmeXFRLsQ",
+      "thumbnail": "https://i.ytimg.com/vi/hhPmeXFRLsQ/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-27T23:42:42.584480",
+      "recordedLabel": "2026.12.27 23:42",
+      "timeLabel": "2026.12.27 23:42",
+      "persons": [],
+      "lastModified": "2026-12-27T23:42:46Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2f42464289574603b0168411782f9c92"
+    },
     {
       "id": "ce8ccfc568c9664ebe",
       "url": "/articles/ce8ccfc568c9664ebe/",
@@ -14260,6 +14279,25 @@
     }
   ],
   "articles": {
+    "26aa36861f866e7d5a": {
+      "id": "26aa36861f866e7d5a",
+      "url": "/articles/26aa36861f866e7d5a/",
+      "title": "【12/28 朝会LIVE】2026年相場も残り3営業日！本日が年内受渡の最終売買日！損益通算の売り一巡で年末ラリーへ？今週の経済スケジュール＆年末相場を徹底解説！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hhPmeXFRLsQ",
+      "thumbnail": "https://i.ytimg.com/vi/hhPmeXFRLsQ/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-27T23:42:42.584480",
+      "recordedLabel": "2026.12.27 23:42",
+      "timeLabel": "2026.12.27 23:42",
+      "persons": [],
+      "lastModified": "2026-12-27T23:42:46Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s2f42464289574603b0168411782f9c92"
+    },
     "ce8ccfc568c9664ebe": {
       "id": "ce8ccfc568c9664ebe",
       "url": "/articles/ce8ccfc568c9664ebe/",
@@ -28520,14 +28558,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-27T23:42:42.584480"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-27T09:29:53.033528"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-26T23:23:49.454958"
     },
     {
       "name": "マーケットマスターズ",
