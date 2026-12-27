@@ -1269,7 +1269,7 @@
   },
   {
     "id": "0711d2a9-fb6d-4804-a413-f3e86d143239",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s661f77a8f4a84756b47613b8a3d6f9be",
     "title": "パナソニック MC-NX600KM-W 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-NX600KM-W 掃除機 レビュー比較まとめ.md",
@@ -1278,10 +1278,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T12:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T12:10:14.688631+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "84774f17-d76d-41fc-bf70-eb0a1c03b388",
