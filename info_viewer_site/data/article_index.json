@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-26T23:24:55.068270+00:00",
+  "generatedAt": "2026-12-27T09:30:59.915263+00:00",
   "articleList": [
+    {
+      "id": "ce8ccfc568c9664ebe",
+      "url": "/articles/ce8ccfc568c9664ebe/",
+      "title": "【個人投資家必見】ROEが高い・業績が伸びてる・機関投資家が買ってる。その株、本当に買って大丈夫？｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tbV3RZSrKFE",
+      "thumbnail": "https://i.ytimg.com/vi/tbV3RZSrKFE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-27T09:29:53.033528",
+      "recordedLabel": "2026.12.27 09:29",
+      "timeLabel": "2026.12.27 09:29",
+      "persons": [],
+      "lastModified": "2026-12-27T09:29:56Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sbbcd2f20c1c440f9963f29050a898c9a"
+    },
     {
       "id": "29c01429bdf37d294d",
       "url": "/articles/29c01429bdf37d294d/",
@@ -14241,6 +14260,25 @@
     }
   ],
   "articles": {
+    "ce8ccfc568c9664ebe": {
+      "id": "ce8ccfc568c9664ebe",
+      "url": "/articles/ce8ccfc568c9664ebe/",
+      "title": "【個人投資家必見】ROEが高い・業績が伸びてる・機関投資家が買ってる。その株、本当に買って大丈夫？｜元機関投資家が解説",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tbV3RZSrKFE",
+      "thumbnail": "https://i.ytimg.com/vi/tbV3RZSrKFE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-27T09:29:53.033528",
+      "recordedLabel": "2026.12.27 09:29",
+      "timeLabel": "2026.12.27 09:29",
+      "persons": [],
+      "lastModified": "2026-12-27T09:29:56Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sbbcd2f20c1c440f9963f29050a898c9a"
+    },
     "29c01429bdf37d294d": {
       "id": "29c01429bdf37d294d",
       "url": "/articles/29c01429bdf37d294d/",
@@ -28482,14 +28520,14 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-27T09:29:53.033528"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-26T23:23:49.454958"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-26T09:24:01.424319"
     },
     {
       "name": "マーケットマスターズ",
