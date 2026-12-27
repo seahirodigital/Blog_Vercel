@@ -1288,7 +1288,7 @@
   },
   {
     "id": "84774f17-d76d-41fc-bf70-eb0a1c03b388",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s19a4ffa0503f45ffa0939c543f94147a",
     "title": "ロボロック Q10V F en 2 ロボット掃除機 レビュー比較まとめ",
     "name": "ロボロック Q10V F en 2 ロボット掃除機 レビュー比較まとめ.md",
@@ -1297,10 +1297,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T13:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T13:10:47.171013+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "20b71b16-8660-47ea-8ef9-de6044b588fb",
