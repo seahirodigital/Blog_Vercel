@@ -1345,7 +1345,7 @@
   },
   {
     "id": "6e537896-f942-41fe-8645-73d4e4aaaaa1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s256530eb31b54b9991a579b00a543d86",
     "title": "Makita DF487DRGX レビュー比較まとめ",
     "name": "Makita DF487DRGX レビュー比較まとめ.md",
@@ -1354,10 +1354,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T16:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T16:10:49.134831+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ed46a796-52f0-4586-be4c-5058e08832d9",
