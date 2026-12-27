@@ -1250,7 +1250,7 @@
   },
   {
     "id": "ada3b63f-0268-406b-a2fd-278cb2dfe88b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s837334201ab744de9deffcf9109e81e8",
     "title": "Shark LC204JWH スティッククリーナー レビュー比較まとめ",
     "name": "Shark LC204JWH スティッククリーナー レビュー比較まとめ.md",
@@ -1259,10 +1259,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T11:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T11:10:42.768219+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0711d2a9-fb6d-4804-a413-f3e86d143239",
