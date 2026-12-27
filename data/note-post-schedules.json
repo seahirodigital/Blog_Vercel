@@ -1383,7 +1383,7 @@
   },
   {
     "id": "c3414dcc-8fed-4789-ad6e-67b17b0fe77b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9da745c66ca2419f9027bf228a5fccf5",
     "title": "スイッチボット SwitchBot S10 +防水シート ロボット掃除機 レビュー比較まとめ",
     "name": "スイッチボット SwitchBot S10 +防水シート ロボット掃除機 レビュー比較まとめ.md",
@@ -1392,10 +1392,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-27T22:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-27T22:10:32.519267+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5209b8f4-1393-423c-8fc1-8c717d3e4eca",
