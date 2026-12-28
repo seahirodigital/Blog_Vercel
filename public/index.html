@@ -7846,6 +7846,7 @@
                             )}
                           </div>
                         </div>
+                        <div className="relative">
                         <button
                           type="button"
                           onClick={() => setNotePostRandomOrder(prev => !prev)}
@@ -7858,7 +7859,11 @@
                             <span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow-sm transition-transform ${notePostRandomOrder ? 'translate-x-5' : 'translate-x-0'}`} />
                           </span>
                         </button>
-                        <div className="rounded-lg border border-slate-200 bg-white p-3">
+                          <span tabIndex="0" className="group absolute left-28 top-3 inline-flex h-4 w-4 items-center justify-center rounded-full border border-purple-300 bg-white text-xs font-bold text-[#7C4DFF]" aria-label="ランダム投稿の説明">?
+                            <span role="tooltip" className="pointer-events-none absolute left-0 top-5 z-50 hidden w-60 rounded-lg bg-slate-800 p-2 font-normal text-white shadow-lg group-hover:block group-focus:block">複数記事を予約するとき、設定済みの日時はそのままに、各日時に割り当てる記事の順番をランダムにします。1記事の場合は変わりません。</span>
+                          </span>
+                        </div>
+                        <div className="relative rounded-lg border border-slate-200 bg-white p-3">
                           <button
                             type="button"
                             onClick={toggleNotePostIntervalMode}
@@ -7871,6 +7876,9 @@
                               <span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow-sm transition-transform ${notePostIntervalMode ? 'translate-x-5' : 'translate-x-0'}`} />
                             </span>
                           </button>
+                          <span tabIndex="0" className="group absolute left-28 top-4 inline-flex h-4 w-4 items-center justify-center rounded-full border border-purple-300 bg-white text-xs font-bold text-[#7C4DFF]" aria-label="時間置き指定の説明">?
+                            <span role="tooltip" className="pointer-events-none absolute left-0 top-5 z-50 hidden w-60 rounded-lg bg-slate-800 p-2 font-normal text-white shadow-lg group-hover:block group-focus:block">開始日時から指定した分数おきに、複数記事の予約日時を自動で割り当てます。日付をまたぐこともあります。時間候補の一括設定とは別の機能です。予約は「予約する」を押すまで確定しません。</span>
+                          </span>
                           {notePostIntervalMode && (
                             <div className="mt-3">
                               <label className="mb-1.5 block text-xs font-bold text-slate-500">分数</label>
