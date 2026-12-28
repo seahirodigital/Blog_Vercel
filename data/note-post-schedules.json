@@ -1782,7 +1782,7 @@
   },
   {
     "id": "f0df5c56-f803-4454-a04e-ef319be420ef",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s511ec20cd0424e0daebec4dbf8ac88c0",
     "title": "シャープ PLAINLY RE-WF185-B [ ] レビュー比較まとめ",
     "name": "シャープ PLAINLY RE-WF185-B [ ] レビュー比較まとめ.md",
@@ -1791,10 +1791,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T11:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T10:32:44.782627+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "40272667-10a6-4f28-b9b0-8aacc77cd48d",
