@@ -2029,7 +2029,7 @@
   },
   {
     "id": "41c212f5-d87e-4bd9-a2eb-0dc83697228b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa78243cd09e34ac3979a864e631b817a",
     "title": "パナソニック NR-E41RY2-C レビュー比較まとめ",
     "name": "パナソニック NR-E41RY2-C レビュー比較まとめ.md",
@@ -2038,10 +2038,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T15:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T19:33:21.449298+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9a5ecea1-42ed-4e9d-a3a4-57934d5dae65",
