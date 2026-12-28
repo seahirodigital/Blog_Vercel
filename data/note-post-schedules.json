@@ -1687,7 +1687,7 @@
   },
   {
     "id": "cb7446a9-73e6-48be-a27f-21fb35504fca",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdce2600264d14256aba07dfd9025bcca",
     "title": "Dyson(ダイソン) Dyson Digital Slim Fluffy (SV18 FF H AM) コードレスステ",
     "name": "Dyson(ダイソン) Dyson Digital Slim Fluffy (SV18 FF H AM) コードレスステ.md",
@@ -1696,10 +1696,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T09:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T08:55:46.236530+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b24ee959-29be-4117-9074-ade0dbe72bf8",
