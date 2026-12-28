@@ -1223,6 +1223,34 @@
       return Array.from(new Set(merged)).sort();
     }
 
+    function buildNotePostTimeCandidates(ranges, exclusions) {
+      const minutesOf = value => {
+        const time = normalizeNotePostTime(value);
+        return time ? Number(time.slice(0, 2)) * 60 + Number(time.slice(3)) : null;
+      };
+      const excluded = exclusions.map(range => {
+        const start = minutesOf(range.start), end = minutesOf(range.end);
+        if (start === null || end === null || start === end) throw new Error('除外時間の開始と終了を正しく指定してください');
+        return { start, end };
+      });
+      if (!ranges.length) throw new Error('時間条件を追加してください');
+      const result = [];
+      ranges.forEach(range => {
+        const start = minutesOf(range.start), end = minutesOf(range.end);
+        const step = Number(range.interval);
+        if (start === null || end === null || start === end || !Number.isInteger(step) || step < 1 || step > 1440) {
+          throw new Error('各条件の開始・終了時間と間隔（1〜1440分）を確認してください');
+        }
+        const last = end < start ? end + 1440 : end;
+        for (let value = start; value <= last; value += step) {
+          const minute = value % 1440;
+          if (excluded.some(({ start, end }) => start < end ? minute >= start && minute < end : minute >= start || minute < end)) continue;
+          result.push(`${pad2(Math.floor(minute / 60))}:${pad2(minute % 60)}`);
+        }
+      });
+      return mergeNotePostTimeShortcuts(result);
+    }
+
     function loadNotePostTimeShortcuts() {
       try {
         const raw = localStorage.getItem(NOTE_POST_TIME_SHORTCUTS_STORAGE_KEY);
@@ -3871,6 +3899,10 @@
       const [notePostTimeShortcuts, setNotePostTimeShortcuts] = useState(() => {
         return loadNotePostTimeShortcuts();
       });
+      const [notePostTimeBuilderOpen, setNotePostTimeBuilderOpen] = useState(false);
+      const [notePostTimeRanges, setNotePostTimeRanges] = useState([{ start: '08:00', end: '10:00', interval: '30' }]);
+      const [notePostTimeExclusions, setNotePostTimeExclusions] = useState([]);
+      const [notePostTimePreview, setNotePostTimePreview] = useState(null);
       const [notePostCalendarSelectMode, setNotePostCalendarSelectMode] = useState(false);
       const [selectedNotePostDates, setSelectedNotePostDates] = useState(new Set());
       const [notePostRandomOrder, setNotePostRandomOrder] = useState(true);
@@ -6113,6 +6145,25 @@
         showToast(`${formatShortcutTime(normalized)} をショートカットに追加しました`, 'success');
       };
 
+      const previewNotePostTimeCandidates = () => {
+        try {
+          const candidates = buildNotePostTimeCandidates(notePostTimeRanges, notePostTimeExclusions);
+          if (!candidates.length) throw new Error('条件に合う時間がありません');
+          setNotePostTimePreview(candidates);
+        } catch (error) {
+          setNotePostTimePreview(null);
+          showToast(error.message, 'error');
+        }
+      };
+
+      const applyNotePostTimeCandidates = () => {
+        if (!notePostTimePreview?.length) return;
+        setNotePostTimeShortcuts(notePostTimePreview);
+        saveNotePostTimeShortcuts(notePostTimePreview);
+        setNotePostTimePreview(null);
+        showToast('時間候補を更新しました。予約はまだ確定していません', 'success');
+      };
+
       const handleNotePostTimeChange = (value) => {
         updateActiveNotePostDraft({ time: value });
         const normalized = normalizeNotePostTime(value);
@@ -7753,6 +7804,46 @@
                             >
                               -
                             </button>
+                          </div>
+                          <div className="mt-3 rounded-lg border border-purple-100 bg-purple-50/40 p-3">
+                            <button type="button" onClick={() => setNotePostTimeBuilderOpen(open => !open)} aria-expanded={notePostTimeBuilderOpen} className="text-xs font-bold text-[#7C4DFF]">
+                              {notePostTimeBuilderOpen ? '− 時間候補の一括設定を閉じる' : '＋ 時間候補をまとめて設定'}
+                            </button>
+                            {notePostTimeBuilderOpen && (
+                              <div className="mt-3 space-y-3 text-xs text-slate-600">
+                                <p>条件を組み合わせて候補を確認し、時間一覧に反映します。予約は確定しません。</p>
+                                <div className="flex items-center gap-2 font-bold">時間条件
+                                  <span tabIndex="0" className="group relative inline-flex h-4 w-4 items-center justify-center rounded-full border border-purple-300 text-[#7C4DFF]" aria-label="時間条件の説明">?
+                                    <span role="tooltip" className="pointer-events-none absolute left-0 top-5 z-50 hidden w-60 rounded-lg bg-slate-800 p-2 font-normal text-white shadow-lg group-hover:block group-focus:block">開始から終了まで指定の間隔で候補を作成します。終了も間隔に合えば含みます。終了が開始より早い場合は翌日までです。例：17:00〜00:30。</span>
+                                  </span>
+                                </div>
+                                {notePostTimeRanges.map((range, index) => (
+                                  <div key={index} className="rounded-lg border border-slate-200 bg-white p-2">
+                                    <div className="mb-2 flex justify-between font-bold"><span>条件 {index + 1}</span><button type="button" onClick={() => { setNotePostTimeRanges(items => items.filter((_, i) => i !== index)); setNotePostTimePreview(null); }} className="text-rose-500">削除</button></div>
+                                    <div className="flex flex-wrap items-end gap-2">
+                                      {['start', 'end'].map((field) => <label key={field} className="font-semibold">{field === 'start' ? '開始' : '終了'}<input type="time" value={range[field]} onChange={e => { const value = e.target.value; setNotePostTimeRanges(items => items.map((item, i) => i === index ? { ...item, [field]: value } : item)); setNotePostTimePreview(null); }} className="mt-1 block rounded border border-slate-200 p-1 text-sm" /></label>)}
+                                      <label className="font-semibold">間隔（分）<input type="number" min="1" max="1440" value={range.interval} onChange={e => { const value = e.target.value; setNotePostTimeRanges(items => items.map((item, i) => i === index ? { ...item, interval: value } : item)); setNotePostTimePreview(null); }} className="mt-1 block w-20 rounded border border-slate-200 p-1 text-sm" /></label>
+                                    </div>
+                                  </div>
+                                ))}
+                                <button type="button" onClick={() => { setNotePostTimeRanges(items => [...items, { start: '11:00', end: '14:00', interval: '30' }]); setNotePostTimePreview(null); }} className="font-bold text-[#7C4DFF]">＋ 時間条件を追加</button>
+                                <div className="flex items-center gap-2 font-bold">除外時間
+                                  <span tabIndex="0" className="group relative inline-flex h-4 w-4 items-center justify-center rounded-full border border-purple-300 text-[#7C4DFF]" aria-label="除外時間の説明">?
+                                    <span role="tooltip" className="pointer-events-none absolute left-0 top-5 z-50 hidden w-60 rounded-lg bg-slate-800 p-2 font-normal text-white shadow-lg group-hover:block group-focus:block">全条件に適用します。開始時刻を含み、終了時刻は含みません。例：10:00〜11:00は10時台を除外します。日付をまたぐ指定も可能です。</span>
+                                  </span>
+                                </div>
+                                {notePostTimeExclusions.map((range, index) => (
+                                  <div key={index} className="flex flex-wrap items-end gap-2 rounded-lg border border-slate-200 bg-white p-2">
+                                    <span className="font-bold">除外 {index + 1}</span>
+                                    {['start', 'end'].map(field => <label key={field} className="font-semibold">{field === 'start' ? '開始' : '終了'}<input type="time" value={range[field]} onChange={e => { const value = e.target.value; setNotePostTimeExclusions(items => items.map((item, i) => i === index ? { ...item, [field]: value } : item)); setNotePostTimePreview(null); }} className="mt-1 block rounded border border-slate-200 p-1 text-sm" /></label>)}
+                                    <button type="button" onClick={() => { setNotePostTimeExclusions(items => items.filter((_, i) => i !== index)); setNotePostTimePreview(null); }} className="font-bold text-rose-500">削除</button>
+                                  </div>
+                                ))}
+                                <button type="button" onClick={() => { setNotePostTimeExclusions(items => [...items, { start: '10:00', end: '11:00' }]); setNotePostTimePreview(null); }} className="block font-bold text-[#7C4DFF]">＋ 除外条件を追加</button>
+                                <button type="button" onClick={previewNotePostTimeCandidates} className="rounded-lg border border-[#7C4DFF] bg-white px-3 py-2 font-bold text-[#7C4DFF]">候補を確認</button>
+                                {notePostTimePreview && <div className="space-y-2 rounded-lg bg-white p-3"><p className="font-bold">候補 {notePostTimePreview.length} 件（既存の時間一覧を置き換えます）</p><p className="break-words">{notePostTimePreview.map(formatShortcutTime).join('、')}</p><button type="button" onClick={applyNotePostTimeCandidates} className="rounded-lg bg-[#7C4DFF] px-3 py-2 font-bold text-white">この候補を時間一覧に反映</button></div>}
+                              </div>
+                            )}
                           </div>
                         </div>
                         <button
