@@ -1953,7 +1953,7 @@
   },
   {
     "id": "803054c5-197c-4a26-9b53-4de9c5b60d95",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s91d62486d7814fa285df207d043786aa",
     "title": "パナソニック NA-SD10HCL-W 洗濯乾燥機 レビュー比較まとめ",
     "name": "パナソニック NA-SD10HCL-W 洗濯乾燥機 レビュー比較まとめ.md",
@@ -1962,10 +1962,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T14:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T13:32:43.798340+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c786f5a1-0777-4f80-93ef-bc472b04b74a",
