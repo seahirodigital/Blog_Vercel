@@ -1554,7 +1554,7 @@
   },
   {
     "id": "4d57faef-c316-4744-8624-43965b24789a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s171f38dac0124d8fa542d65a1bd59092",
     "title": "HOLISTIC cures ホリスティックキュア Rp. CCID-G04B ドライヤー レビュー比較まとめ",
     "name": "HOLISTIC cures ホリスティックキュア Rp. CCID-G04B ドライヤー レビュー比較まとめ.md",
@@ -1563,10 +1563,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T07:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T06:25:00.562122+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "41fff905-bdd3-47e6-94a8-1d88892bcf0a",
