@@ -1649,7 +1649,7 @@
   },
   {
     "id": "1b082d65-3ebc-497f-94df-c631cf81ebf4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s33ad51f1c5e24fd39dea1d6a9309dc93",
     "title": "東芝 GR-Y33SC(WU) レビュー比較まとめ",
     "name": "東芝 GR-Y33SC(WU) レビュー比較まとめ.md",
@@ -1658,10 +1658,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T08:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T08:20:12.112170+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "096510d2-1e22-4f8b-9716-812edfba2488",
