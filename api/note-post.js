@@ -503,6 +503,10 @@ export async function cancelMuseReservation(id, account) {
 }
 
 export default async function handler(req, res) {
+  if (req.query?.museApi === '1') {
+    const { default: museHandler } = await import('../lib/muse-handler.js');
+    return museHandler(req, res);
+  }
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, DELETE, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');

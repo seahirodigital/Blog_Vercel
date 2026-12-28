@@ -9,6 +9,7 @@
   },
   "rewrites": [
     { "source": "/api/info-viewer-notion", "destination": "/api/info-viewer?resource=notion" },
+    { "source": "/api/muse", "destination": "/api/note-post?museApi=1" },
     { "source": "/api/(.*)", "destination": "/api/$1" }
   ],
   "headers": [

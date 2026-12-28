@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import { createMuseReservations, cancelMuseReservation } from '../api/note-post.js';
-import muse from '../api/muse.js';
+import notePost, { createMuseReservations, cancelMuseReservation } from '../api/note-post.js';
+import muse from '../lib/muse-handler.js';
 
 process.env.GITHUB_TOKEN = 'test-token';
 process.env.MUSE_API_KEY = 'test-key-012345678901234567890123456789';
@@ -67,6 +67,8 @@ assert.equal((await cancelMuseReservation(first.created[0].id, 'blog_main')).rep
 let result;
 const res = { setHeader() {}, status(code) { this.code = code; return this; }, json(value) { result = value; return this; } };
 await muse({ method: 'GET', headers: {}, query: { resource: 'reservations' } }, res);
+assert.equal(res.code, 401);
+await notePost({ method: 'GET', headers: {}, query: { museApi: '1', resource: 'reservations' } }, res);
 assert.equal(res.code, 401);
 await muse({ method: 'GET', headers: { authorization: `Bearer ${process.env.MUSE_API_KEY}` }, query: { resource: 'reservations' } }, res);
 assert.equal(res.code, 200);
