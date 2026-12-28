@@ -1839,7 +1839,7 @@
   },
   {
     "id": "200c1505-9f10-43b1-9187-39d93049a0be",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8e7648f273ec47349c497026679a16be",
     "title": "HOLISTIC cures ミライ ブロードライバー レビュー比較まとめ",
     "name": "HOLISTIC cures ミライ ブロードライバー レビュー比較まとめ.md",
@@ -1848,10 +1848,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T12:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T11:32:42.606244+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "297acfba-b5a0-49ce-a455-5d03d2ee5de9",
