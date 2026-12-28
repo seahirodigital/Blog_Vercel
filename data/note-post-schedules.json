@@ -1915,7 +1915,7 @@
   },
   {
     "id": "5ed07e38-e55c-4258-b099-622cbdb31053",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfb3f0412fc8747058f1384d42b11429f",
     "title": "タイガー魔法瓶 COK-N400 KM レビュー比較まとめ",
     "name": "タイガー魔法瓶 COK-N400 KM レビュー比較まとめ.md",
@@ -1924,10 +1924,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T13:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T12:55:11.943943+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "23bc0806-8c2e-48ee-a924-5f4c64f1615f",
