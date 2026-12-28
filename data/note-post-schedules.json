@@ -1611,7 +1611,7 @@
   },
   {
     "id": "e430efd6-33f2-4127-aa52-1db352a06b36",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0b7279d2e193441cab836317f193e9e3",
     "title": "Apple(アップル) iPhone Air (SIMフリー) レビュー比較まとめ",
     "name": "Apple(アップル) iPhone Air (SIMフリー) レビュー比較まとめ.md",
@@ -1620,10 +1620,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T08:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T07:32:41.084663+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d474a331-669a-4364-8f73-0d96a1338c51",
