@@ -2959,7 +2959,7 @@
   },
   {
     "id": "7a01f24f-be44-44ef-a60f-e51ad8567b14",
-    "status": "scheduled",
+    "status": "cancelled",
     "fileId": "FFCC26DEDBBA4E70!s96aafbd805ef4446b1d991d591e515d5",
     "title": "TCL CRB320AH レビュー比較まとめ",
     "name": "TCL CRB320AH レビュー比較まとめ.md",
@@ -2971,11 +2971,12 @@
     "queuedAt": "",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "cancelledAt": "2026-12-28T05:18:02.949Z"
   },
   {
     "id": "d818bf28-514c-4a89-9474-55deed288bd1",
-    "status": "scheduled",
+    "status": "cancelled",
     "fileId": "FFCC26DEDBBA4E70!s4c719d730e424a4db99068772eda4db5",
     "title": "Dyson V12 Detect Slim Fluffy 掃除機 レビュー比較まとめ",
     "name": "Dyson V12 Detect Slim Fluffy 掃除機 レビュー比較まとめ.md",
@@ -2987,6 +2988,7 @@
     "queuedAt": "",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "cancelledAt": "2026-12-28T05:18:02.949Z"
   }
 ]
