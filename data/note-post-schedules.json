@@ -2105,7 +2105,7 @@
   },
   {
     "id": "e32b11b1-d8c5-4637-8782-4845040e2294",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4f945cdae95647bdbd6a68ea03a8bddf",
     "title": "タンスのゲン お掃除ロボット対応 ハーフアーム 肘付き 無垢材 80500132(103073) ダイニングチェア レビュー比較まとめ",
     "name": "タンスのゲン お掃除ロボット対応 ハーフアーム 肘付き 無垢材 80500132(103073) ダイニングチェア レビ.md",
@@ -2114,10 +2114,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T22:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T22:10:36.883658+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d7892fbe-0eff-4450-82f6-9690a8adcaf8",
