@@ -1,6 +1,44 @@
 {
-  "generatedAt": "2026-12-27T23:43:46.734130+00:00",
+  "generatedAt": "2026-12-28T09:27:33.426326+00:00",
   "articleList": [
+    {
+      "id": "d27edfb1e5b51dbdda",
+      "url": "/articles/d27edfb1e5b51dbdda/",
+      "title": "【株 vs 債券 vs 金】2026年の相場を総括、最後に残ったのはどれ!?｜3つとも高値から下落、金は3割安｜利上げが続くなら2027年は何を持つか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RIjcP1xrGLU",
+      "thumbnail": "https://i.ytimg.com/vi/RIjcP1xrGLU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T09:26:30.972751",
+      "recordedLabel": "2026.12.28 09:26",
+      "timeLabel": "2026.12.28 09:26",
+      "persons": [],
+      "lastModified": "2026-12-28T09:26:34Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8384dbb120594b6a943ec34a89294a31"
+    },
+    {
+      "id": "a74ca6c32861a2ec29",
+      "url": "/articles/a74ca6c32861a2ec29/",
+      "title": "【個人投資家必見】待てば化ける株と、待っても上がらない株の見分け方｜相場は上がってるのに、自分の株だけ上がらない理由を元機関投資家が徹底解説します【後編】",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zCT9E8eJb6E",
+      "thumbnail": "https://i.ytimg.com/vi/zCT9E8eJb6E/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T09:23:43.327942",
+      "recordedLabel": "2026.12.28 09:23",
+      "timeLabel": "2026.12.28 09:23",
+      "persons": [],
+      "lastModified": "2026-12-28T09:23:47Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s215a3435ad534ca99b7224ef56d2f7e5"
+    },
     {
       "id": "26aa36861f866e7d5a",
       "url": "/articles/26aa36861f866e7d5a/",
@@ -14279,6 +14317,44 @@
     }
   ],
   "articles": {
+    "d27edfb1e5b51dbdda": {
+      "id": "d27edfb1e5b51dbdda",
+      "url": "/articles/d27edfb1e5b51dbdda/",
+      "title": "【株 vs 債券 vs 金】2026年の相場を総括、最後に残ったのはどれ!?｜3つとも高値から下落、金は3割安｜利上げが続くなら2027年は何を持つか!?【元機関投資家が解説】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RIjcP1xrGLU",
+      "thumbnail": "https://i.ytimg.com/vi/RIjcP1xrGLU/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T09:26:30.972751",
+      "recordedLabel": "2026.12.28 09:26",
+      "timeLabel": "2026.12.28 09:26",
+      "persons": [],
+      "lastModified": "2026-12-28T09:26:34Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s8384dbb120594b6a943ec34a89294a31"
+    },
+    "a74ca6c32861a2ec29": {
+      "id": "a74ca6c32861a2ec29",
+      "url": "/articles/a74ca6c32861a2ec29/",
+      "title": "【個人投資家必見】待てば化ける株と、待っても上がらない株の見分け方｜相場は上がってるのに、自分の株だけ上がらない理由を元機関投資家が徹底解説します【後編】",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zCT9E8eJb6E",
+      "thumbnail": "https://i.ytimg.com/vi/zCT9E8eJb6E/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T09:23:43.327942",
+      "recordedLabel": "2026.12.28 09:23",
+      "timeLabel": "2026.12.28 09:23",
+      "persons": [],
+      "lastModified": "2026-12-28T09:23:47Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s215a3435ad534ca99b7224ef56d2f7e5"
+    },
     "26aa36861f866e7d5a": {
       "id": "26aa36861f866e7d5a",
       "url": "/articles/26aa36861f866e7d5a/",
@@ -28558,14 +28634,19 @@
   },
   "channels": [
     {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-27T23:42:42.584480"
+      "name": "イズミダイズム",
+      "tab": "イズミダ",
+      "latestAt": "2026-12-28T09:26:30.972751"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
-      "latestAt": "2026-12-27T09:29:53.033528"
+      "latestAt": "2026-12-28T09:23:43.327942"
+    },
+    {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-27T23:42:42.584480"
     },
     {
       "name": "マーケットマスターズ",
@@ -28591,11 +28672,6 @@
       "name": "YTの投資銀行",
       "tab": "YTの投",
       "latestAt": "2026-12-21T17:00:02.279492"
-    },
-    {
-      "name": "イズミダイズム",
-      "tab": "イズミダ",
-      "latestAt": "2026-12-14T09:23:13.615323"
     },
     {
       "name": "マネーフォワード ME イベント&セミナー",
