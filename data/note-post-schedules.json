@@ -1991,7 +1991,7 @@
   },
   {
     "id": "ec333f2b-705f-4659-8276-8c0adcdf9fb2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3a2b9b1bccaa435c88453a8e2dc83de1",
     "title": "MOVA S70 Roller ロボット掃除機 レビュー比較まとめ",
     "name": "MOVA S70 Roller ロボット掃除機 レビュー比較まとめ.md",
@@ -2000,10 +2000,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T14:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T19:29:15.172046+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7e0fe4de-07da-44f9-b40c-2f7fc5d9805d",
