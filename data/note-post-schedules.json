@@ -2086,7 +2086,7 @@
   },
   {
     "id": "ad82cac1-eaa4-47ad-b913-4941ae3499cb",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfa12839697f84aa2b4daa5e3671b1838",
     "title": "東芝 トルネオ コードレス VC-SL55D (T) レビュー比較まとめ",
     "name": "東芝 トルネオ コードレス VC-SL55D (T) レビュー比較まとめ.md",
@@ -2095,10 +2095,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T21:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T21:10:26.823431+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e32b11b1-d8c5-4637-8782-4845040e2294",
