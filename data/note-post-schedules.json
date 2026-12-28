@@ -1573,7 +1573,7 @@
   },
   {
     "id": "41fff905-bdd3-47e6-94a8-1d88892bcf0a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7af2a5db2e3c459eafa30f51dcc413ec",
     "title": "パナソニック NA-LX113BL-W 洗濯乾燥機 レビュー比較まとめ",
     "name": "パナソニック NA-LX113BL-W 洗濯乾燥機 レビュー比較まとめ.md",
@@ -1582,10 +1582,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T07:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T06:55:17.112229+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c69cd51c-6a51-4ec8-adb5-d7925e17716d",
