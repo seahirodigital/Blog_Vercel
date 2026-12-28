@@ -2010,7 +2010,7 @@
   },
   {
     "id": "7e0fe4de-07da-44f9-b40c-2f7fc5d9805d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd1f0d9a62d55429faf48c05078ba1781",
     "title": "Shark LC156JGY1NC EVOPOWER SYSTEM FIT+ スティック クリーナー レビュー比較まとめ",
     "name": "Shark LC156JGY1NC EVOPOWER SYSTEM FIT+ スティック クリーナー レビュー比較まとめ.md",
@@ -2019,10 +2019,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T15:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T19:32:18.708794+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "41c212f5-d87e-4bd9-a2eb-0dc83697228b",
