@@ -1744,7 +1744,7 @@
   },
   {
     "id": "d81c7831-8c37-4003-aaf4-f596f3f73b30",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se3fac87c2ccf4473b2ac67c3fb79392c",
     "title": "Shark シャーク EVOPOWER SYSTEM iQ コードレス CS851J スティッククリーナー レビュー比較",
     "name": "Shark シャーク EVOPOWER SYSTEM iQ コードレス CS851J スティッククリーナー レビュー比較.md",
@@ -1753,10 +1753,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T10:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T09:55:03.841740+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "785ce88f-9c9c-4a13-9b6f-fc770e087715",
