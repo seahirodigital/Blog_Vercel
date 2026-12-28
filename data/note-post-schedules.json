@@ -1535,7 +1535,7 @@
   },
   {
     "id": "440c2002-3c04-45cd-8317-472e5f8023cf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s250fff5c003f45bc9b410dc5dfb9f97c",
     "title": "HUTT S10 レビュー比較まとめ",
     "name": "HUTT S10 レビュー比較まとめ.md",
@@ -1544,10 +1544,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T06:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T06:10:49.804868+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4d57faef-c316-4744-8624-43965b24789a",
