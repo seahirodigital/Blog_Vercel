@@ -7,6 +7,7 @@
  */
 
 import { randomUUID, createHash } from 'crypto';
+import museHandler from '../lib/muse-handler.js';
 
 const GITHUB_API = 'https://api.github.com';
 const DEFAULT_NOTE_TARGET = 'blog_main';
@@ -504,7 +505,6 @@ export async function cancelMuseReservation(id, account) {
 
 export default async function handler(req, res) {
   if (req.query?.museApi === '1') {
-    const { default: museHandler } = await import('../lib/muse-handler.js');
     return museHandler(req, res);
   }
   res.setHeader('Access-Control-Allow-Origin', '*');
