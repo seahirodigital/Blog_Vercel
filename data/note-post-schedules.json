@@ -1972,7 +1972,7 @@
   },
   {
     "id": "c786f5a1-0777-4f80-93ef-bc472b04b74a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7d5de86b8ff64290a7f230aed39bf679",
     "title": "prudencrose 香水 8ml 3個入り アトマイザー レビュー比較まとめ",
     "name": "prudencrose 香水 8ml 3個入り アトマイザー レビュー比較まとめ.md",
@@ -1981,10 +1981,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T14:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T19:28:12.052461+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ec333f2b-705f-4659-8276-8c0adcdf9fb2",
