@@ -2124,7 +2124,7 @@
   },
   {
     "id": "d7892fbe-0eff-4450-82f6-9690a8adcaf8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfe4f9bc25d1f431285fae5e826060b44",
     "title": "パナソニック NE-BS5E-K オーブンレンジ レビュー比較まとめ",
     "name": "パナソニック NE-BS5E-K オーブンレンジ レビュー比較まとめ.md",
@@ -2133,10 +2133,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T23:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T22:25:06.875519+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ce68ffa6-85a8-4cf5-8526-bce23f7b3914",
