@@ -1801,7 +1801,7 @@
   },
   {
     "id": "40272667-10a6-4f28-b9b0-8aacc77cd48d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s31e527c085fb453aaa162fe0f8477ba2",
     "title": "ZVTW 950W 業務用 タイマー搭載 360 度回転式 カラー・パーマ・トリートメント加熱機 ヘアドライヤー レビュ",
     "name": "ZVTW 950W 業務用 タイマー搭載 360 度回転式 カラー・パーマ・トリートメント加熱機 ヘアドライヤー レビュ.md",
@@ -1810,10 +1810,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T11:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T10:55:13.292273+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6c5aeb8a-d796-497d-bd12-c5b170af9b88",
