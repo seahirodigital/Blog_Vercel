@@ -1478,7 +1478,7 @@
   },
   {
     "id": "13c71588-e511-4c4f-9961-2cdbab70a2cf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s27dbcb9d97b94521895889b379738f23",
     "title": "パナソニック MC-NX700K-W 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-NX700K-W 掃除機 レビュー比較まとめ.md",
@@ -1487,10 +1487,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T03:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T03:10:01.695062+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8eb9253b-9b12-4c4c-99b4-4e56b74f5eff",
