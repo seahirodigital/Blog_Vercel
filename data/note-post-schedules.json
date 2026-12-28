@@ -1820,7 +1820,7 @@
   },
   {
     "id": "6c5aeb8a-d796-497d-bd12-c5b170af9b88",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sae2977e16c11475c8dc530b5c75c5bc8",
     "title": "roborock Qrevo L ロボット掃除機 レビュー比較まとめ",
     "name": "roborock Qrevo L ロボット掃除機 レビュー比較まとめ.md",
@@ -1829,10 +1829,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T11:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T11:10:28.160059+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "200c1505-9f10-43b1-9187-39d93049a0be",
