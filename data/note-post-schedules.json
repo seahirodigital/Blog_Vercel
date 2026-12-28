@@ -1934,7 +1934,7 @@
   },
   {
     "id": "23bc0806-8c2e-48ee-a924-5f4c64f1615f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0fb4578b724d44a59ba198b3e31ec365",
     "title": "LUNINO 掃除機 レビュー比較まとめ",
     "name": "LUNINO 掃除機 レビュー比較まとめ.md",
@@ -1943,10 +1943,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T13:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T13:10:22.015804+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "803054c5-197c-4a26-9b53-4de9c5b60d95",
