@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-28T09:55:41.187078+00:00",
+  "generatedAt": "2026-12-28T22:26:02.785865+00:00",
   "articleList": [
+    {
+      "id": "533583ed8c6571092b",
+      "url": "/articles/533583ed8c6571092b/",
+      "title": "【12/29(火)朝会LIVE】日経平均先物＋600円！大納会まで残り1営業日！閑散に売り無し！連休明けの米国市場でSOX指数反発！年末ラリーなるか？",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2rXOexvGSRE",
+      "thumbnail": "https://i.ytimg.com/vi/2rXOexvGSRE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T22:24:02.447556",
+      "recordedLabel": "2026.12.28 22:24",
+      "timeLabel": "2026.12.28 22:24",
+      "persons": [],
+      "lastModified": "2026-12-28T22:24:07Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sc770a32188164d359e5b5ad4a7bc9e8f"
+    },
     {
       "id": "594533a5669f9649fa",
       "url": "/articles/594533a5669f9649fa/",
@@ -14336,6 +14355,25 @@
     }
   ],
   "articles": {
+    "533583ed8c6571092b": {
+      "id": "533583ed8c6571092b",
+      "url": "/articles/533583ed8c6571092b/",
+      "title": "【12/29(火)朝会LIVE】日経平均先物＋600円！大納会まで残り1営業日！閑散に売り無し！連休明けの米国市場でSOX指数反発！年末ラリーなるか？",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2rXOexvGSRE",
+      "thumbnail": "https://i.ytimg.com/vi/2rXOexvGSRE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T22:24:02.447556",
+      "recordedLabel": "2026.12.28 22:24",
+      "timeLabel": "2026.12.28 22:24",
+      "persons": [],
+      "lastModified": "2026-12-28T22:24:07Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sc770a32188164d359e5b5ad4a7bc9e8f"
+    },
     "594533a5669f9649fa": {
       "id": "594533a5669f9649fa",
       "url": "/articles/594533a5669f9649fa/",
@@ -28674,7 +28712,7 @@
     {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
-      "latestAt": "2026-12-28T09:54:04.341275"
+      "latestAt": "2026-12-28T22:24:02.447556"
     },
     {
       "name": "イズミダイズム",
