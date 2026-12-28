@@ -1497,7 +1497,7 @@
   },
   {
     "id": "8eb9253b-9b12-4c4c-99b4-4e56b74f5eff",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s41f26c2f1bdc4621b5ebfa9164c05380",
     "title": "ECOVACS DEEBOT T90 OMNI ロボット掃除機 レビュー比較まとめ",
     "name": "ECOVACS DEEBOT T90 OMNI ロボット掃除機 レビュー比較まとめ.md",
@@ -1506,10 +1506,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T04:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T04:10:27.078139+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ad649705-700d-450f-9692-40d50115292f",
