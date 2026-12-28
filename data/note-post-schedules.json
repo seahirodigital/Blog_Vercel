@@ -1858,7 +1858,7 @@
   },
   {
     "id": "297acfba-b5a0-49ce-a455-5d03d2ee5de9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sef58c7a4ce3d4c6aa3ba800bba98caf4",
     "title": "シャープ(SHARP) オーブンレンジ 過熱水蒸気 スチームオーブンレンジ RE-S1100W スチームオーブン・レンジ",
     "name": "シャープ(SHARP) オーブンレンジ 過熱水蒸気 スチームオーブンレンジ RE-S1100W スチームオーブン・レンジ.md",
@@ -1867,10 +1867,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T12:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T11:55:05.442667+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "dd22f785-a507-43f8-a318-0b0857f7d539",
