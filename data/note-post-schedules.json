@@ -2067,7 +2067,7 @@
   },
   {
     "id": "f7ae2e43-8d48-4dec-85ee-331a56b80d99",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa0a4c4c821264235aea1b8841e347a00",
     "title": "Makita DF RDX レビュー比較まとめ",
     "name": "Makita DF RDX レビュー比較まとめ.md",
@@ -2076,10 +2076,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T16:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T19:36:28.069620+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ad82cac1-eaa4-47ad-b913-4941ae3499cb",
