@@ -1896,7 +1896,7 @@
   },
   {
     "id": "e1c5c660-e82d-4c46-b91d-1eaf7648dbdd",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s720d4888e8ab4e92ad0020af7c3a4939",
     "title": "パナソニック ビストロ スチームオーブンレンジ 30L ヘルツフリー NE-BS805-W スチームオーブン・レンジ レ",
     "name": "パナソニック ビストロ スチームオーブンレンジ 30L ヘルツフリー NE-BS805-W スチームオーブン・レンジ レ.md",
@@ -1905,10 +1905,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T13:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T12:33:48.056192+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5ed07e38-e55c-4258-b099-622cbdb31053",
