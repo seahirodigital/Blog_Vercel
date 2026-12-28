@@ -1,0 +1,139 @@
+openapi: 3.0.3
+info:
+  title: Blog Vercel Muse 予約 API
+  version: 1.0.0
+  description: Muse の予約操作用 API。記事フォルダは直下のみ取得し、投稿履歴が不明な記事は目視確認してください。
+servers:
+  - url: https://blog-vercel-dun.vercel.app
+security:
+  - bearerAuth: []
+paths:
+  /api/muse:
+    get:
+      summary: 記事候補、記事本文、または予約一覧を取得
+      parameters:
+        - in: query
+          name: resource
+          required: true
+          schema:
+            type: string
+            enum: [articles, article, reservations]
+        - in: query
+          name: account
+          schema:
+            type: string
+            enum: [blog_main, cookie, taishi]
+            default: blog_main
+        - in: query
+          name: folderPath
+          schema:
+            type: string
+          description: 記事ルート配下のフォルダ名。空欄はルート直下。
+        - in: query
+          name: status
+          schema:
+            type: string
+            enum: [candidate]
+        - in: query
+          name: limit
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+        - in: query
+          name: id
+          schema:
+            type: string
+      responses:
+        '200':
+          description: 記事、本文、または予約の JSON
+        '401':
+          description: 認証失敗
+    post:
+      summary: 予約を一括登録、または記事を簡易検査
+      parameters:
+        - in: query
+          name: resource
+          required: true
+          schema:
+            type: string
+            enum: [reservations, dry-run]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                requestId:
+                  type: string
+                  description: 予約ごとに一意。再送時は同じ値を使う。
+                noteTarget:
+                  type: string
+                  enum: [blog_main, cookie, taishi]
+                folderPath:
+                  type: string
+                startAt:
+                  type: string
+                  format: date-time
+                intervalMinutes:
+                  type: integer
+                  minimum: 1
+                  maximum: 1440
+                articleId:
+                  type: string
+                  description: dry-run で使用。
+                items:
+                  type: array
+                  maxItems: 50
+                  items:
+                    type: object
+                    required: [articleId]
+                    properties:
+                      articleId:
+                        type: string
+                      publishAt:
+                        type: string
+                        format: date-time
+                        description: タイムゾーン必須。省略時は開始日時と間隔で計算。
+      responses:
+        '200':
+          description: 結果。success と各予約状態を確認する。
+        '400':
+          description: 入力エラー
+        '401':
+          description: 認証失敗
+        '409':
+          description: 重複、履歴不明、または更新競合
+    delete:
+      summary: 投稿処理開始前の予約を取り消す
+      parameters:
+        - in: query
+          name: resource
+          required: true
+          schema:
+            type: string
+            enum: [reservations]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [reservationId]
+              properties:
+                reservationId:
+                  type: string
+                noteTarget:
+                  type: string
+                  default: blog_main
+      responses:
+        '200':
+          description: 取消結果
+        '409':
+          description: 投稿処理が始まっているため取消不可
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer

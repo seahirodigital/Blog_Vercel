@@ -6,7 +6,7 @@
  * DELETE /api/note-post        → 予約投稿をキャンセル
  */
 
-import { randomUUID } from 'crypto';
+import { randomUUID, createHash } from 'crypto';
 
 const GITHUB_API = 'https://api.github.com';
 const DEFAULT_NOTE_TARGET = 'blog_main';
@@ -226,28 +226,29 @@ async function readRepoFile(repo, token, path) {
 }
 
 async function syncReservationWorkflow(repo, token, schedules) {
-  const content = buildReservationWorkflow(schedules);
-  const current = await readRepoFile(repo, token, RESERVATION_WORKFLOW_PATH);
-  if (current.exists && current.content === content) {
-    return { updated: false, cronCount: generateReservationCrons(schedules).length };
+  let updated = false;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const source = await readSchedulesFile(repo, token);
+    const latest = source.exists ? source.schedules : schedules;
+    const content = buildReservationWorkflow(latest);
+    const current = await readRepoFile(repo, token, RESERVATION_WORKFLOW_PATH);
+    if (!current.exists || current.content !== content) {
+      const body = { message: 'Update note post reservation workflow', content: encodeContent(content) };
+      if (current.sha) body.sha = current.sha;
+      const response = await githubFetch(repo, token, `/contents/${encodeRepoPath(RESERVATION_WORKFLOW_PATH)}`, {
+        method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+      });
+      if (response.status === 409 || response.status === 422) continue;
+      if (!response.ok) {
+        const text = await response.text();
+        throw new Error(`予約専用Workflow更新失敗: ${response.status} ${text.slice(0, 300)}`);
+      }
+      updated = true;
+    }
+    const confirmed = await readSchedulesFile(repo, token);
+    if (confirmed.sha === source.sha) return { updated, cronCount: generateReservationCrons(latest).length };
   }
-
-  const body = {
-    message: 'Update note post reservation workflow',
-    content: encodeContent(content),
-  };
-  if (current.sha) body.sha = current.sha;
-
-  const response = await githubFetch(repo, token, `/contents/${encodeRepoPath(RESERVATION_WORKFLOW_PATH)}`, {
-    method: 'PUT',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(body),
-  });
-  if (!response.ok) {
-    const text = await response.text();
-    throw new Error(`予約専用Workflow更新失敗: ${response.status} ${text.slice(0, 300)}`);
-  }
-  return { updated: true, cronCount: generateReservationCrons(schedules).length };
+  throw new Error('予約一覧が更新されたため、予約監視の同期を再試行してください');
 }
 
 async function readGithubVariable(repo, token, name) {
@@ -281,13 +282,16 @@ async function loadSchedules(repo, token) {
   return variableSchedules;
 }
 
-async function saveSchedules(repo, token, schedules) {
+async function saveSchedules(repo, token, schedules, expectedSchedules = null) {
   const sorted = [...schedules].sort((a, b) => {
     const left = new Date(a.publishAt || 0).getTime();
     const right = new Date(b.publishAt || 0).getTime();
     return left - right;
   });
   const file = await readSchedulesFile(repo, token);
+  if (expectedSchedules && JSON.stringify(file.schedules) !== JSON.stringify(expectedSchedules)) {
+    throw new Error('予約一覧が更新されました。最新の一覧を確認して再試行してください');
+  }
   const body = {
     message: 'Update note post schedules',
     content: encodeContent(`${JSON.stringify(sorted, null, 2)}\n`),
@@ -384,6 +388,120 @@ function buildScheduleItems(ids, body, noteTarget) {
   });
 }
 
+export async function readMuseSchedules() {
+  const token = process.env.GITHUB_TOKEN;
+  if (!token) throw Object.assign(new Error('予約の保存先が設定されていません'), { statusCode: 503 });
+  const file = await readRepoFile(process.env.GITHUB_REPO || 'seahirodigital/Blog_Vercel', token, SCHEDULE_FILE_PATH);
+  if (!file.exists) throw Object.assign(new Error('予約ファイルが見つかりません'), { statusCode: 503 });
+  try {
+    const schedules = JSON.parse(file.content);
+    if (!Array.isArray(schedules)) throw new Error();
+    return schedules;
+  } catch {
+    throw Object.assign(new Error('予約ファイルを読み取れません'), { statusCode: 503 });
+  }
+}
+
+// Muse の予約は、読み込んだ版を条件に更新して二重登録と他の更新の消失を防ぐ。
+export async function createMuseReservations(body) {
+  const repo = process.env.GITHUB_REPO || 'seahirodigital/Blog_Vercel';
+  const token = process.env.GITHUB_TOKEN;
+  if (!token) throw Object.assign(new Error('予約の保存先が設定されていません'), { statusCode: 503 });
+  const requestId = String(body.requestId || '').trim();
+  if (!/^[a-zA-Z0-9_-]{1,100}$/.test(requestId)) throw Object.assign(new Error('requestId は英数字、ハイフン、アンダースコアで指定してください'), { statusCode: 400 });
+  const target = normalizeNoteTarget(body.noteTarget);
+  const input = body.items;
+  if (!Array.isArray(input) || input.length < 1 || input.length > 50) throw Object.assign(new Error('items は1〜50件で指定してください'), { statusCode: 400 });
+  const items = input.map(item => {
+    const articleId = String(item.articleId || '').trim();
+    const publishAt = String(item.publishAt || '').trim();
+    if (!articleId || !/^\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d(?:\.\d{1,3})?)?(?:Z|[+-]\d\d:\d\d)$/.test(publishAt) || !Number.isFinite(Date.parse(publishAt))) {
+      throw Object.assign(new Error('記事IDとタイムゾーン付き予約日時を指定してください'), { statusCode: 400 });
+    }
+    return { articleId, publishAt: new Date(publishAt).toISOString(), title: String(item.title || '').slice(0, 300), name: String(item.name || '').slice(0, 300), path: String(item.path || '').slice(0, 1000) };
+  });
+  if (new Set(items.map(item => item.articleId)).size !== items.length) throw Object.assign(new Error('同じ記事が複数指定されています'), { statusCode: 400 });
+  const fingerprint = createHash('sha256').update(JSON.stringify({ target, items })).digest('hex');
+  let created = [], saved = [], replay = false;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const file = await readRepoFile(repo, token, SCHEDULE_FILE_PATH);
+    if (!file.exists) throw Object.assign(new Error('予約ファイルが見つかりません'), { statusCode: 503 });
+    let existing;
+    try { existing = JSON.parse(file.content); if (!Array.isArray(existing)) throw new Error(); }
+    catch { throw Object.assign(new Error('予約ファイルを読み取れません'), { statusCode: 503 }); }
+    const previous = existing.filter(item => item.museRequestId === requestId);
+    if (previous.length) {
+      if (previous.some(item => item.museFingerprint !== fingerprint) || previous.length !== items.length) throw Object.assign(new Error('この requestId は別の予約に使用済みです'), { statusCode: 409 });
+      created = previous; saved = existing; replay = true; break;
+    }
+    if (items.some(item => Date.parse(item.publishAt) <= Date.now() + 60000)) throw Object.assign(new Error('予約日時は現在より1分以上後にしてください'), { statusCode: 400 });
+    for (const item of items) {
+      if (existing.some(entry => entry.fileId === item.articleId && (entry.noteTarget || DEFAULT_NOTE_TARGET) === target && entry.status !== 'cancelled')) {
+        throw Object.assign(new Error(`予約・投稿履歴の確認が必要です: ${item.articleId}`), { statusCode: 409 });
+      }
+    }
+    const now = new Date().toISOString();
+    created = items.map(item => ({
+      id: randomUUID(), status: 'scheduled', fileId: item.articleId, title: item.title,
+      name: item.name, path: item.path, noteTarget: target, noTopImage: false,
+      publishAt: item.publishAt, createdAt: now, queuedAt: '', publishedAt: '', publishedUrl: '', error: '',
+      museRequestId: requestId, museFingerprint: fingerprint,
+    }));
+    const direct = selectDirectDispatchItems(created);
+    saved = direct.length ? markSchedulesQueued([...existing, ...created], direct.map(item => item.id), RESERVATION_DIRECT_SOURCE) : [...existing, ...created];
+    saved.sort((a, b) => Date.parse(a.publishAt || 0) - Date.parse(b.publishAt || 0));
+    const response = await githubFetch(repo, token, `/contents/${encodeRepoPath(SCHEDULE_FILE_PATH)}`, {
+      method: 'PUT', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: 'Register Muse note reservations', sha: file.sha, content: encodeContent(`${JSON.stringify(saved, null, 2)}\n`) }),
+    });
+    if (response.status === 409 || response.status === 422) { saved = []; continue; }
+    if (!response.ok) throw Object.assign(new Error(`予約の保存に失敗しました: HTTP ${response.status}`), { statusCode: 503 });
+    created = created.map(item => saved.find(entry => entry.id === item.id));
+    break;
+  }
+  if (!saved.length) throw Object.assign(new Error('予約の更新が競合しました。同じ requestId で再試行してください'), { statusCode: 409 });
+  // 保存後に同期が失敗しても、同じ requestId の再送で同期を再試行できる。
+  await syncReservationWorkflow(repo, token, saved);
+  const dispatchFailures = [];
+  if (!replay) {
+    for (const item of created.filter(entry => entry.status === 'queued')) {
+      const result = await dispatchNotePostWorkflow(repo, token, item);
+      if (!result.success) dispatchFailures.push({ reservationId: item.id, error: result.error });
+    }
+  }
+  return { replay, created, dispatchFailures };
+}
+
+export async function cancelMuseReservation(id, account) {
+  const repo = process.env.GITHUB_REPO || 'seahirodigital/Blog_Vercel';
+  const token = process.env.GITHUB_TOKEN;
+  if (!token) throw Object.assign(new Error('予約の保存先が設定されていません'), { statusCode: 503 });
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const file = await readRepoFile(repo, token, SCHEDULE_FILE_PATH);
+    let schedules;
+    try { schedules = JSON.parse(file.content); if (!Array.isArray(schedules)) throw new Error(); }
+    catch { throw Object.assign(new Error('予約ファイルを読み取れません'), { statusCode: 503 }); }
+    const item = schedules.find(entry => entry.id === id && (entry.noteTarget || DEFAULT_NOTE_TARGET) === account);
+    if (!item) throw Object.assign(new Error('予約が見つかりません'), { statusCode: 404 });
+    if (item.status === 'cancelled') {
+      await syncReservationWorkflow(repo, token, schedules);
+      return { reservation: item, replay: true };
+    }
+    if (item.status !== 'scheduled') throw Object.assign(new Error('投稿処理が始まった予約は自動取消できません'), { statusCode: 409 });
+    const updated = { ...item, status: 'cancelled', cancelledAt: new Date().toISOString() };
+    const next = schedules.map(entry => entry.id === id ? updated : entry);
+    const response = await githubFetch(repo, token, `/contents/${encodeRepoPath(SCHEDULE_FILE_PATH)}`, {
+      method: 'PUT', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: 'Cancel Muse note reservation', sha: file.sha, content: encodeContent(`${JSON.stringify(next, null, 2)}\n`) }),
+    });
+    if (response.status === 409 || response.status === 422) continue;
+    if (!response.ok) throw Object.assign(new Error(`予約の取消に失敗しました: HTTP ${response.status}`), { statusCode: 503 });
+    await syncReservationWorkflow(repo, token, next);
+    return { reservation: updated, replay: false };
+  }
+  throw Object.assign(new Error('予約の更新が競合しました。再試行してください'), { statusCode: 409 });
+}
+
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, DELETE, OPTIONS');
@@ -430,7 +548,7 @@ export default async function handler(req, res) {
         cancelledIds.push(item.id);
         return { ...item, status: 'cancelled', cancelledAt };
       });
-      const saved = await saveSchedules(repo, githubToken, next);
+      const saved = await saveSchedules(repo, githubToken, next, schedules);
       const reservationWorkflow = await syncReservationWorkflow(repo, githubToken, saved);
       return res.status(200).json({
         success: true,
@@ -466,7 +584,7 @@ export default async function handler(req, res) {
       const prepared = directIds.length > 0
         ? markSchedulesQueued([...existing, ...items], directIds, RESERVATION_DIRECT_SOURCE)
         : [...existing, ...items];
-      let schedules = await saveSchedules(repo, githubToken, prepared);
+      let schedules = await saveSchedules(repo, githubToken, prepared, existing);
       let reservationWorkflow = await syncReservationWorkflow(repo, githubToken, schedules);
       const directDispatched = [];
       const directFailures = [];
@@ -494,6 +612,7 @@ export default async function handler(req, res) {
           schedules.map((item) => failureMap.has(item.id)
             ? { ...item, status: 'error', error: failureMap.get(item.id) }
             : item),
+          schedules,
         );
         reservationWorkflow = await syncReservationWorkflow(repo, githubToken, schedules);
       }
