@@ -2181,7 +2181,7 @@
   },
   {
     "id": "a6ac9a05-7792-4f2d-a169-edadea9823e1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9f8a92fae47e4e8caf47bd084a7f1f4b",
     "title": "シャープ ヘルシオ ホットクック KN-HT16E-R シャープ ヘルシオ ホットクック 無水鍋 レビュー比較まとめ",
     "name": "シャープ ヘルシオ ホットクック KN-HT16E-R シャープ ヘルシオ ホットクック 無水鍋 レビュー比較まとめ.md",
@@ -2190,10 +2190,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T00:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T23:32:38.625983+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "03cad5f8-31c3-4f2a-9d00-6e349aaad148",
