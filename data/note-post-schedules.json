@@ -1592,7 +1592,7 @@
   },
   {
     "id": "c69cd51c-6a51-4ec8-adb5-d7925e17716d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa4332dc8cdc84762b439fb05cc6624d7",
     "title": "Makita HR RMX レビュー比較まとめ",
     "name": "Makita HR RMX レビュー比較まとめ.md",
@@ -1601,10 +1601,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T07:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T07:10:28.584954+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e430efd6-33f2-4127-aa52-1db352a06b36",
