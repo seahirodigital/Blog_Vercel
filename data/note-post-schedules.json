@@ -1421,7 +1421,7 @@
   },
   {
     "id": "309c2cf4-c097-4708-b7ec-1836e9d6e412",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s82a6aff61ebf44e4981a619d8bd4443c",
     "title": "日立 PV-BH900SM K サイクロン式コードレス スティッククリーナー レビュー比較まとめ",
     "name": "日立 PV-BH900SM K サイクロン式コードレス スティッククリーナー レビュー比較まとめ.md",
@@ -1430,10 +1430,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T00:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T00:10:21.484683+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "66c2301f-ad2f-4163-8858-a188c6557252",
