@@ -1630,7 +1630,7 @@
   },
   {
     "id": "d474a331-669a-4364-8f73-0d96a1338c51",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scbab2d558854463ba6efe8a6b4fbd52d",
     "title": "日立 R-HWC49Y N フレンチドア 幅 日本製 大容量冷凍141L 鮮度長持ち 冷蔵室全段チルド レビュー比較まと",
     "name": "日立 R-HWC49Y N フレンチドア 幅 日本製 大容量冷凍141L 鮮度長持ち 冷蔵室全段チルド レビュー比較まと.md",
@@ -1639,10 +1639,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T08:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T07:55:55.927487+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1b082d65-3ebc-497f-94df-c631cf81ebf4",
