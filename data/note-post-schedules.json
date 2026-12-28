@@ -1763,7 +1763,7 @@
   },
   {
     "id": "785ce88f-9c9c-4a13-9b6f-fc770e087715",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc4a60f755d7f4375a81e1eb721c6d996",
     "title": "スイッチボット S30 ロボット掃除機 レビュー比較まとめ",
     "name": "スイッチボット S30 ロボット掃除機 レビュー比較まとめ.md",
@@ -1772,10 +1772,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T10:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T10:10:21.864655+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f0df5c56-f803-4454-a04e-ef319be420ef",
