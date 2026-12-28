@@ -1668,7 +1668,7 @@
   },
   {
     "id": "096510d2-1e22-4f8b-9716-812edfba2488",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa7f7db3918f14ef7a9e20741047ddcd5",
     "title": "Shark LC050JWHNC GlideClean コードレス掃除機 スティック クリーナー スティッククリーナー",
     "name": "Shark LC050JWHNC GlideClean コードレス掃除機 スティック クリーナー スティッククリーナー.md",
@@ -1677,10 +1677,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T09:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T08:33:27.720003+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "cb7446a9-73e6-48be-a27f-21fb35504fca",
