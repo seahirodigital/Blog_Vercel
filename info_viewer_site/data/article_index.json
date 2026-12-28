@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-28T09:27:33.426326+00:00",
+  "generatedAt": "2026-12-28T09:55:41.187078+00:00",
   "articleList": [
+    {
+      "id": "594533a5669f9649fa",
+      "url": "/articles/594533a5669f9649fa/",
+      "title": "【緊急速報】米軍がキューバを攻撃！日経平均−297円も明日から本格反転へ？光電融合・フィジカルAI・レアアース・サイバーセキュリティに注目！【12/28 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nslosxXYc2c",
+      "thumbnail": "https://i.ytimg.com/vi/nslosxXYc2c/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T09:54:04.341275",
+      "recordedLabel": "2026.12.28 09:54",
+      "timeLabel": "2026.12.28 09:54",
+      "persons": [],
+      "lastModified": "2026-12-28T09:54:07Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se5ea7cd8adce46b08d5ba18c1e3adfcf"
+    },
     {
       "id": "d27edfb1e5b51dbdda",
       "url": "/articles/d27edfb1e5b51dbdda/",
@@ -14317,6 +14336,25 @@
     }
   ],
   "articles": {
+    "594533a5669f9649fa": {
+      "id": "594533a5669f9649fa",
+      "url": "/articles/594533a5669f9649fa/",
+      "title": "【緊急速報】米軍がキューバを攻撃！日経平均−297円も明日から本格反転へ？光電融合・フィジカルAI・レアアース・サイバーセキュリティに注目！【12/28 夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nslosxXYc2c",
+      "thumbnail": "https://i.ytimg.com/vi/nslosxXYc2c/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-28T09:54:04.341275",
+      "recordedLabel": "2026.12.28 09:54",
+      "timeLabel": "2026.12.28 09:54",
+      "persons": [],
+      "lastModified": "2026-12-28T09:54:07Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se5ea7cd8adce46b08d5ba18c1e3adfcf"
+    },
     "d27edfb1e5b51dbdda": {
       "id": "d27edfb1e5b51dbdda",
       "url": "/articles/d27edfb1e5b51dbdda/",
@@ -28634,6 +28672,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-28T09:54:04.341275"
+    },
+    {
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-28T09:26:30.972751"
@@ -28642,11 +28685,6 @@
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-28T09:23:43.327942"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-27T23:42:42.584480"
     },
     {
       "name": "マーケットマスターズ",
