@@ -2143,7 +2143,7 @@
   },
   {
     "id": "ce68ffa6-85a8-4cf5-8526-bce23f7b3914",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se3db3e7a97074f2f8bdcb0b98a239945",
     "title": "日立 R-V38XL S まんなか野菜 レビュー比較まとめ",
     "name": "日立 R-V38XL S まんなか野菜 レビュー比較まとめ.md",
@@ -2152,10 +2152,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T23:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T22:55:20.997181+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "af30a2c7-67e9-4228-8ceb-e6526bc10e04",
