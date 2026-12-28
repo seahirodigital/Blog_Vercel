@@ -1706,7 +1706,7 @@
   },
   {
     "id": "b24ee959-29be-4117-9074-ade0dbe72bf8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbec09d6cdadd42b9bb7cac4bae1350d4",
     "title": "シャープ SJ-PW37R-H レビュー比較まとめ",
     "name": "シャープ SJ-PW37R-H レビュー比較まとめ.md",
@@ -1715,10 +1715,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T09:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T09:10:08.818056+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1d9ce589-de4d-4d33-8ae2-e06a9fba0afd",
