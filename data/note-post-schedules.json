@@ -2200,7 +2200,7 @@
   },
   {
     "id": "03cad5f8-31c3-4f2a-9d00-6e349aaad148",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s65ab828c6e7044e496353a712f94374f",
     "title": "Generic 5層ローリングサロントロリーカート レビュー比較まとめ",
     "name": "Generic 5層ローリングサロントロリーカート レビュー比較まとめ.md",
@@ -2209,10 +2209,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T00:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T23:55:26.552178+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "013d8f40-36a7-4599-b5a7-9e89c29d4f2d",
