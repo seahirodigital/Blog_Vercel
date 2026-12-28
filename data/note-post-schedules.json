@@ -1440,7 +1440,7 @@
   },
   {
     "id": "66c2301f-ad2f-4163-8858-a188c6557252",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9ce6ad11a63b4ec3ac567113995ee714",
     "title": "シャープ(SHARP) EC-HR8A1-B 掃除機 レビュー比較まとめ",
     "name": "シャープ(SHARP) EC-HR8A1-B 掃除機 レビュー比較まとめ.md",
@@ -1449,10 +1449,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T01:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T01:10:47.453212+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "31ed3fb2-2fd5-411b-9c79-3ed35a1973ee",
