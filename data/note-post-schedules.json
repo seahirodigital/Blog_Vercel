@@ -1516,7 +1516,7 @@
   },
   {
     "id": "ad649705-700d-450f-9692-40d50115292f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9f47ef4bdca94c489f6511f9aeba02c1",
     "title": "AQUAアクア AQR-S26R(N) レビュー比較まとめ",
     "name": "AQUAアクア AQR-S26R(N) レビュー比較まとめ.md",
@@ -1525,10 +1525,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-28T05:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-28T05:10:12.557638+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "440c2002-3c04-45cd-8317-472e5f8023cf",
