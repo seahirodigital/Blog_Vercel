@@ -2922,7 +2922,7 @@
   },
   {
     "id": "fe5b0f6b-b4e5-4a30-884e-4eaac560607b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s08c665c413a349259af963d4c1c93a27",
     "title": "シャープ KN-HW -W レビュー比較まとめ",
     "name": "シャープ KN-HW -W レビュー比較まとめ.md",
@@ -2931,10 +2931,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T14:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T13:55:35.857562+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c689b79d-3e24-4473-a63e-fc615da2b0cb",
