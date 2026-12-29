@@ -2219,7 +2219,7 @@
   },
   {
     "id": "013d8f40-36a7-4599-b5a7-9e89c29d4f2d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2e35ca17ca9846a98b4f84be39ec5284",
     "title": "日立 PV-BG300R H スティッククリーナー レビュー比較まとめ",
     "name": "日立 PV-BG300R H スティッククリーナー レビュー比較まとめ.md",
@@ -2228,10 +2228,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T00:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T00:10:45.585672+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8800fd06-8fd7-4021-8e05-eba6307745cd",
