@@ -2865,7 +2865,7 @@
   },
   {
     "id": "a73c27f8-71f5-49c3-ad0d-587f5109504a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0ffd2245fa764553b491f25ddf788245",
     "title": "Bio Ionic SMART-X ディフューザー付き ヘアドライヤー レビュー比較まとめ",
     "name": "Bio Ionic SMART-X ディフューザー付き ヘアドライヤー レビュー比較まとめ.md",
@@ -2874,10 +2874,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T13:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T12:55:41.869965+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fe9f97bb-4dd1-4317-8921-d06f2258b1c9",
