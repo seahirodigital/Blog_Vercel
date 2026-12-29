@@ -2561,7 +2561,7 @@
   },
   {
     "id": "c2896242-b3d9-403c-9f2e-dbaad16386cf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sae59a1a413594a3abc9ed0729aa29945",
     "title": "シャープ PLAINLY(プレーンリー) RE-WF231-W スチームオーブン・レンジ レビュー比較まとめ",
     "name": "シャープ PLAINLY(プレーンリー) RE-WF231-W スチームオーブン・レンジ レビュー比較まとめ.md",
@@ -2570,10 +2570,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T08:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T07:32:44.126783+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c82aebef-f038-4b62-a4dc-c362d078350c",
