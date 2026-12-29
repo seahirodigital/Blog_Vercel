@@ -2770,7 +2770,7 @@
   },
   {
     "id": "3f964f1f-f081-4528-98ee-004d0b4abbd9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s695e47dd09c04d5da0546c2e4ec598ea",
     "title": "Dyson(ダイソン) R1 Nurovi Dry RB07 D AM ロボット掃除機 レビュー比較まとめ",
     "name": "Dyson(ダイソン) R1 Nurovi Dry RB07 D AM ロボット掃除機 レビュー比較まとめ.md",
@@ -2779,10 +2779,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T11:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T11:10:02.269649+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "723e469b-22a8-4456-90ce-eb419c135c2d",
