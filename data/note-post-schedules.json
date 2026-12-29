@@ -2466,7 +2466,7 @@
   },
   {
     "id": "9f91b787-1091-4794-b220-3b91b62d6d8c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s942f472c9ca74f69a5bb0df97eeb238f",
     "title": "日立 R-HW62V N レビュー比較まとめ",
     "name": "日立 R-HW62V N レビュー比較まとめ.md",
@@ -2475,10 +2475,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T05:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T05:10:48.871756+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b71ba8ab-bcfb-47ec-b2cc-9034c3f0ed8e",
