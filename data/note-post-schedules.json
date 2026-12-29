@@ -3036,7 +3036,7 @@
   },
   {
     "id": "ad907232-e8b4-4755-9dc9-7d4c1d1da26f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sf4f4c28c68d741d9963ff92caaa59569",
     "title": "日立 PV-BG1000R W スティッククリーナー レビュー比較まとめ",
     "name": "日立 PV-BG1000R W スティッククリーナー レビュー比較まとめ.md",
@@ -3045,10 +3045,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T21:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T21:10:26.840742+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fc43a899-5f7a-4091-a54e-99cb8992cbe1",
