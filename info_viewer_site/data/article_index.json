@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-29T09:24:31.340421+00:00",
+  "generatedAt": "2026-12-29T10:56:12.272646+00:00",
   "articleList": [
+    {
+      "id": "58ce3c69cca9b3112d",
+      "url": "/articles/58ce3c69cca9b3112d/",
+      "title": "【日経平均＋808円！】やはり閑散に売り無し！いよいよ掉尾の一振か！？レアアース急騰！サイバーセキュリティ・光電融合・フィジカルAIに注目！明日は大納会！【夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=esDJHRpohOE",
+      "thumbnail": "https://i.ytimg.com/vi/esDJHRpohOE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-29T10:55:13.491391",
+      "recordedLabel": "2026.12.29 10:55",
+      "timeLabel": "2026.12.29 10:55",
+      "persons": [],
+      "lastModified": "2026-12-29T10:55:16Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s4e13c275ac73484c9a3b2b8eaac35da4"
+    },
     {
       "id": "28cefb448478d4139b",
       "url": "/articles/28cefb448478d4139b/",
@@ -14393,6 +14412,25 @@
     }
   ],
   "articles": {
+    "58ce3c69cca9b3112d": {
+      "id": "58ce3c69cca9b3112d",
+      "url": "/articles/58ce3c69cca9b3112d/",
+      "title": "【日経平均＋808円！】やはり閑散に売り無し！いよいよ掉尾の一振か！？レアアース急騰！サイバーセキュリティ・光電融合・フィジカルAIに注目！明日は大納会！【夜の振り返りLIVE】",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=esDJHRpohOE",
+      "thumbnail": "https://i.ytimg.com/vi/esDJHRpohOE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-29T10:55:13.491391",
+      "recordedLabel": "2026.12.29 10:55",
+      "timeLabel": "2026.12.29 10:55",
+      "persons": [],
+      "lastModified": "2026-12-29T10:55:16Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s4e13c275ac73484c9a3b2b8eaac35da4"
+    },
     "28cefb448478d4139b": {
       "id": "28cefb448478d4139b",
       "url": "/articles/28cefb448478d4139b/",
@@ -28786,6 +28824,11 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-29T10:55:13.491391"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-29T09:23:30.305493"
@@ -28794,11 +28837,6 @@
       "name": "イズミダイズム",
       "tab": "イズミダ",
       "latestAt": "2026-12-29T00:26:49.911863"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-28T22:24:02.447556"
     },
     {
       "name": "マーケットマスターズ",
