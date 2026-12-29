@@ -3112,7 +3112,7 @@
   },
   {
     "id": "81a185e1-c4a4-476d-b61e-f3a5864fd6cf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s637926d8dbd44de48a25a9a9b13fa718",
     "title": "Shark IW4171JCP コードレス掃除機 レビュー比較まとめ",
     "name": "Shark IW4171JCP コードレス掃除機 レビュー比較まとめ.md",
@@ -3121,10 +3121,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T23:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T23:10:12.590610+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0a65ddd7-0049-45f7-ba3d-667f6327a5d5",
