@@ -2618,7 +2618,7 @@
   },
   {
     "id": "3808dd4d-f82a-4f52-a4d8-5862e9c4c6bc",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s077018a4c3e34d7baed892f2496487e5",
     "title": "三菱電機 MR-MZ49N-H レビュー比較まとめ",
     "name": "三菱電機 MR-MZ49N-H レビュー比較まとめ.md",
@@ -2627,10 +2627,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T09:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T08:33:11.171367+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8debf0b0-b1ee-42f9-bd10-cb60eaf61a8e",
