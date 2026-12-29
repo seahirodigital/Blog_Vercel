@@ -3150,7 +3150,7 @@
   },
   {
     "id": "d2b88aa4-632e-4973-8a8a-1f634dcc9a66",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sdb497e97dbdf4c9b94650ab1f288c6e3",
     "title": "JOSBY レビュー比較まとめ",
     "name": "JOSBY レビュー比較まとめ.md",
@@ -3159,10 +3159,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T00:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T23:55:36.569912+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7b553201-ce75-49c4-8fe4-bc772bfe11d0",
