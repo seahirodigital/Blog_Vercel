@@ -2580,7 +2580,7 @@
   },
   {
     "id": "c82aebef-f038-4b62-a4dc-c362d078350c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8e639d5fe4834cfea2988140a8998737",
     "title": "日立 R-WXC74X X 6ドア フレンチドア スマートフォン レビュー比較まとめ",
     "name": "日立 R-WXC74X X 6ドア フレンチドア スマートフォン レビュー比較まとめ.md",
@@ -2589,10 +2589,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T08:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T07:55:07.519403+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "be67a223-86e1-48c2-a067-f1caa3a00f1e",
