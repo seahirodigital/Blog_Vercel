@@ -2428,7 +2428,7 @@
   },
   {
     "id": "32f51d24-37b5-4cff-94b1-9192abb06125",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd907646ff8c8489fa104c6445186e23b",
     "title": "日立 PV-BL50L N コードレスクリーナー 掃除機 レビュー比較まとめ",
     "name": "日立 PV-BL50L N コードレスクリーナー 掃除機 レビュー比較まとめ.md",
@@ -2437,10 +2437,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T04:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T04:10:02.874164+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "de7b7939-0249-4bd4-816b-759f4008b466",
