@@ -2352,7 +2352,7 @@
   },
   {
     "id": "aeffe446-cc39-4737-afb5-3d53bd63272a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se0bb74439e28452ca158f1a89f12f82f",
     "title": "UR.SALON ヘアドライヤー レビュー比較まとめ",
     "name": "UR.SALON ヘアドライヤー レビュー比較まとめ.md",
@@ -2361,10 +2361,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T03:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T02:55:58.095239+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8e957e28-5078-4a93-b706-4f5fb19471a8",
