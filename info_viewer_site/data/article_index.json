@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-28T22:26:02.785865+00:00",
+  "generatedAt": "2026-12-29T00:27:55.411983+00:00",
   "articleList": [
+    {
+      "id": "bad8d5388b8b22925e",
+      "url": "/articles/bad8d5388b8b22925e/",
+      "title": "1兆円の買収でレゾナックはどう変わったか | CFOに聞くAI半導体と経営改革【キーパーソンインタビュー】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9TzMCqx1oSE",
+      "thumbnail": "https://i.ytimg.com/vi/9TzMCqx1oSE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-29T00:26:49.911863",
+      "recordedLabel": "2026.12.29 00:26",
+      "timeLabel": "2026.12.29 00:26",
+      "persons": [],
+      "lastModified": "2026-12-29T00:26:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0fe113d2e02749d18ad11ab42c9b301e"
+    },
     {
       "id": "533583ed8c6571092b",
       "url": "/articles/533583ed8c6571092b/",
@@ -14355,6 +14374,25 @@
     }
   ],
   "articles": {
+    "bad8d5388b8b22925e": {
+      "id": "bad8d5388b8b22925e",
+      "url": "/articles/bad8d5388b8b22925e/",
+      "title": "1兆円の買収でレゾナックはどう変わったか | CFOに聞くAI半導体と経営改革【キーパーソンインタビュー】",
+      "channelName": "イズミダイズム",
+      "channelKey": "イズミダイズム",
+      "channelTab": "イズミダ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9TzMCqx1oSE",
+      "thumbnail": "https://i.ytimg.com/vi/9TzMCqx1oSE/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-29T00:26:49.911863",
+      "recordedLabel": "2026.12.29 00:26",
+      "timeLabel": "2026.12.29 00:26",
+      "persons": [],
+      "lastModified": "2026-12-29T00:26:53Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s0fe113d2e02749d18ad11ab42c9b301e"
+    },
     "533583ed8c6571092b": {
       "id": "533583ed8c6571092b",
       "url": "/articles/533583ed8c6571092b/",
@@ -28710,14 +28748,14 @@
   },
   "channels": [
     {
+      "name": "イズミダイズム",
+      "tab": "イズミダ",
+      "latestAt": "2026-12-29T00:26:49.911863"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-28T22:24:02.447556"
-    },
-    {
-      "name": "イズミダイズム",
-      "tab": "イズミダ",
-      "latestAt": "2026-12-28T09:26:30.972751"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
