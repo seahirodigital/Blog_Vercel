@@ -2675,7 +2675,7 @@
   },
   {
     "id": "b060d04a-1aea-4ae5-91f2-ef7360fa122f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s72c6eca93da344d7968b7eaf4ba3c762",
     "title": "Dyson(ダイソン) Dyson Supersonic Nural™ Shineヘア (HD16 VLP) ドライヤー",
     "name": "Dyson(ダイソン) Dyson Supersonic Nural™ Shineヘア (HD16 VLP) ドライヤー.md",
@@ -2684,10 +2684,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T10:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T09:33:04.294932+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a7df62a6-b820-4014-92a7-7d352a7e5c2d",
