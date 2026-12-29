@@ -2751,7 +2751,7 @@
   },
   {
     "id": "f469991f-df2a-48e6-95ea-781c0b5ade92",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc05d876624bc4c6cb6a9c080149aa8fd",
     "title": "象印マホービン 象印 自動調理なべ 最大6人分 EL-NS23-CA レビュー比較まとめ",
     "name": "象印マホービン 象印 自動調理なべ 最大6人分 EL-NS23-CA レビュー比較まとめ.md",
@@ -2760,10 +2760,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T11:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T10:55:11.478009+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3f964f1f-f081-4528-98ee-004d0b4abbd9",
