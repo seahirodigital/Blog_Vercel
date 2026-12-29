@@ -2979,7 +2979,7 @@
   },
   {
     "id": "0dff6849-9dad-43ed-bfe5-2b28d3ddf401",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa9f4056199174aabb1e7caec8ffa1949",
     "title": "パナソニック NE-MS4E-K オーブンレンジ レビュー比較まとめ",
     "name": "パナソニック NE-MS4E-K オーブンレンジ レビュー比較まとめ.md",
@@ -2988,10 +2988,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T15:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T14:55:23.788032+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "525dc50f-0048-4b26-9272-c956cd81d1a6",
