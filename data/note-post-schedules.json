@@ -2295,7 +2295,7 @@
   },
   {
     "id": "bf97f97b-5786-4409-9a79-37f8a5618928",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfc7fba9235314cb6aa623469099f4aac",
     "title": "HYQPALK ボディドライヤー ヘアドライヤー レビュー比較まとめ",
     "name": "HYQPALK ボディドライヤー ヘアドライヤー レビュー比較まとめ.md",
@@ -2304,10 +2304,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T02:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T01:55:38.475820+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f44eefd0-7e34-4be9-9ae2-d7b8612b91ee",
