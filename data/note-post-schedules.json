@@ -2827,7 +2827,7 @@
   },
   {
     "id": "173df5a3-2f34-4e0d-ab26-672e781e5da7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sadabf7fe2ec94ccea0c247c9abc4535c",
     "title": "roborock Qrevo Curv 2 Flow 水拭き両用 モップカバー搭載 ロボット掃除機 レビュー比較まとめ",
     "name": "roborock Qrevo Curv 2 Flow 水拭き両用 モップカバー搭載 ロボット掃除機 レビュー比較まとめ.md",
@@ -2836,10 +2836,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T12:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T12:10:03.446672+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9b55ed61-8d1f-402a-a992-cf8f6bcf7a09",
