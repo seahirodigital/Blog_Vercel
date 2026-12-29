@@ -2846,7 +2846,7 @@
   },
   {
     "id": "9b55ed61-8d1f-402a-a992-cf8f6bcf7a09",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8f13c6b94b624d29919ab5bb16864ae3",
     "title": "パナソニック NE-BS1300-RK ビストロ スチームオーブンレンジ レビュー比較まとめ",
     "name": "パナソニック NE-BS1300-RK ビストロ スチームオーブンレンジ レビュー比較まとめ.md",
@@ -2855,10 +2855,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T13:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T12:33:22.444773+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a73c27f8-71f5-49c3-ad0d-587f5109504a",
