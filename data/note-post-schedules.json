@@ -2998,7 +2998,7 @@
   },
   {
     "id": "525dc50f-0048-4b26-9272-c956cd81d1a6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7d56b54b80cc4fb0a4d85dcdcbb7c0f8",
     "title": "ASTRA 掃除機 レビュー比較まとめ",
     "name": "ASTRA 掃除機 レビュー比較まとめ.md",
@@ -3007,10 +3007,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T15:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T15:10:34.320500+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "571df0bc-b4e9-44a9-a7d8-bb574ffa9e53",
