@@ -2789,7 +2789,7 @@
   },
   {
     "id": "723e469b-22a8-4456-90ce-eb419c135c2d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9a551ad56a664091bd14393d51005920",
     "title": "T-Fal クックフォーミー 3L CY8701JP 電気圧力鍋 レビュー比較まとめ",
     "name": "T-Fal クックフォーミー 3L CY8701JP 電気圧力鍋 レビュー比較まとめ.md",
@@ -2798,10 +2798,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T12:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T11:33:22.711228+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a7ceb4b7-14dd-45e9-ac31-a1698cb4bd1b",
