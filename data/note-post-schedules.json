@@ -2941,7 +2941,7 @@
   },
   {
     "id": "c689b79d-3e24-4473-a63e-fc615da2b0cb",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0b3f1b36b5294681a507bf76e35cdbe8",
     "title": "ECOVACS DEEBOT N30 PLUS ロボット掃除機 レビュー比較まとめ",
     "name": "ECOVACS DEEBOT N30 PLUS ロボット掃除機 レビュー比較まとめ.md",
@@ -2950,10 +2950,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T14:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T14:10:53.694171+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "14bd9a2e-4c1e-4c21-9344-35ccc003940a",
