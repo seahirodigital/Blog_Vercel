@@ -3093,7 +3093,7 @@
   },
   {
     "id": "d2d2b726-9ba7-4038-b6d2-9f4b1fc64f3f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4ecc23e794b8437a94a1f490c06203bb",
     "title": "MORLU 低温調理器 レビュー比較まとめ",
     "name": "MORLU 低温調理器 レビュー比較まとめ.md",
@@ -3102,10 +3102,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T23:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T23:00:01.003157+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "81a185e1-c4a4-476d-b61e-f3a5864fd6cf",
