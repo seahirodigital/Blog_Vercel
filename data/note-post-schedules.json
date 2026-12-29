@@ -2637,7 +2637,7 @@
   },
   {
     "id": "8debf0b0-b1ee-42f9-bd10-cb60eaf61a8e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s31101090d69944e2a7a03cf03ab98546",
     "title": "リファ ReFa BEAUTECH DRYER SMART W ドライヤー レビュー比較まとめ",
     "name": "リファ ReFa BEAUTECH DRYER SMART W ドライヤー レビュー比較まとめ.md",
@@ -2646,10 +2646,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T09:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T08:55:31.348640+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "249130d6-f249-4fd4-bfe3-18ca2413d0d3",
