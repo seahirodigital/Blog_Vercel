@@ -2447,7 +2447,7 @@
   },
   {
     "id": "de7b7939-0249-4bd4-816b-759f4008b466",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s31e2ee7435ea4449b0b3b9e6c800ac12",
     "title": "Generic FloorStanding スタンド 高耐久ベース付き 丈夫で錆びにくい多機能デザイン 美容院やご家庭用",
     "name": "Generic FloorStanding スタンド 高耐久ベース付き 丈夫で錆びにくい多機能デザイン 美容院やご家庭用.md",
@@ -2456,10 +2456,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T05:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T04:33:18.203067+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9f91b787-1091-4794-b220-3b91b62d6d8c",
