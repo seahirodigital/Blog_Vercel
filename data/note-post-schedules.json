@@ -2371,7 +2371,7 @@
   },
   {
     "id": "8e957e28-5078-4a93-b706-4f5fb19471a8",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7607a55bba144b7fafa4492bfac7dbae",
     "title": "dreame D20 Plus ロボット掃除機 レビュー比較まとめ",
     "name": "dreame D20 Plus ロボット掃除機 レビュー比較まとめ.md",
@@ -2380,10 +2380,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T03:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T03:10:12.131357+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9951c6c9-f6d5-4e45-8d19-eb6bd72ad7a3",
