@@ -2485,7 +2485,7 @@
   },
   {
     "id": "b71ba8ab-bcfb-47ec-b2cc-9034c3f0ed8e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfa313ca83d0c4e8ba0d28ad705d8aab3",
     "title": "Makita HR171DRGX レビュー比較まとめ",
     "name": "Makita HR171DRGX レビュー比較まとめ.md",
@@ -2494,10 +2494,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T06:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T06:10:07.851542+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "87ebbdf9-1fcb-4a17-ab36-fd82fef8a332",
