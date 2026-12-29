@@ -2409,7 +2409,7 @@
   },
   {
     "id": "553edb76-7b62-4a5d-86dd-f6f225c87e77",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc0ded742ed004d9787842712721a055f",
     "title": "日立 BD-SV120KL W 洗濯乾燥機 レビュー比較まとめ",
     "name": "日立 BD-SV120KL W 洗濯乾燥機 レビュー比較まとめ.md",
@@ -2418,10 +2418,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T04:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T03:55:47.463555+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "32f51d24-37b5-4cff-94b1-9192abb06125",
