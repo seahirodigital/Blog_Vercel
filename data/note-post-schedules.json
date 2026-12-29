@@ -2390,7 +2390,7 @@
   },
   {
     "id": "9951c6c9-f6d5-4e45-8d19-eb6bd72ad7a3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s37c431cdd6fa40059f798f825fd58d51",
     "title": "KINUJO ヘアドライヤー レビュー比較まとめ",
     "name": "KINUJO ヘアドライヤー レビュー比較まとめ.md",
@@ -2399,10 +2399,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T04:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T03:33:29.697310+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "553edb76-7b62-4a5d-86dd-f6f225c87e77",
