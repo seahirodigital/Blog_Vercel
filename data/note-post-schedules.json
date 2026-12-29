@@ -2314,7 +2314,7 @@
   },
   {
     "id": "f44eefd0-7e34-4be9-9ae2-d7b8612b91ee",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0451c4e78fec463c9f2b59179ed070f8",
     "title": "ECOVACS WINBOT W2S PRO レビュー比較まとめ",
     "name": "ECOVACS WINBOT W2S PRO レビュー比較まとめ.md",
@@ -2323,10 +2323,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T02:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T02:10:55.803439+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ff44b9a2-54e5-4b15-80d3-64ec8e7bb621",
