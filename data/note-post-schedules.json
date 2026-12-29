@@ -2542,7 +2542,7 @@
   },
   {
     "id": "c3893bda-3457-47e6-9f66-f5656e8eb340",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7730d17d0ebf4dee9968950578a755fb",
     "title": "ECOVACS T90 OMNI ロボット掃除機 レビュー比較まとめ",
     "name": "ECOVACS T90 OMNI ロボット掃除機 レビュー比較まとめ.md",
@@ -2551,10 +2551,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T07:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T07:10:18.049956+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c2896242-b3d9-403c-9f2e-dbaad16386cf",
