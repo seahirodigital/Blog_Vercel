@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-29T10:56:12.272646+00:00",
+  "generatedAt": "2026-12-29T22:24:47.167947+00:00",
   "articleList": [
+    {
+      "id": "bd54910d141a0b8ef4",
+      "url": "/articles/bd54910d141a0b8ef4/",
+      "title": "【12/30 朝会LIVE】2026年大納会！今年最後の生配信！視聴者の皆様に大感謝！日経平均6万円台で締めくくれるか？サイバーセキュリティ・レアアースに注目！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ox5L94fZRxM",
+      "thumbnail": "https://i.ytimg.com/vi/Ox5L94fZRxM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-29T22:23:44.792644",
+      "recordedLabel": "2026.12.29 22:23",
+      "timeLabel": "2026.12.29 22:23",
+      "persons": [],
+      "lastModified": "2026-12-29T22:23:48Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sbb75edad865d4e108266bfddcfb0aeb2"
+    },
     {
       "id": "58ce3c69cca9b3112d",
       "url": "/articles/58ce3c69cca9b3112d/",
@@ -14412,6 +14431,25 @@
     }
   ],
   "articles": {
+    "bd54910d141a0b8ef4": {
+      "id": "bd54910d141a0b8ef4",
+      "url": "/articles/bd54910d141a0b8ef4/",
+      "title": "【12/30 朝会LIVE】2026年大納会！今年最後の生配信！視聴者の皆様に大感謝！日経平均6万円台で締めくくれるか？サイバーセキュリティ・レアアースに注目！",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Ox5L94fZRxM",
+      "thumbnail": "https://i.ytimg.com/vi/Ox5L94fZRxM/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-29T22:23:44.792644",
+      "recordedLabel": "2026.12.29 22:23",
+      "timeLabel": "2026.12.29 22:23",
+      "persons": [],
+      "lastModified": "2026-12-29T22:23:48Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!sbb75edad865d4e108266bfddcfb0aeb2"
+    },
     "58ce3c69cca9b3112d": {
       "id": "58ce3c69cca9b3112d",
       "url": "/articles/58ce3c69cca9b3112d/",
@@ -28826,7 +28864,7 @@
     {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
-      "latestAt": "2026-12-29T10:55:13.491391"
+      "latestAt": "2026-12-29T22:23:44.792644"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
