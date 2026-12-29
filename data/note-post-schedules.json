@@ -2732,7 +2732,7 @@
   },
   {
     "id": "0cee3ca1-5f7e-41b2-9dc0-4a2d1ce26181",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9864f76f825a4c75a298bc04c2e0b6cf",
     "title": "パナソニック NE-BS605-W スチームオーブンレンジ ビストロ レビュー比較まとめ",
     "name": "パナソニック NE-BS605-W スチームオーブンレンジ ビストロ レビュー比較まとめ.md",
@@ -2741,10 +2741,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T11:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T10:32:52.630709+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f469991f-df2a-48e6-95ea-781c0b5ade92",
