@@ -2504,7 +2504,7 @@
   },
   {
     "id": "87ebbdf9-1fcb-4a17-ab36-fd82fef8a332",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd14ba5e7149a47c29bf73e386fafc9f0",
     "title": "IRON BILL ミニ アトマイザー 香水 トラベル 詰め替え可能ボトル ポータブルスプレーボトル レビュー比較まとめ",
     "name": "IRON BILL ミニ アトマイザー 香水 トラベル 詰め替え可能ボトル ポータブルスプレーボトル レビュー比較まとめ.md",
@@ -2513,10 +2513,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T07:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T06:25:28.875118+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6bce5346-d2a1-479a-91ca-10b01fecec5b",
