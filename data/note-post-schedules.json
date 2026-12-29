@@ -2333,7 +2333,7 @@
   },
   {
     "id": "ff44b9a2-54e5-4b15-80d3-64ec8e7bb621",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saf39a9cf5d0b4ec5a4d00a9a48f31e1e",
     "title": "パナソニック MC-SB65J-HC 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-SB65J-HC 掃除機 レビュー比較まとめ.md",
@@ -2342,10 +2342,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T03:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T02:33:17.694761+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "aeffe446-cc39-4737-afb5-3d53bd63272a",
