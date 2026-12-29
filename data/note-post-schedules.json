@@ -3017,7 +3017,7 @@
   },
   {
     "id": "571df0bc-b4e9-44a9-a7d8-bb574ffa9e53",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5d75e7f311d94f649651ff1620644239",
     "title": "Temaku コードレス掃除機 レビュー比較まとめ",
     "name": "Temaku コードレス掃除機 レビュー比較まとめ.md",
@@ -3026,10 +3026,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T16:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T16:10:09.528144+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ad907232-e8b4-4755-9dc9-7d4c1d1da26f",
