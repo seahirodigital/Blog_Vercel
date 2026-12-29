@@ -2808,7 +2808,7 @@
   },
   {
     "id": "a7ceb4b7-14dd-45e9-ac31-a1698cb4bd1b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s79d75c415743450eb8760f4bb5498db5",
     "title": "ノーブランド品 Smart Auto Cooker 自動電気調理鍋 AX-C1BN AINX アイネクス 自動調理鍋 レ",
     "name": "ノーブランド品 Smart Auto Cooker 自動電気調理鍋 AX-C1BN AINX アイネクス 自動調理鍋 レ.md",
@@ -2817,10 +2817,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T12:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T11:55:45.755069+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "173df5a3-2f34-4e0d-ab26-672e781e5da7",
