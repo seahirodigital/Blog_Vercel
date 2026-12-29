@@ -2656,7 +2656,7 @@
   },
   {
     "id": "249130d6-f249-4fd4-bfe3-18ca2413d0d3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0f85a4957c604af8bebe9c4274ecb634",
     "title": "アイロボット ルンバ980 ロボット掃除機 レビュー比較まとめ",
     "name": "アイロボット ルンバ980 ロボット掃除機 レビュー比較まとめ.md",
@@ -2665,10 +2665,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T09:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T09:10:45.592674+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b060d04a-1aea-4ae5-91f2-ef7360fa122f",
