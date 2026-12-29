@@ -3131,7 +3131,7 @@
   },
   {
     "id": "0a65ddd7-0049-45f7-ba3d-667f6327a5d5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s11c0faa3c79c42118d34d0a1e782808b",
     "title": "Ketomi 多機能家庭用炊飯器 炒め物 調理 ご飯の炊き出しなど 家庭用にも業務用にも適しています (110V) 多機",
     "name": "Ketomi 多機能家庭用炊飯器 炒め物 調理 ご飯の炊き出しなど 家庭用にも業務用にも適しています (110V) 多機.md",
@@ -3140,10 +3140,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T00:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T23:33:24.400677+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d2b88aa4-632e-4973-8a8a-1f634dcc9a66",
