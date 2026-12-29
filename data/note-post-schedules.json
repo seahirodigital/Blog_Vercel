@@ -2903,7 +2903,7 @@
   },
   {
     "id": "fd80f145-df40-43cf-8ccc-2cba8a6b7b3f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s76ab8cfbb7314ff99fa50e34d7eb3502",
     "title": "Guremi 自動調理機 レビュー比較まとめ",
     "name": "Guremi 自動調理機 レビュー比較まとめ.md",
@@ -2912,10 +2912,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T14:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T13:33:13.467894+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fe5b0f6b-b4e5-4a30-884e-4eaac560607b",
