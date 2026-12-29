@@ -2960,7 +2960,7 @@
   },
   {
     "id": "14bd9a2e-4c1e-4c21-9344-35ccc003940a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se4b118ff4424407e9b4c3df3c0c4fb95",
     "title": "Dyson V12 Detect Slim Fluffy レビュー比較まとめ",
     "name": "Dyson V12 Detect Slim Fluffy レビュー比較まとめ.md",
@@ -2969,10 +2969,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-29T15:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-29T14:33:10.051838+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0dff6849-9dad-43ed-bfe5-2b28d3ddf401",
