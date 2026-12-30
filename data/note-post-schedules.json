@@ -3891,7 +3891,7 @@
   },
   {
     "id": "5f7d9e65-bc95-4174-b65a-53f0cb27aaf6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sda392c62d097451ebb6b34d5cc1c4482",
     "title": "Dyson V12 Detect Slim Fluffyコードレススティック掃除機 レビュー比較まとめ",
     "name": "Dyson V12 Detect Slim Fluffyコードレススティック掃除機 レビュー比較まとめ.md",
@@ -3900,10 +3900,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T14:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T14:10:48.858623+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6d1b5f89-e19f-4f90-9220-4bd76506ae1b",
