@@ -4081,7 +4081,7 @@
   },
   {
     "id": "dd17b549-a74a-4344-93ee-c3068ce1f60a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0f08a200464c425495e342772d8014b9",
     "title": "東芝 GR-V36SC(KZ) レビュー比較まとめ",
     "name": "東芝 GR-V36SC(KZ) レビュー比較まとめ.md",
@@ -4090,10 +4090,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T00:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T23:33:08.231566+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "afb2c522-7676-47e6-881d-b5c7f1f5213e",
