@@ -4024,7 +4024,7 @@
   },
   {
     "id": "d2935e94-e43b-45d0-87ef-fde49c3821c0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se26293ae4508411c93922aebad9c5e1b",
     "title": "ZVGT オートクッカー 電気調理中華鍋チャーハン機 多機能自動調理機 レビュー比較まとめ",
     "name": "ZVGT オートクッカー 電気調理中華鍋チャーハン機 多機能自動調理機 レビュー比較まとめ.md",
@@ -4033,10 +4033,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T23:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T22:25:53.301363+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "169ff59c-545f-4c1c-af41-cbb319ebf3a7",
