@@ -3492,7 +3492,7 @@
   },
   {
     "id": "f17899eb-a618-41f6-a895-e3709b96a93a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s709b2177211b46f59b8a4cebe2232d3e",
     "title": "Edifier WH950NB Proレビュー比較まとめ",
     "name": "20261221_1729_2万円台で全てに対応したフラッグシップヘッドホン「EDIFIER  WH950NB Pro」を試す.md",
@@ -3501,10 +3501,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T07:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T07:10:22.502312+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "caaad859-2e79-4dee-80cc-a73ebbdfd5d4",
