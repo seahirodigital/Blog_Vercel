@@ -3834,7 +3834,7 @@
   },
   {
     "id": "14ae7043-aba4-4ce5-a9d1-ef989c34af99",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb8a1d45217b844f8b327a0178131f223",
     "title": "HiKOKI DH40SC ハンマドリル レビュー比較まとめ",
     "name": "HiKOKI DH40SC ハンマドリル レビュー比較まとめ.md",
@@ -3843,10 +3843,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T13:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T13:10:20.996842+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "28c660d7-60d9-46b0-b4da-1fc7f3ae10f9",
