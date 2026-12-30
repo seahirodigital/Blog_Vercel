@@ -3473,7 +3473,7 @@
   },
   {
     "id": "0603f95e-58c4-4c14-b772-db1e8f49ad43",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8a8b4df480d848df8970b65066eb8969",
     "title": "リファ BEAUTECH DRYER BX ドライヤー レビュー比較まとめ",
     "name": "リファ BEAUTECH DRYER BX ドライヤー レビュー比較まとめ.md",
@@ -3482,10 +3482,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T07:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T06:55:07.348060+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f17899eb-a618-41f6-a895-e3709b96a93a",
