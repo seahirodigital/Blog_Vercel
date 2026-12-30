@@ -3758,7 +3758,7 @@
   },
   {
     "id": "31b048f4-c323-48cd-be21-895a2a26959f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7b9060370a5d4fc3a947909b99c6dd36",
     "title": "Shark EVOPOWER SYSTEM iQ CS851J 掃除機 レビュー比較まとめ",
     "name": "Shark EVOPOWER SYSTEM iQ CS851J 掃除機 レビュー比較まとめ.md",
@@ -3767,10 +3767,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T12:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T11:55:39.490581+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "19068ffb-bd80-426c-a046-68d2f6b3a521",
