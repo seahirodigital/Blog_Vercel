@@ -3625,7 +3625,7 @@
   },
   {
     "id": "af0acd50-7431-4c35-b7f3-5474633b5458",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saa3428d49cd0404088c32a14213ba0e5",
     "title": "アデランス ヘアリプロ KAMIGA N-LED Sonic ドライヤー レビュー比較まとめ",
     "name": "アデランス ヘアリプロ KAMIGA N-LED Sonic ドライヤー レビュー比較まとめ.md",
@@ -3634,10 +3634,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T10:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T09:33:27.418167+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9286bf0e-f23c-4407-af6a-27718676d777",
