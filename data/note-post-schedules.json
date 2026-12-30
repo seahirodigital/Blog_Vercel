@@ -3321,7 +3321,7 @@
   },
   {
     "id": "f47a8b48-ae8b-4f02-9a76-086dc0aef0d1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd1f97c1e75c64edcbb4f8f2823c942b1",
     "title": "RAYCOP(レイコップ) RGN2-300 コードレス掃除機 レビュー比較まとめ",
     "name": "RAYCOP(レイコップ) RGN2-300 コードレス掃除機 レビュー比較まとめ.md",
@@ -3330,10 +3330,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T03:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T03:10:31.822211+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c16b3e5a-85fd-47c6-8398-8fb98183814e",
