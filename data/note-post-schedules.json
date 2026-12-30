@@ -3701,7 +3701,7 @@
   },
   {
     "id": "70f412c7-be98-4fb2-a78d-ef1e3216af3c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc977688a0c574d2eaf76eb45fc53e989",
     "title": "日立 CV-SP300L N 掃除機 レビュー比較まとめ",
     "name": "日立 CV-SP300L N 掃除機 レビュー比較まとめ.md",
@@ -3710,10 +3710,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T11:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T10:55:09.745253+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "de60e83a-58bf-4db2-8131-05e013b4ea21",
