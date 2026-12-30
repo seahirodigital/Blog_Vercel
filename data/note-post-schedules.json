@@ -3283,7 +3283,7 @@
   },
   {
     "id": "25a11029-bd23-4f00-821c-36dbc37db98f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0ba9379ed91c4e7198ad9e92087f5065",
     "title": "シャープ SHARP 冷蔵庫 SJ-D14D-W レビュー比較まとめ",
     "name": "シャープ SHARP 冷蔵庫 SJ-D14D-W レビュー比較まとめ.md",
@@ -3292,10 +3292,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T03:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T02:32:54.240728+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "cc11c496-1072-47bc-b107-45fc55b6a88c",
