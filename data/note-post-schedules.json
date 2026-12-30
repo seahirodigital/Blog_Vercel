@@ -3207,7 +3207,7 @@
   },
   {
     "id": "82e60b47-bf26-43d3-9eea-aef722ed5bd5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s73b563b52a99455abb828b98781d95ba",
     "title": "dreame L10s Ultra Gen2 ロボット掃除機 レビュー比較まとめ",
     "name": "dreame L10s Ultra Gen2 ロボット掃除機 レビュー比較まとめ.md",
@@ -3216,10 +3216,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T01:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T01:10:18.998369+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0d858879-e0a1-4ef7-9984-1e3ff299bb17",
