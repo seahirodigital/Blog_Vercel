@@ -3796,7 +3796,7 @@
   },
   {
     "id": "5578f39f-77cb-4ea0-8ffd-50ddef1fd734",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se6554ebff97a48a7b98390dc9ac8e8eb",
     "title": "パナソニック NA-LX125CR-W ドラム式洗濯乾燥機 レビュー比較まとめ",
     "name": "パナソニック NA-LX125CR-W ドラム式洗濯乾燥機 レビュー比較まとめ.md",
@@ -3805,10 +3805,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T13:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T12:33:00.159917+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7903a368-6be7-4a6a-a896-dc3d0cc401e2",
