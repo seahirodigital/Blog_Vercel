@@ -3986,7 +3986,7 @@
   },
   {
     "id": "ed6a20bd-f8ef-4012-84b8-ea292926c831",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s175a6c9eedb64139a72a39cca028df72",
     "title": "YIEEC 掃除機 レビュー比較まとめ",
     "name": "YIEEC 掃除機 レビュー比較まとめ.md",
@@ -3995,10 +3995,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T21:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T21:10:16.692638+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2ca10b8c-bc20-45fa-bd4a-97ff1141c9af",
