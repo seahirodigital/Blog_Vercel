@@ -3910,7 +3910,7 @@
   },
   {
     "id": "6d1b5f89-e19f-4f90-9220-4bd76506ae1b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6e9e8cfc76b14e6b9b1e48fbf007d3da",
     "title": "東芝 HTR-PZ3(G) オーブントースター レビュー比較まとめ",
     "name": "東芝 HTR-PZ3(G) オーブントースター レビュー比較まとめ.md",
@@ -3919,10 +3919,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T15:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T14:33:00.030751+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "409775b3-2431-48a6-8a0c-12adbe9a26a5",
