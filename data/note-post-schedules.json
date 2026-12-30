@@ -3397,7 +3397,7 @@
   },
   {
     "id": "40f8762f-ca8b-4f1d-bb61-960dc9f8e27f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd650db62776e4b8d886e5426bf0c93f9",
     "title": "パナソニック MC-NX810KM-W マイクロミスト からまないブラシ LEDライト 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-NX810KM-W マイクロミスト からまないブラシ LEDライト 掃除機 レビュー比較まとめ.md",
@@ -3406,10 +3406,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T05:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T04:32:46.341618+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "27a5529a-2635-4d45-8504-850ca7f9a75e",
