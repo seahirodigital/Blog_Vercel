@@ -3188,7 +3188,7 @@
   },
   {
     "id": "1df4bb7e-ef0c-47b4-8c7d-bb3f4500154d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s854d024b7a694e55873763cf334c7f34",
     "title": "シャープ ES8XS1HL 洗濯機 レビュー比較まとめ",
     "name": "シャープ ES8XS1HL 洗濯機 レビュー比較まとめ.md",
@@ -3197,10 +3197,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T01:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T00:32:57.348053+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "82e60b47-bf26-43d3-9eea-aef722ed5bd5",
