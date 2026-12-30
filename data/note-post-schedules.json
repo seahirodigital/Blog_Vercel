@@ -3416,7 +3416,7 @@
   },
   {
     "id": "27a5529a-2635-4d45-8504-850ca7f9a75e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb219b406e99346f89362971747906713",
     "title": "アイロボット ルンバ(Roomba) Plus 415 Combo ロボット掃除機 レビュー比較まとめ",
     "name": "アイロボット ルンバ(Roomba) Plus 415 Combo ロボット掃除機 レビュー比較まとめ.md",
@@ -3425,10 +3425,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T05:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T05:10:23.231039+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ea0964ed-4bd1-4bfe-a8ea-8d1fdc66ceb5",
