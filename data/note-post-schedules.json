@@ -3720,7 +3720,7 @@
   },
   {
     "id": "de60e83a-58bf-4db2-8131-05e013b4ea21",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s89cf75f79e3c45ab8cc38ad391ccc51c",
     "title": "パナソニック EZ1DD2J18D-R ドリルドライバー レビュー比較まとめ",
     "name": "パナソニック EZ1DD2J18D-R ドリルドライバー レビュー比較まとめ.md",
@@ -3729,10 +3729,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T11:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T11:10:20.421963+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "75cad6dc-45a1-4c76-baf8-d29a62695078",
