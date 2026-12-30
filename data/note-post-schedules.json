@@ -4062,7 +4062,7 @@
   },
   {
     "id": "83c0d5db-0708-417f-b306-acbba603c2a2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s31b73f8412f84c4a81f5aaa9029b8ebf",
     "title": "DJI ROMO S ロボット掃除機 レビュー比較まとめ",
     "name": "DJI ROMO S ロボット掃除機 レビュー比較まとめ.md",
@@ -4071,10 +4071,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T23:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T23:10:27.076049+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "dd17b549-a74a-4344-93ee-c3068ce1f60a",
