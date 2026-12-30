@@ -3853,7 +3853,7 @@
   },
   {
     "id": "28c660d7-60d9-46b0-b4da-1fc7f3ae10f9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s148f93add5f142c190d2816e69923fb8",
     "title": "パナソニック EZ37A5LJ1F-W 充電サイクロン式クリーナー スティッククリーナー ハンディクリーナー 掃除機 レ",
     "name": "パナソニック EZ37A5LJ1F-W 充電サイクロン式クリーナー スティッククリーナー ハンディクリーナー 掃除機 レ.md",
@@ -3862,10 +3862,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T14:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T13:33:11.873846+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "38fd0206-cd6b-44bd-a331-ae7a38e24183",
