@@ -3454,7 +3454,7 @@
   },
   {
     "id": "4cbdb063-68b0-4c34-86e8-c366fa0c233f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s46d840980b074df48e0f73cdcb801fc9",
     "title": "Dyson Digital Slim Origin (SV57OR AM) レビュー比較まとめ",
     "name": "Dyson Digital Slim Origin (SV57OR AM) レビュー比較まとめ.md",
@@ -3463,10 +3463,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T07:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T06:25:42.473596+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0603f95e-58c4-4c14-b772-db1e8f49ad43",
