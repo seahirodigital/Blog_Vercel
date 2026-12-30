@@ -3815,7 +3815,7 @@
   },
   {
     "id": "7903a368-6be7-4a6a-a896-dc3d0cc401e2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc90c7ded6dda4d329b39318cf841adeb",
     "title": "専門医療機器 レビュー比較まとめ",
     "name": "専門医療機器 レビュー比較まとめ.md",
@@ -3824,10 +3824,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T13:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T12:55:12.041138+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "14ae7043-aba4-4ce5-a9d1-ef989c34af99",
