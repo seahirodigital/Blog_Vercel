@@ -3682,7 +3682,7 @@
   },
   {
     "id": "983b423a-f0a7-410d-93c4-fd53190fb421",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scf318e5023354082afc428a75eba0901",
     "title": "東芝 GR-W K(WU) レビュー比較まとめ",
     "name": "東芝 GR-W K(WU) レビュー比較まとめ.md",
@@ -3691,10 +3691,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T11:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T10:32:58.096157+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "70f412c7-be98-4fb2-a78d-ef1e3216af3c",
