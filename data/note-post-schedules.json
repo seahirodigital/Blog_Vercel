@@ -3340,7 +3340,7 @@
   },
   {
     "id": "c16b3e5a-85fd-47c6-8398-8fb98183814e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3abf0b86ef9f47a897e861973f48931d",
     "title": "アイリスオーヤマ Chef Chao 自動調理鍋 レビュー比較まとめ",
     "name": "アイリスオーヤマ Chef Chao 自動調理鍋 レビュー比較まとめ.md",
@@ -3349,10 +3349,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T04:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T03:32:51.557502+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2ff624f0-e651-435a-aadf-67dabe8b558d",
