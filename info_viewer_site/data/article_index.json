@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-29T22:24:47.167947+00:00",
+  "generatedAt": "2026-12-30T09:25:50.111190+00:00",
   "articleList": [
+    {
+      "id": "f63d18149dd6840ae0",
+      "url": "/articles/f63d18149dd6840ae0/",
+      "title": "【クソ株オブザイヤー2026】今年、株主を一番泣かせた株はどれ？元機関投資家が5銘柄を選びました",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y-A0ponA0n8",
+      "thumbnail": "https://i.ytimg.com/vi/y-A0ponA0n8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-30T09:23:53.984180",
+      "recordedLabel": "2026.12.30 09:23",
+      "timeLabel": "2026.12.30 09:23",
+      "persons": [],
+      "lastModified": "2026-12-30T09:23:57Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9d9f09ec69db418f8e50c0ddd508de8e"
+    },
     {
       "id": "bd54910d141a0b8ef4",
       "url": "/articles/bd54910d141a0b8ef4/",
@@ -14431,6 +14450,25 @@
     }
   ],
   "articles": {
+    "f63d18149dd6840ae0": {
+      "id": "f63d18149dd6840ae0",
+      "url": "/articles/f63d18149dd6840ae0/",
+      "title": "【クソ株オブザイヤー2026】今年、株主を一番泣かせた株はどれ？元機関投資家が5銘柄を選びました",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=y-A0ponA0n8",
+      "thumbnail": "https://i.ytimg.com/vi/y-A0ponA0n8/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-30T09:23:53.984180",
+      "recordedLabel": "2026.12.30 09:23",
+      "timeLabel": "2026.12.30 09:23",
+      "persons": [],
+      "lastModified": "2026-12-30T09:23:57Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s9d9f09ec69db418f8e50c0ddd508de8e"
+    },
     "bd54910d141a0b8ef4": {
       "id": "bd54910d141a0b8ef4",
       "url": "/articles/bd54910d141a0b8ef4/",
@@ -28862,14 +28900,14 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2026-12-30T09:23:53.984180"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2026-12-29T22:23:44.792644"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-29T09:23:30.305493"
     },
     {
       "name": "イズミダイズム",
