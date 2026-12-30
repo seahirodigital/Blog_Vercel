@@ -3530,7 +3530,7 @@
   },
   {
     "id": "2c8d3c13-3209-4722-b8d4-788cd4a266ed",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se68ec9e396454841bd1fdb81a0723f87",
     "title": "Le Dzx ヘアドライヤー レビュー比較まとめ",
     "name": "Le Dzx ヘアドライヤー レビュー比較まとめ.md",
@@ -3539,10 +3539,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T08:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T07:55:06.045316+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "899ad5c7-ef1a-4084-9b7c-58e665729d9f",
