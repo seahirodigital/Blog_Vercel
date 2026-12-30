@@ -3435,7 +3435,7 @@
   },
   {
     "id": "ea0964ed-4bd1-4bfe-a8ea-8d1fdc66ceb5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbfda599aac644e4c8e2f2fd8d12118b9",
     "title": "パナソニック EZ1DD3 充電ドリルドライバー レビュー比較まとめ",
     "name": "パナソニック EZ1DD3 充電ドリルドライバー レビュー比較まとめ.md",
@@ -3444,10 +3444,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T06:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T06:10:25.086444+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4cbdb063-68b0-4c34-86e8-c366fa0c233f",
