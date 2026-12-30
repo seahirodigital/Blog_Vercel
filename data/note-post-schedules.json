@@ -3872,7 +3872,7 @@
   },
   {
     "id": "38fd0206-cd6b-44bd-a331-ae7a38e24183",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s223f70ef46124dc0a59f9c72fd8759ea",
     "title": "Matomtak アトマイザー レビュー比較まとめ",
     "name": "Matomtak アトマイザー レビュー比較まとめ.md",
@@ -3881,10 +3881,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T14:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T13:55:38.412647+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5f7d9e65-bc95-4174-b65a-53f0cb27aaf6",
