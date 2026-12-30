@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-30T09:25:50.111190+00:00",
+  "generatedAt": "2026-12-30T23:23:21.799459+00:00",
   "articleList": [
+    {
+      "id": "609bc68f50ae21aa2d",
+      "url": "/articles/609bc68f50ae21aa2d/",
+      "title": "【2027年大発会】これは投資かギャンブルか？2027年1月4日限定のテンバガー投資法をYouTube初公開",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F38hF6jnXms",
+      "thumbnail": "https://i.ytimg.com/vi/F38hF6jnXms/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-30T23:22:25.045045",
+      "recordedLabel": "2026.12.30 23:22",
+      "timeLabel": "2026.12.30 23:22",
+      "persons": [],
+      "lastModified": "2026-12-30T23:22:28Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s749f9076d805461e900fa6d6a3d24216"
+    },
     {
       "id": "f63d18149dd6840ae0",
       "url": "/articles/f63d18149dd6840ae0/",
@@ -14450,6 +14469,25 @@
     }
   ],
   "articles": {
+    "609bc68f50ae21aa2d": {
+      "id": "609bc68f50ae21aa2d",
+      "url": "/articles/609bc68f50ae21aa2d/",
+      "title": "【2027年大発会】これは投資かギャンブルか？2027年1月4日限定のテンバガー投資法をYouTube初公開",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=F38hF6jnXms",
+      "thumbnail": "https://i.ytimg.com/vi/F38hF6jnXms/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2026-12-30T23:22:25.045045",
+      "recordedLabel": "2026.12.30 23:22",
+      "timeLabel": "2026.12.30 23:22",
+      "persons": [],
+      "lastModified": "2026-12-30T23:22:28Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s749f9076d805461e900fa6d6a3d24216"
+    },
     "f63d18149dd6840ae0": {
       "id": "f63d18149dd6840ae0",
       "url": "/articles/f63d18149dd6840ae0/",
@@ -28900,14 +28938,14 @@
   },
   "channels": [
     {
+      "name": "後田泰孝のマーケット解説",
+      "tab": "後田泰孝",
+      "latestAt": "2026-12-30T23:22:25.045045"
+    },
+    {
       "name": "げんたろうの投資ch【元機関投資家】",
       "tab": "げんたろ",
       "latestAt": "2026-12-30T09:23:53.984180"
-    },
-    {
-      "name": "後田泰孝のマーケット解説",
-      "tab": "後田泰孝",
-      "latestAt": "2026-12-29T22:23:44.792644"
     },
     {
       "name": "イズミダイズム",
