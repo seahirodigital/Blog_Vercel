@@ -4005,7 +4005,7 @@
   },
   {
     "id": "2ca10b8c-bc20-45fa-bd4a-97ff1141c9af",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s212c684d69e04d50afa3adddc09dd81e",
     "title": "アイリスオーヤマ IRSN-32B-B 冷蔵庫 2ドア フレンチドア 自動霜取り レビュー比較まとめ",
     "name": "アイリスオーヤマ IRSN-32B-B 冷蔵庫 2ドア フレンチドア 自動霜取り レビュー比較まとめ.md",
@@ -4014,10 +4014,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T22:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T22:10:38.036689+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d2935e94-e43b-45d0-87ef-fde49c3821c0",
