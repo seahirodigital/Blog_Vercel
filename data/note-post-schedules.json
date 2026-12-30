@@ -3644,7 +3644,7 @@
   },
   {
     "id": "9286bf0e-f23c-4407-af6a-27718676d777",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se10eeb0cfcf946e8ab3b8d1870307b5b",
     "title": "シャープ RE-SS8X-W オーブンレンジ レビュー比較まとめ",
     "name": "シャープ RE-SS8X-W オーブンレンジ レビュー比較まとめ.md",
@@ -3653,10 +3653,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T10:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T09:55:38.307171+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d99a958f-4cb6-47f6-bbde-88b6398bd686",
