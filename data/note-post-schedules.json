@@ -3739,7 +3739,7 @@
   },
   {
     "id": "75cad6dc-45a1-4c76-baf8-d29a62695078",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s29e0459fc2414384ae62ee5b4947809f",
     "title": "ヤマダシステム HTD550ハイパーターボドライヤー十字足スタンド （サクラ） レビュー比較まとめ",
     "name": "ヤマダシステム HTD550ハイパーターボドライヤー十字足スタンド （サクラ） レビュー比較まとめ.md",
@@ -3748,10 +3748,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T12:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T11:32:30.172783+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "31b048f4-c323-48cd-be21-895a2a26959f",
