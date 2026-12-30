@@ -3587,7 +3587,7 @@
   },
   {
     "id": "4bc7a901-fcf7-41e2-9ee3-b404b2f630b7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbd19b235919342a3bf0bba488d57749f",
     "title": "パナソニック NR-C37ES1-C レビュー比較まとめ",
     "name": "パナソニック NR-C37ES1-C レビュー比較まとめ.md",
@@ -3596,10 +3596,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T09:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T08:55:53.876487+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0354b8f0-b75d-41c2-ba33-a75781219eb3",
