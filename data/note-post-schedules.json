@@ -3169,7 +3169,7 @@
   },
   {
     "id": "7b553201-ce75-49c4-8fe4-bc772bfe11d0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sff0b01b07d534bb19bb49df664ae5ffa",
     "title": "シャオミ Xiaomi 4 Max コードレス掃除機 レビュー比較まとめ",
     "name": "シャオミ Xiaomi 4 Max コードレス掃除機 レビュー比較まとめ.md",
@@ -3178,10 +3178,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T00:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T00:10:46.003444+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1df4bb7e-ef0c-47b4-8c7d-bb3f4500154d",
