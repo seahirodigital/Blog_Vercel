@@ -3777,7 +3777,7 @@
   },
   {
     "id": "19068ffb-bd80-426c-a046-68d2f6b3a521",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb99dc0ce05644ccfb4159865350a60bb",
     "title": "HUTT S10 掃除機 レビュー比較まとめ",
     "name": "HUTT S10 掃除機 レビュー比較まとめ.md",
@@ -3786,10 +3786,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T12:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T12:10:49.190051+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "5578f39f-77cb-4ea0-8ffd-50ddef1fd734",
