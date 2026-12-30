@@ -4100,7 +4100,7 @@
   },
   {
     "id": "afb2c522-7676-47e6-881d-b5c7f1f5213e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s110f8bd187164af4a8e8fc175f01917a",
     "title": "パナソニック NT-D700-W オーブントースター レビュー比較まとめ",
     "name": "パナソニック NT-D700-W オーブントースター レビュー比較まとめ.md",
@@ -4109,10 +4109,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T00:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T23:55:31.886698+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "903b5a77-7268-4ebd-b614-82a95a3d8548",
