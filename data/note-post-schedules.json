@@ -3549,7 +3549,7 @@
   },
   {
     "id": "899ad5c7-ef1a-4084-9b7c-58e665729d9f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb333b0d09a1b477e8c2ca2201ff1a074",
     "title": "東芝 GR-Y H(WU) レビュー比較まとめ",
     "name": "東芝 GR-Y H(WU) レビュー比較まとめ.md",
@@ -3558,10 +3558,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-30T08:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-30T08:10:12.710354+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "631bc58f-22dc-4ef4-85fe-8065546cecfb",
