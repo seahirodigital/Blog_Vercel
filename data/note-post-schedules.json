@@ -4480,7 +4480,7 @@
   },
   {
     "id": "19c46568-397d-4164-8ba3-50049c8efd7b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se67943e79d694682b80eb99303580dbc",
     "title": "パナソニック NE-BS9E-K オーブンレンジ スチーム ビストロ レビュー比較まとめ",
     "name": "パナソニック NE-BS9E-K オーブンレンジ スチーム ビストロ レビュー比較まとめ.md",
@@ -4489,10 +4489,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T08:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T07:55:06.499976+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "41d39612-5f58-40d1-af42-ee8148ddf555",
