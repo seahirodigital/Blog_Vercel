@@ -4879,7 +4879,7 @@
   },
   {
     "id": "b90b0bbb-4ff6-4475-b95b-8585302aee1f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1b225f8f5fdd49e7878cdb668d9aa75a",
     "title": "SOUYI カマノ 土鍋 4合 純陶土100% 陶器内釜 炊飯器 レビュー比較まとめ",
     "name": "SOUYI カマノ 土鍋 4合 純陶土100% 陶器内釜 炊飯器 レビュー比較まとめ.md",
@@ -4888,10 +4888,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T15:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T14:56:30.278165+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "bb470ecc-743b-4e3b-8ffa-4dfb89110619",
