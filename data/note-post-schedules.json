@@ -5031,7 +5031,7 @@
   },
   {
     "id": "b09f65d5-390a-4349-ad2d-73148763789d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8b15205687764bbdada2d5cd8d27e711",
     "title": "日立 HITACHI WXシリーズ R-WX62K-X レビュー比較まとめ",
     "name": "日立 HITACHI WXシリーズ R-WX62K-X レビュー比較まとめ.md",
@@ -5040,10 +5040,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T00:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T23:33:20.164436+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8a4e32ee-7f0c-44ff-aa7d-21e50ebfee66",
