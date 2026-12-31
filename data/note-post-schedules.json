@@ -4404,7 +4404,7 @@
   },
   {
     "id": "c055c230-3a37-4945-9fa6-e2f5f861861b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sfff9273a02a04ac1a0513f0778d14b1c",
     "title": "siroca(シロカ) おうちシェフクッカー SP-MC5D171 電気圧力鍋 レビュー比較まとめ",
     "name": "siroca(シロカ) おうちシェフクッカー SP-MC5D171 電気圧力鍋 レビュー比較まとめ.md",
@@ -4413,10 +4413,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T07:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T06:25:33.463684+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e94fe141-0a2a-472b-b409-d25b7cdba45b",
