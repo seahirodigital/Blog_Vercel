@@ -4461,7 +4461,7 @@
   },
   {
     "id": "2e87422e-a16c-49fc-9c11-6cc231988b26",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9293911f5a3546ccbd51e152f2f2c016",
     "title": "リファ SMART DRYER レビュー比較まとめ",
     "name": "リファ SMART DRYER レビュー比較まとめ.md",
@@ -4470,10 +4470,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T08:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T07:32:49.577384+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "19c46568-397d-4164-8ba3-50049c8efd7b",
