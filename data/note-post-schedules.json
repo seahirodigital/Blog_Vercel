@@ -4765,7 +4765,7 @@
   },
   {
     "id": "a9f47c9f-a2ba-4d7d-9bbb-9d69afa7ae63",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc728e873b4aa4cc5b0ed7b31632b7861",
     "title": "日立 R-HWS47Y N レビュー比較まとめ",
     "name": "日立 R-HWS47Y N レビュー比較まとめ.md",
@@ -4774,10 +4774,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T13:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T12:55:38.290359+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "22269e05-f88b-4040-ab01-0e7ccdf06fa9",
