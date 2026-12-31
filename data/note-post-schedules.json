@@ -4841,7 +4841,7 @@
   },
   {
     "id": "a8581a95-6986-47c3-a816-073cab24f599",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saf6dfb413f574dbc9e20558d9dba9040",
     "title": "Airpher スティッククリーナー レビュー比較まとめ",
     "name": "Airpher スティッククリーナー レビュー比較まとめ.md",
@@ -4850,10 +4850,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T14:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T14:10:47.873481+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "43af1c1a-0c39-4e3d-82a0-f79a9fd1f21f",
