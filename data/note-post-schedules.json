@@ -4499,7 +4499,7 @@
   },
   {
     "id": "41d39612-5f58-40d1-af42-ee8148ddf555",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s58ea3aef76514d18b70f16534cba65ed",
     "title": "Eufy Omni C28 Robot Vacuum レビュー比較まとめ",
     "name": "Eufy Omni C28 Robot Vacuum レビュー比較まとめ.md",
@@ -4508,10 +4508,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T08:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T08:10:19.877309+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b567f341-e6f5-4293-853d-203c3692f4ee",
