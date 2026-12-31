@@ -4917,7 +4917,7 @@
   },
   {
     "id": "0e9c642a-00f3-42db-89a4-6f3e067bc6d1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s492dccdb3209431195584355cb164f32",
     "title": "JONR X9pro ロボット掃除機 レビュー比較まとめ",
     "name": "JONR X9pro ロボット掃除機 レビュー比較まとめ.md",
@@ -4926,10 +4926,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T16:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T16:10:04.434367+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a7f68766-6bd5-4ed8-aa69-c5b0fabc998c",
