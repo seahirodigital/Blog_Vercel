@@ -4803,7 +4803,7 @@
   },
   {
     "id": "7dced0ab-3ec2-4b1b-b8b6-6c003a445372",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1050ba82173e4d318059f0ef40ed14a7",
     "title": "Dyson Dyson PencilVac Fluffycones レビュー比較まとめ",
     "name": "Dyson Dyson PencilVac Fluffycones レビュー比較まとめ.md",
@@ -4812,10 +4812,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T14:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T13:33:11.294077+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "39600d17-eb4c-4622-80c2-7cc6e9d44177",
