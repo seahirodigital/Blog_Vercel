@@ -4233,7 +4233,7 @@
   },
   {
     "id": "be635160-8bdc-47d1-84fc-7d6bff4e57da",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s57c13d923d01474db8942f34d9a84654",
     "title": "MCVOG ヘアドライヤー レビュー比較まとめ",
     "name": "MCVOG ヘアドライヤー レビュー比較まとめ.md",
@@ -4242,10 +4242,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T03:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T02:33:17.847060+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ea7edd26-451a-4f8e-bd5b-733b215f2e24",
