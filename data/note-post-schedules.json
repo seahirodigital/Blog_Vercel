@@ -4271,7 +4271,7 @@
   },
   {
     "id": "2c5771fe-acb7-4b7a-9973-79677bf47475",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saa0f3648684f48b8902a38dbf6b7a916",
     "title": "Hisense HR-K260KW レビュー比較まとめ",
     "name": "Hisense HR-K260KW レビュー比較まとめ.md",
@@ -4280,10 +4280,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T03:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T03:10:37.717747+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c57a05b3-36be-4cc4-a274-a5ceb0c8476a",
