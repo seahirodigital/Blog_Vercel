@@ -4632,7 +4632,7 @@
   },
   {
     "id": "8d9e6c3a-97ff-406a-b141-7a6f6da2f6e9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5f72a5275069465ca5148b2e270527e1",
     "title": "Kiwet ヘアスチーマー マイクロミスト フード式 600-700W 調節可能なフード付き 頭皮ケア・栄養導入 レビュ",
     "name": "Kiwet ヘアスチーマー マイクロミスト フード式 600-700W 調節可能なフード付き 頭皮ケア・栄養導入 レビュ.md",
@@ -4641,10 +4641,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T11:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T10:32:39.094736+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "381ef727-26f9-4121-8a86-a8eed836fa88",
