@@ -4214,7 +4214,7 @@
   },
   {
     "id": "d2e77e0c-e5b6-4d41-af22-d220d5ff488a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5b23475af8be49628dcd22bef8ec58ca",
     "title": "日立 PKV-BK50L V ライトラベンダー 掃除機 レビュー比較まとめ",
     "name": "日立 PKV-BK50L V ライトラベンダー 掃除機 レビュー比較まとめ.md",
@@ -4223,10 +4223,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T02:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T02:10:00.593124+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "be635160-8bdc-47d1-84fc-7d6bff4e57da",
