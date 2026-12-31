@@ -4689,7 +4689,7 @@
   },
   {
     "id": "10622662-eb14-43cf-844c-a9651896e085",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sef59c346d8dc40c986b90fdc96536d7b",
     "title": "日立 R-HWS47X N レビュー比較まとめ",
     "name": "日立 R-HWS47X N レビュー比較まとめ.md",
@@ -4698,10 +4698,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T12:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T11:32:28.318247+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0dd32346-7de7-4fc3-b882-cd386d8b91b1",
