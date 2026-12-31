@@ -4423,7 +4423,7 @@
   },
   {
     "id": "e94fe141-0a2a-472b-b409-d25b7cdba45b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s895fe63792ad4cabb88e46481f6972ba",
     "title": "Bioprogramming レプロナイザー 107D Plus レビュー比較まとめ",
     "name": "Bioprogramming レプロナイザー 107D Plus レビュー比較まとめ.md",
@@ -4432,10 +4432,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T07:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T06:55:21.593744+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b2889b68-c07c-430a-9490-e39598301c45",
