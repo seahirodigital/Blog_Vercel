@@ -4119,7 +4119,7 @@
   },
   {
     "id": "903b5a77-7268-4ebd-b614-82a95a3d8548",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s685752e00cbc4b9eb574892260ed9d8d",
     "title": "シャオミ Xiaomi シャオミ 5 Pro ロボット掃除機 レビュー比較まとめ",
     "name": "シャオミ Xiaomi シャオミ 5 Pro ロボット掃除機 レビュー比較まとめ.md",
@@ -4128,10 +4128,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T00:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T00:10:17.487555+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "cc9f559f-3f23-4768-aea2-e233d459f1dd",
