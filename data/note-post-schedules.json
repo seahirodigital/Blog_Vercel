@@ -4974,7 +4974,7 @@
   },
   {
     "id": "8576a065-0023-4491-ba40-a16f642f2d53",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sbb7676aa6e37431eab5b158078326432",
     "title": "Noend エアーブロースティック レビュー比較まとめ",
     "name": "Noend エアーブロースティック レビュー比較まとめ.md",
@@ -4983,10 +4983,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T23:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T22:25:03.996163+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "dae58e13-4099-44ca-b21f-3d37db3263fd",
