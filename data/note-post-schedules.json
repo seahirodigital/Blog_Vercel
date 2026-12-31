@@ -4442,7 +4442,7 @@
   },
   {
     "id": "b2889b68-c07c-430a-9490-e39598301c45",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4fade56756aa4f59b986b4872832d52d",
     "title": "Shark LC156JGY1 スティッククリーナー レビュー比較まとめ",
     "name": "Shark LC156JGY1 スティッククリーナー レビュー比較まとめ.md",
@@ -4451,10 +4451,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T07:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T07:10:34.250741+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2e87422e-a16c-49fc-9c11-6cc231988b26",
