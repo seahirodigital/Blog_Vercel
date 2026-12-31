@@ -5050,7 +5050,7 @@
   },
   {
     "id": "8a4e32ee-7f0c-44ff-aa7d-21e50ebfee66",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s36bebf4b0d0b47dc80f45a3e3b216d20",
     "title": "T-Fal クックフォーミー タッチ CY9221JPA 電気圧力鍋 レビュー比較まとめ",
     "name": "T-Fal クックフォーミー タッチ CY9221JPA 電気圧力鍋 レビュー比較まとめ.md",
@@ -5059,10 +5059,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T00:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T23:55:46.989917+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3d252c16-fff6-45e2-8afd-3206be55ceb4",
