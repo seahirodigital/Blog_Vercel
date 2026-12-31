@@ -4936,7 +4936,7 @@
   },
   {
     "id": "a7f68766-6bd5-4ed8-aa69-c5b0fabc998c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saaf084eda89f4fdfb15fd9bc3e71bd0f",
     "title": "Warn ドリルウインチ 合成ロープ レビュー比較まとめ",
     "name": "Warn ドリルウインチ 合成ロープ レビュー比較まとめ.md",
@@ -4945,10 +4945,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T21:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T21:10:57.784476+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f0db7dd3-052b-4285-a99f-ba01d6f167ca",
