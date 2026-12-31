@@ -4784,7 +4784,7 @@
   },
   {
     "id": "22269e05-f88b-4040-ab01-0e7ccdf06fa9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!see7565e2e1644205b88ae7a760b128b9",
     "title": "Makita HR RDX レビュー比較まとめ",
     "name": "Makita HR RDX レビュー比較まとめ.md",
@@ -4793,10 +4793,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T13:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T13:10:53.527956+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7dced0ab-3ec2-4b1b-b8b6-6c003a445372",
