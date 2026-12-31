@@ -4347,7 +4347,7 @@
   },
   {
     "id": "63d5f8c8-11d1-458a-9b4e-60c5b3a63368",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7f982ecf0f0a46e781c690bc6f337421",
     "title": "ヤマダシステム HTD550 ハイパーターボドライヤー重量足スタンド レビュー比較まとめ",
     "name": "ヤマダシステム HTD550 ハイパーターボドライヤー重量足スタンド レビュー比較まとめ.md",
@@ -4356,10 +4356,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T05:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T04:32:46.101300+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "066597f6-00af-4c2b-9f2e-5410bd136570",
