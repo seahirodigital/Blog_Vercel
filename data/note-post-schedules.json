@@ -4575,7 +4575,7 @@
   },
   {
     "id": "2926a341-52d9-41ac-af3d-2d8f49b20df1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s2a7509041e1747efaec978983c891e6a",
     "title": "シャープ SJ-XW41P-W レビュー比較まとめ",
     "name": "シャープ SJ-XW41P-W レビュー比較まとめ.md",
@@ -4584,10 +4584,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T10:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T09:32:44.203062+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3d2cda40-05be-4233-aebe-98df56cc3697",
