@@ -4898,7 +4898,7 @@
   },
   {
     "id": "bb470ecc-743b-4e3b-8ffa-4dfb89110619",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s34db3e727d0142689e6040f1dc25ef1f",
     "title": "パナソニック EZ1HD1X-B 充電ハンマードリル レビュー比較まとめ",
     "name": "パナソニック EZ1HD1X-B 充電ハンマードリル レビュー比較まとめ.md",
@@ -4907,10 +4907,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T15:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T15:10:51.331274+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0e9c642a-00f3-42db-89a4-6f3e067bc6d1",
