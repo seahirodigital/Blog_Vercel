@@ -4252,7 +4252,7 @@
   },
   {
     "id": "ea7edd26-451a-4f8e-bd5b-733b215f2e24",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s04ba845214484a1bb6a5b7ad83c53931",
     "title": "パナソニック NE-FS2E-W オーブンレンジ レビュー比較まとめ",
     "name": "パナソニック NE-FS2E-W オーブンレンジ レビュー比較まとめ.md",
@@ -4261,10 +4261,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T03:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T02:55:29.926963+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2c5771fe-acb7-4b7a-9973-79677bf47475",
