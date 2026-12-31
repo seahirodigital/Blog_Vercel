@@ -4993,7 +4993,7 @@
   },
   {
     "id": "dae58e13-4099-44ca-b21f-3d37db3263fd",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9b6385bb9b0e4cc792a2ad5ca7e88abf",
     "title": "シャープ ヘルシオホットクック KN-HW16F-W 自動調理鍋 レビュー比較まとめ",
     "name": "シャープ ヘルシオホットクック KN-HW16F-W 自動調理鍋 レビュー比較まとめ.md",
@@ -5002,10 +5002,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T23:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T22:55:36.813019+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7e7db254-86fe-414e-8568-eae9fad12a48",
