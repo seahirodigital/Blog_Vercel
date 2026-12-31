@@ -4670,7 +4670,7 @@
   },
   {
     "id": "8a4da149-f1f9-42f3-af86-4623419b397c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb166dd127f8a4c7591de2331067d0d3f",
     "title": "パナソニック MC-SB55K-A 掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-SB55K-A 掃除機 レビュー比較まとめ.md",
@@ -4679,10 +4679,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T11:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T11:10:12.039952+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "10622662-eb14-43cf-844c-a9651896e085",
