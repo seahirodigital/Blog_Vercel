@@ -4157,7 +4157,7 @@
   },
   {
     "id": "09fb1ace-c4e3-4bad-8bc7-67d2e5d44012",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7657d15a94704708934da5ba584bc11a",
     "title": "HOBOT S7 Pro レビュー比較まとめ",
     "name": "HOBOT S7 Pro レビュー比較まとめ.md",
@@ -4166,10 +4166,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T01:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T01:10:43.226471+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "64bd0fab-10f4-49a5-a256-fe5976750065",
