@@ -4195,7 +4195,7 @@
   },
   {
     "id": "52c0cbe2-3217-4dac-9d2d-31977915edbc",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9b778f12fb404584a873c78e82f932bb",
     "title": "Dyson(ダイソン) Dyson Digital Slim Fluffy (SV18 FF H) レビュー比較まとめ",
     "name": "Dyson(ダイソン) Dyson Digital Slim Fluffy (SV18 FF H) レビュー比較まとめ.md",
@@ -4204,10 +4204,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T02:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T01:55:06.308573+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d2e77e0c-e5b6-4d41-af22-d220d5ff488a",
