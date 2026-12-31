@@ -5012,7 +5012,7 @@
   },
   {
     "id": "7e7db254-86fe-414e-8568-eae9fad12a48",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sed08d01dcf1142e4a4a72dfef163081b",
     "title": "Xiaomi Smart Band 11レビュー比較まとめ：結論",
     "name": "20261221_1730_Xiaomi Smart Band 11を使ってみた。薄くなった格安バンド、買い替える価値は？.md",
@@ -5021,10 +5021,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T23:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T23:10:58.438315+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b09f65d5-390a-4349-ad2d-73148763789d",
