@@ -4860,7 +4860,7 @@
   },
   {
     "id": "43af1c1a-0c39-4e3d-82a0-f79a9fd1f21f",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s387ae4f7995845348bc982c051572a3d",
     "title": "Shark EVOPOWER SYSTEM NEOII LC400JWH コードレス掃除機 レビュー比較まとめ",
     "name": "Shark EVOPOWER SYSTEM NEOII LC400JWH コードレス掃除機 レビュー比較まとめ.md",
@@ -4869,10 +4869,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T15:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T14:33:06.448979+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "b90b0bbb-4ff6-4475-b95b-8585302aee1f",
