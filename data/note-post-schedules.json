@@ -4556,7 +4556,7 @@
   },
   {
     "id": "7760903d-7273-45fc-9393-45b9b64457bb",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s64e8f173227244cebe4026ec7265ac83",
     "title": "日立 PV-BL50P スティッククリーナー レビュー比較まとめ",
     "name": "日立 PV-BL50P スティッククリーナー レビュー比較まとめ.md",
@@ -4565,10 +4565,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T09:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T09:10:05.237511+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2926a341-52d9-41ac-af3d-2d8f49b20df1",
