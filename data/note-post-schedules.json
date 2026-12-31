@@ -4518,7 +4518,7 @@
   },
   {
     "id": "b567f341-e6f5-4293-853d-203c3692f4ee",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1e85b92a09614db38538bdd84d4c7b3a",
     "title": "HYQPALK 電気式全身ドライヤー、防水マイナスイオンボディヘアヒータードライヤー（体重計付き） レビュー比較まとめ",
     "name": "HYQPALK 電気式全身ドライヤー、防水マイナスイオンボディヘアヒータードライヤー（体重計付き） レビュー比較まとめ.md",
@@ -4527,10 +4527,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T09:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T08:32:35.256457+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "3e1f070f-2cc7-4761-8599-ca7c2fd50268",
