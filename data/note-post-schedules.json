@@ -4746,7 +4746,7 @@
   },
   {
     "id": "401190fa-dfbe-4a42-92f5-bab35e82c7af",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s165d2e73d89c478cb7252706608631cf",
     "title": "QUADS(クワッズ) BISARA ハンズフリースタンド ビサラ 自動首振り マイナスイオン 1億個 ドライヤー レビ",
     "name": "QUADS(クワッズ) BISARA ハンズフリースタンド ビサラ 自動首振り マイナスイオン 1億個 ドライヤー レビ.md",
@@ -4755,10 +4755,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T13:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T12:33:19.099869+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a9f47c9f-a2ba-4d7d-9bbb-9d69afa7ae63",
