@@ -4955,7 +4955,7 @@
   },
   {
     "id": "f0db7dd3-052b-4285-a99f-ba01d6f167ca",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s01aef03778bb4664a11bdb85c49117fc",
     "title": "マキタ HR3530 レビュー比較まとめ",
     "name": "マキタ HR3530 レビュー比較まとめ.md",
@@ -4964,10 +4964,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T22:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T22:10:34.404449+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8576a065-0023-4491-ba40-a16f642f2d53",
