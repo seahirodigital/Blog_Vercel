@@ -4537,7 +4537,7 @@
   },
   {
     "id": "3e1f070f-2cc7-4761-8599-ca7c2fd50268",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s5283bcb36bae4e93a7285bc792cba2a5",
     "title": "日立 PV-BL50M コードレス スティッククリーナー レビュー比較まとめ",
     "name": "日立 PV-BL50M コードレス スティッククリーナー レビュー比較まとめ.md",
@@ -4546,10 +4546,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T09:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T08:55:53.098133+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7760903d-7273-45fc-9393-45b9b64457bb",
