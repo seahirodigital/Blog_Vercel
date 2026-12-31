@@ -4290,7 +4290,7 @@
   },
   {
     "id": "c57a05b3-36be-4cc4-a274-a5ceb0c8476a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3aeab70fc8d34839970ff7414750fe11",
     "title": "Shark CleanSense iQ+ コードレススティッククリーナー レビュー比較まとめ",
     "name": "Shark CleanSense iQ+ コードレススティッククリーナー レビュー比較まとめ.md",
@@ -4299,10 +4299,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T04:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T03:32:46.787385+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9a888e5e-458f-4f04-8bad-b5968c67d01d",
