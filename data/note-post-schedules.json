@@ -4366,7 +4366,7 @@
   },
   {
     "id": "066597f6-00af-4c2b-9f2e-5410bd136570",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s82e448506e684138b2777c476f756815",
     "title": "パナソニック NR-B18C4-K レビュー比較まとめ",
     "name": "パナソニック NR-B18C4-K レビュー比較まとめ.md",
@@ -4375,10 +4375,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T05:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T05:10:18.873019+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "22ee3608-856e-40fa-8929-d1b9bf327779",
