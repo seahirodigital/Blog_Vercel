@@ -4328,7 +4328,7 @@
   },
   {
     "id": "01d09784-4e67-4559-a544-2fb7c903a336",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s17bf29eeace444b7b8f2c5ebd1f90418",
     "title": "Makita RC200DZSP レビュー比較まとめ",
     "name": "Makita RC200DZSP レビュー比較まとめ.md",
@@ -4337,10 +4337,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T04:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T04:10:02.447327+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "63d5f8c8-11d1-458a-9b4e-60c5b3a63368",
