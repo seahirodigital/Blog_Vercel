@@ -4594,7 +4594,7 @@
   },
   {
     "id": "3d2cda40-05be-4233-aebe-98df56cc3697",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4b84a2ee06b1409baa83b6bdaa5a0bdb",
     "title": "パナソニック NE-MS4B-K オーブンレンジ レビュー比較まとめ",
     "name": "パナソニック NE-MS4B-K オーブンレンジ レビュー比較まとめ.md",
@@ -4603,10 +4603,13 @@
     "noTopImage": false,
     "publishAt": "2026-12-31T10:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2026-12-31T09:55:06.541385+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c0c1c6bf-4397-4315-bc78-461ae18a3cea",
