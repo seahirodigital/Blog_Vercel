@@ -5639,7 +5639,7 @@
   },
   {
     "id": "a0abffd5-3668-4c22-ad4a-591e6583af9b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s0bd910436c0242b89864df28923e278e",
     "title": "BONIQ 3.0 ・専用コンテナセット 低温調理器 レビュー比較まとめ",
     "name": "BONIQ 3.0 ・専用コンテナセット 低温調理器 レビュー比較まとめ.md",
@@ -5648,10 +5648,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T12:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T11:33:04.445779+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d31c91d6-4634-4568-b850-232e73bfe389",
