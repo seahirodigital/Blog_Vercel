@@ -5354,7 +5354,7 @@
   },
   {
     "id": "be12beff-49f6-4beb-999d-d6156d09772a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4510e036c9f84b239afce34cffab892b",
     "title": "リファ ReFa BEAUTECH DRYER S＋ ドライヤー レビュー比較まとめ",
     "name": "リファ ReFa BEAUTECH DRYER S＋ ドライヤー レビュー比較まとめ.md",
@@ -5363,10 +5363,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T07:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T06:25:45.253099+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4ab59a70-80ae-4dea-8c1b-8b21bc77c587",
