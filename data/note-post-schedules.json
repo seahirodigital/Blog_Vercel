@@ -5810,7 +5810,7 @@
   },
   {
     "id": "acf72366-3e81-4243-86c8-3aaa4d170742",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd8c6d05deee348e19c6b2455765dd2eb",
     "title": "パナソニック ビストロ スチーム 液晶タッチパネル 大火力 NE-BS6C-K オーブンレンジ レビュー比較まとめ",
     "name": "パナソニック ビストロ スチーム 液晶タッチパネル 大火力 NE-BS6C-K オーブンレンジ レビュー比較まとめ.md",
@@ -5819,10 +5819,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T15:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T14:32:36.659816+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a4700a97-d428-4433-9666-26a3f67dc600",
