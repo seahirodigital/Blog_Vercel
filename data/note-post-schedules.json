@@ -5411,7 +5411,7 @@
   },
   {
     "id": "4d02f597-9b80-426a-8c7f-dff247cb654d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7d928146af9043a195d027c01cd02b95",
     "title": "JAFUA S15 ヘアドライヤー レビュー比較まとめ",
     "name": "JAFUA S15 ヘアドライヤー レビュー比較まとめ.md",
@@ -5420,10 +5420,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T08:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T07:33:25.009653+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8ef11a07-deed-43c5-99bc-9214cb9a96b9",
