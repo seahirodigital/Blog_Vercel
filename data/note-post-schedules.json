@@ -5183,7 +5183,7 @@
   },
   {
     "id": "578f95a9-a9e0-4c80-9dd5-7c34273e3bd9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se2d5dbc90aba49fca6c612972b791890",
     "title": "東芝 ER-D70B-K 石窯ドーム 26L オーブンレンジ レビュー比較まとめ",
     "name": "東芝 ER-D70B-K 石窯ドーム 26L オーブンレンジ レビュー比較まとめ.md",
@@ -5192,10 +5192,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T03:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T02:32:30.535482+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "53779509-d092-4306-932e-89a9679c72cd",
