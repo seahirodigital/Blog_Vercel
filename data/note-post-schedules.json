@@ -5544,7 +5544,7 @@
   },
   {
     "id": "517e24b5-6f7c-4d0a-b62e-819e3feea028",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s70f8646bea2b4c4baba4798924d6e540",
     "title": "T-Fal クックフォーミー エクスプレス CY8521JPA レビュー比較まとめ",
     "name": "T-Fal クックフォーミー エクスプレス CY8521JPA レビュー比較まとめ.md",
@@ -5553,10 +5553,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T10:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T09:55:17.529285+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "66ea0357-c932-4ba4-bf2b-309dd5331a57",
