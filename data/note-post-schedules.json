@@ -5753,7 +5753,7 @@
   },
   {
     "id": "64a4270e-4b58-43b2-a652-01aad3d12f3a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb1ffc7eabdd04554af55541bd32841c0",
     "title": "BONIQ 3.0 SaveYourFoodSet 低温調理器 真空パック機 レビュー比較まとめ",
     "name": "BONIQ 3.0 SaveYourFoodSet 低温調理器 真空パック機 レビュー比較まとめ.md",
@@ -5762,10 +5762,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T14:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T13:33:07.317562+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7e89c76b-e3c8-412f-a62e-085afc2fda3d",
