@@ -5430,7 +5430,7 @@
   },
   {
     "id": "8ef11a07-deed-43c5-99bc-9214cb9a96b9",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s37a01df3fab2422aba936f055cd3ff2e",
     "title": "日立 BD-SG110KL W 左開き 洗濯乾燥機 レビュー比較まとめ",
     "name": "日立 BD-SG110KL W 左開き 洗濯乾燥機 レビュー比較まとめ.md",
@@ -5439,10 +5439,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T08:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T07:55:38.869263+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4b2ffc54-cc8b-4c48-821f-a5669678fcc2",
