@@ -5901,7 +5901,7 @@
   },
   {
     "id": "7dd429ec-91e1-4b2b-af25-7b9fcc03ec02",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s643dba59bda04e19a6adae447b8ebdd2",
     "title": "YINKE アトマイザー レビュー比較まとめ",
     "name": "YINKE アトマイザー レビュー比較まとめ.md",
@@ -5910,10 +5910,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T23:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T22:55:18.282324+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "166ec538-35f5-4fb5-8c42-f0252af1542f",
