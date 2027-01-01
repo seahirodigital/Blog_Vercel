@@ -5335,7 +5335,7 @@
   },
   {
     "id": "7695229d-5f58-437d-aaad-55538a9eefe6",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s01c595946d9a4df4af6a4ac75c7589de",
     "title": "【DJI Osmo Pocket 4P】18倍ズームにスマホ自動転送！アップデートでここまで進化したVlogカメラ",
     "name": "20261221_1733_【DJI Osmo Pocket 4P】18倍ズームにスマホ自動転送！アップデートでここまで進化したVlogカメラ.md",
@@ -5344,10 +5344,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T06:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T06:10:32.386340+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "be12beff-49f6-4beb-999d-d6156d09772a",
