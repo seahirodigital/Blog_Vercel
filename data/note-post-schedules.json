@@ -5715,7 +5715,7 @@
   },
   {
     "id": "4ae8de41-6984-4d2f-a2d6-7272db8d404d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s3b0f3f1065ae46f289afaf441bf937c4",
     "title": "Nihig スタンド式 美容室用 ヘア加熱促進器 ヘアドライヤー レビュー比較まとめ",
     "name": "Nihig スタンド式 美容室用 ヘア加熱促進器 ヘアドライヤー レビュー比較まとめ.md",
@@ -5724,10 +5724,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T13:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T12:55:48.992256+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2f9c6f20-3e95-4616-ae43-c5cc9f8a4e7e",
