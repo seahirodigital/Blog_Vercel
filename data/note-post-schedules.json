@@ -5772,7 +5772,7 @@
   },
   {
     "id": "7e89c76b-e3c8-412f-a62e-085afc2fda3d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sa4acf5d0a3fc426bb2204b722ff0ce06",
     "title": "TYYZDM キッチン撹拌機 2000W 自動調理鍋 レビュー比較まとめ",
     "name": "TYYZDM キッチン撹拌機 2000W 自動調理鍋 レビュー比較まとめ.md",
@@ -5781,10 +5781,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T14:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T13:55:18.462083+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0dcc5bf6-a7d4-44fa-94b9-fccbad3ea31f",
