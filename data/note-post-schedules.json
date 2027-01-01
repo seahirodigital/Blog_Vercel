@@ -5221,7 +5221,7 @@
   },
   {
     "id": "48b3a523-bfb6-4580-ad1b-ff6ad12d26b5",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s88519982a61f43a2b1bb5ead932b0058",
     "title": "日立 R-27X N まんなか野菜 レビュー比較まとめ",
     "name": "日立 R-27X N まんなか野菜 レビュー比較まとめ.md",
@@ -5230,10 +5230,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T03:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T03:10:24.513281+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f7285b60-109b-4aba-90af-d1cf67cbdea1",
