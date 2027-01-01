@@ -5088,7 +5088,7 @@
   },
   {
     "id": "95100070-baa2-4959-9fd9-3aba9f9288fe",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7f5fefe8fb28422da558b21d1b43bc93",
     "title": "東芝 スチーム オーブンレンジ 石窯ドーム 26L ER-SD70(W) スチームオーブン・レンジ レビュー比較まとめ",
     "name": "東芝 スチーム オーブンレンジ 石窯ドーム 26L ER-SD70(W) スチームオーブン・レンジ レビュー比較まとめ.md",
@@ -5097,10 +5097,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T01:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T00:32:29.495823+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "1a126b7c-2da2-4c91-9039-11807a502b80",
