@@ -5240,7 +5240,7 @@
   },
   {
     "id": "f7285b60-109b-4aba-90af-d1cf67cbdea1",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scdce88776a6a4fbaa2e5a8bd6d54c7a5",
     "title": "日立 R-HWS47VL N レビュー比較まとめ",
     "name": "日立 R-HWS47VL N レビュー比較まとめ.md",
@@ -5249,10 +5249,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T04:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T03:32:50.017617+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6bea1ccf-d0fb-4502-b54d-759e43d36615",
