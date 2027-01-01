@@ -5882,7 +5882,7 @@
   },
   {
     "id": "4f1ced21-31c6-4c6c-93e7-286799862bfa",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!scf70ad40bfff489b8f6b55120f3545c6",
     "title": "東芝 GR-Y36SVL(ZH) レビュー比較まとめ",
     "name": "東芝 GR-Y36SVL(ZH) レビュー比較まとめ.md",
@@ -5891,10 +5891,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T23:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T22:25:06.215967+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7dd429ec-91e1-4b2b-af25-7b9fcc03ec02",
