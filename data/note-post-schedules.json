@@ -5069,7 +5069,7 @@
   },
   {
     "id": "3d252c16-fff6-45e2-8afd-3206be55ceb4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6809d63fa2ce4a0f8313846e2843604e",
     "title": "アイロボット ルンバ(Roomba) Plus 405 Combo ロボット + AutoWash 充電ステーション ロ",
     "name": "アイロボット ルンバ(Roomba) Plus 405 Combo ロボット + AutoWash 充電ステーション ロ.md",
@@ -5078,10 +5078,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T00:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T00:10:06.052673+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "95100070-baa2-4959-9fd9-3aba9f9288fe",
