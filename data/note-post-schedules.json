@@ -5316,7 +5316,7 @@
   },
   {
     "id": "d1c7356e-f145-4878-ac86-b10a1bef972d",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s93051c85bce4405c82e872062d99f44d",
     "title": "Dyson V12s Origin Submarine (SV49 SU AM) コードレス掃除機 レビュー比較まとめ",
     "name": "Dyson V12s Origin Submarine (SV49 SU AM) コードレス掃除機 レビュー比較まとめ.md",
@@ -5325,10 +5325,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T05:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T05:10:50.749125+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7695229d-5f58-437d-aaad-55538a9eefe6",
