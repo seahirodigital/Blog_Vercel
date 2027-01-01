@@ -5297,7 +5297,7 @@
   },
   {
     "id": "7efe206b-df05-48c0-a5a9-2862564f4cf3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4f885b350f424a759354cc1f2da66c48",
     "title": "シャープ RE-WF276-B PLAINLY オーブンレンジ レビュー比較まとめ",
     "name": "シャープ RE-WF276-B PLAINLY オーブンレンジ レビュー比較まとめ.md",
@@ -5306,10 +5306,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T05:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T04:33:05.082609+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "d1c7356e-f145-4878-ac86-b10a1bef972d",
