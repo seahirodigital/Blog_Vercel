@@ -5278,7 +5278,7 @@
   },
   {
     "id": "66ce0a08-316e-476d-ba01-b28bde182cf3",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se5f4904dcf1d4d8e82b19a714bc7f9f7",
     "title": "KadenCraft 掃除機 コードレス コードレス掃除機 2WAY ハンディクリーナー レビュー比較まとめ",
     "name": "KadenCraft 掃除機 コードレス コードレス掃除機 2WAY ハンディクリーナー レビュー比較まとめ.md",
@@ -5287,10 +5287,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T04:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T04:10:15.612667+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7efe206b-df05-48c0-a5a9-2862564f4cf3",
