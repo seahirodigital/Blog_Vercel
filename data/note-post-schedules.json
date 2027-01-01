@@ -5107,7 +5107,7 @@
   },
   {
     "id": "1a126b7c-2da2-4c91-9039-11807a502b80",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sb42983307cd74b9e97987bfe8536b766",
     "title": "Makita HP RDX レビュー比較まとめ",
     "name": "Makita HP RDX レビュー比較まとめ.md",
@@ -5116,10 +5116,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T01:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T01:10:15.591986+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fe89ef7d-1553-46c9-88ee-1f9ff94eca00",
