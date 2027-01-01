@@ -5939,7 +5939,7 @@
   },
   {
     "id": "dac66b40-4fcd-4966-8755-91ba75ad4f1c",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!saad70349ab2a4bcab6e6164fd0e42aac",
     "title": "パナソニック NR-E47BR3L-C レビュー比較まとめ",
     "name": "パナソニック NR-E47BR3L-C レビュー比較まとめ.md",
@@ -5948,10 +5948,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T00:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T23:55:44.382019+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e6a88c98-f5ba-4da5-bf5e-755088d7555e",
