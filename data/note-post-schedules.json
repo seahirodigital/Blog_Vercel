@@ -5373,7 +5373,7 @@
   },
   {
     "id": "4ab59a70-80ae-4dea-8c1b-8b21bc77c587",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd6556c8766d04cedab16b423e1d062dc",
     "title": "Shark EVOPOWER SYSTEM FIT+ コードレス LC150J スティッククリーナー レビュー比較まとめ",
     "name": "Shark EVOPOWER SYSTEM FIT+ コードレス LC150J スティッククリーナー レビュー比較まとめ.md",
@@ -5382,10 +5382,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T07:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T06:55:01.812602+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "972e3cb6-4290-461b-a5c1-8ba173b87b57",
