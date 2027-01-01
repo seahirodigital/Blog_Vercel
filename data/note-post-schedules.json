@@ -5259,7 +5259,7 @@
   },
   {
     "id": "6bea1ccf-d0fb-4502-b54d-759e43d36615",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd5c94a252c2348ae82443786e66c1d74",
     "title": "東芝 石窯ドーム 26L ER-XD70(W) フラットテーブル スチームオーブン・レンジ レビュー比較まとめ",
     "name": "東芝 石窯ドーム 26L ER-XD70(W) フラットテーブル スチームオーブン・レンジ レビュー比較まとめ.md",
@@ -5268,10 +5268,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T04:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T03:55:04.279755+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "66ce0a08-316e-476d-ba01-b28bde182cf3",
