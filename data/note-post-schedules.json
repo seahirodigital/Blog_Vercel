@@ -5487,7 +5487,7 @@
   },
   {
     "id": "8fcfb0f4-d4d2-4d05-8377-11d0f632fa3e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s05e39c0d5e1d424ea72278c932494a17",
     "title": "HSNXPO シャワー後の全身用エアドライヤー レビュー比較まとめ",
     "name": "HSNXPO シャワー後の全身用エアドライヤー レビュー比較まとめ.md",
@@ -5496,10 +5496,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T09:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T09:42:04.374184+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "c56a3240-58f3-4a02-8066-490bd59c3d9e",
