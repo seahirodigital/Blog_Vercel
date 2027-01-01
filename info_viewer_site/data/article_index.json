@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-30T23:23:21.799459+00:00",
+  "generatedAt": "2027-01-01T23:23:01.488699+00:00",
   "articleList": [
+    {
+      "id": "7d2b84ed17bf2a31c0",
+      "url": "/articles/7d2b84ed17bf2a31c0/",
+      "title": "【新年特別企画】投資で成功する人は何が違う？数々のお金持ち、資産家と出会った後田が確信した「成功者の共通点」",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h_kTHpnyc0Q",
+      "thumbnail": "https://i.ytimg.com/vi/h_kTHpnyc0Q/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2027-01-01T23:22:02.953655",
+      "recordedLabel": "2027.01.01 23:22",
+      "timeLabel": "2027.01.01 23:22",
+      "persons": [],
+      "lastModified": "2027-01-01T23:22:08Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se3276d937568438ea0ad23f78dbeb4ce"
+    },
     {
       "id": "609bc68f50ae21aa2d",
       "url": "/articles/609bc68f50ae21aa2d/",
@@ -14469,6 +14488,25 @@
     }
   ],
   "articles": {
+    "7d2b84ed17bf2a31c0": {
+      "id": "7d2b84ed17bf2a31c0",
+      "url": "/articles/7d2b84ed17bf2a31c0/",
+      "title": "【新年特別企画】投資で成功する人は何が違う？数々のお金持ち、資産家と出会った後田が確信した「成功者の共通点」",
+      "channelName": "後田泰孝のマーケット解説",
+      "channelKey": "後田泰孝のマーケット解説",
+      "channelTab": "後田泰孝",
+      "youtubeUrl": "https://www.youtube.com/watch?v=h_kTHpnyc0Q",
+      "thumbnail": "https://i.ytimg.com/vi/h_kTHpnyc0Q/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2027-01-01T23:22:02.953655",
+      "recordedLabel": "2027.01.01 23:22",
+      "timeLabel": "2027.01.01 23:22",
+      "persons": [],
+      "lastModified": "2027-01-01T23:22:08Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!se3276d937568438ea0ad23f78dbeb4ce"
+    },
     "609bc68f50ae21aa2d": {
       "id": "609bc68f50ae21aa2d",
       "url": "/articles/609bc68f50ae21aa2d/",
@@ -28940,7 +28978,7 @@
     {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
-      "latestAt": "2026-12-30T23:22:25.045045"
+      "latestAt": "2027-01-01T23:22:02.953655"
     },
     {
       "name": "げんたろうの投資ch【元機関投資家】",
