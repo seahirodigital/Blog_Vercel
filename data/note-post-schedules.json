@@ -5829,7 +5829,7 @@
   },
   {
     "id": "a4700a97-d428-4433-9666-26a3f67dc600",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sceac9575a73c47c7839b738ac1014e20",
     "title": "日立 シンプルデザイン レビュー比較まとめ",
     "name": "日立 シンプルデザイン レビュー比較まとめ.md",
@@ -5838,10 +5838,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T15:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T14:55:47.735877+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7a01f24f-be44-44ef-a60f-e51ad8567b14",
