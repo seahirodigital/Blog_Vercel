@@ -5620,7 +5620,7 @@
   },
   {
     "id": "e957f135-b091-4e4b-99f5-c0851fce0441",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s1af50031cb5c43df9834441ed916d58b",
     "title": "アイロボット(iRobot) ルンバ j9 ロボット掃除機 レビュー比較まとめ",
     "name": "アイロボット(iRobot) ルンバ j9 ロボット掃除機 レビュー比較まとめ.md",
@@ -5629,10 +5629,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T11:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T11:10:13.413532+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "a0abffd5-3668-4c22-ad4a-591e6583af9b",
