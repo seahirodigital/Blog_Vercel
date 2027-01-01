@@ -5506,7 +5506,7 @@
   },
   {
     "id": "c56a3240-58f3-4a02-8066-490bd59c3d9e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4a6308a22bcb4b0cafd9663de47e88a6",
     "title": "YIEEC コードレス掃除機 レビュー比較まとめ",
     "name": "YIEEC コードレス掃除機 レビュー比較まとめ.md",
@@ -5515,10 +5515,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T09:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T09:43:07.055726+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "07b29433-9f1e-4a8a-8da5-3a2d6caefe9d",
