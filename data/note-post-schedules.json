@@ -5392,7 +5392,7 @@
   },
   {
     "id": "972e3cb6-4290-461b-a5c1-8ba173b87b57",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6e398fcd3f9c41dcbb3e8b2ed9004e48",
     "title": "DH3628DA(XPZ) サイクロン集じんシステム BSL36B18X レビュー比較まとめ",
     "name": "DH3628DA(XPZ) サイクロン集じんシステム BSL36B18X レビュー比較まとめ.md",
@@ -5401,10 +5401,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T07:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T07:10:12.567726+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4d02f597-9b80-426a-8c7f-dff247cb654d",
