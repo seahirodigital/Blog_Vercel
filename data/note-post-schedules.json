@@ -5696,7 +5696,7 @@
   },
   {
     "id": "7bcdf916-0c41-4770-a974-51e35b80c6ca",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sd68c785370ac4affbb248cfb272e645c",
     "title": "Dyson(ダイソン) V8 Cyclone SV55 BK2 レビュー比較まとめ",
     "name": "Dyson(ダイソン) V8 Cyclone SV55 BK2 レビュー比較まとめ.md",
@@ -5705,10 +5705,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T13:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T12:32:36.533643+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "4ae8de41-6984-4d2f-a2d6-7272db8d404d",
