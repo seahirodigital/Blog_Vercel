@@ -5734,7 +5734,7 @@
   },
   {
     "id": "2f9c6f20-3e95-4616-ae43-c5cc9f8a4e7e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s80ca426e2ab74009851fe7da76af4613",
     "title": "ECOVACS N50 OMNI レビュー比較まとめ",
     "name": "ECOVACS N50 OMNI レビュー比較まとめ.md",
@@ -5743,10 +5743,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T13:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T13:10:00.328761+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "64a4270e-4b58-43b2-a652-01aad3d12f3a",
