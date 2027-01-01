@@ -5164,7 +5164,7 @@
   },
   {
     "id": "9cd04f58-c514-4d55-9f22-a4a705a9606a",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se8e281842f3c49f8bdc2b66670758692",
     "title": "Dyson Dyson V12 Detect Slim Absolute コードレススティック掃除機 レビュー比較まとめ",
     "name": "Dyson Dyson V12 Detect Slim Absolute コードレススティック掃除機 レビュー比較まとめ.md",
@@ -5173,10 +5173,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T02:45:00.000Z",
     "createdAt": "2026-12-27T08:27:39.691Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T02:10:03.909818+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "578f95a9-a9e0-4c80-9dd5-7c34273e3bd9",
