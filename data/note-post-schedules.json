@@ -5468,7 +5468,7 @@
   },
   {
     "id": "e1bfea10-139b-4430-9725-8cc1e8681e27",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s076565a39472482ba2d163bc075fb9a8",
     "title": "パナソニック MC-SB60KM-W コードレススティック掃除機 レビュー比較まとめ",
     "name": "パナソニック MC-SB60KM-W コードレススティック掃除機 レビュー比較まとめ.md",
@@ -5477,10 +5477,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T09:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T09:40:01.298654+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8fcfb0f4-d4d2-4d05-8377-11d0f632fa3e",
