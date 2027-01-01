@@ -5658,7 +5658,7 @@
   },
   {
     "id": "d31c91d6-4634-4568-b850-232e73bfe389",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7b65296fa7b94a9ca9bbd336a08ca364",
     "title": "三菱電機 MR-BD46N-H レビュー比較まとめ",
     "name": "三菱電機 MR-BD46N-H レビュー比較まとめ.md",
@@ -5667,10 +5667,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-01T12:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-01T11:55:16.204925+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8ac8b164-07b1-4981-bf8c-db051a85af9a",
