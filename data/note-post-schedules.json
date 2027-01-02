@@ -6110,7 +6110,7 @@
   },
   {
     "id": "e424bec6-fc4e-4b3c-a378-7c642cebd5d2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s7348bec01fca4cf187dcc5522e1d69ab",
     "title": "Shark EVOPOWER SYSTEM iQ+ CS851JMVAE 掃除機 レビュー比較まとめ",
     "name": "Shark EVOPOWER SYSTEM iQ+ CS851JMVAE 掃除機 レビュー比較まとめ.md",
@@ -6119,10 +6119,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T07:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T06:33:14.912838+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "f84663f9-f30f-40f4-9829-1d48007f2816",
