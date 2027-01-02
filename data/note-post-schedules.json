@@ -6053,7 +6053,7 @@
   },
   {
     "id": "33d361d9-51a3-4a40-8a0a-10a44e7f96a4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s9354043e74014193aa7ee3223b91a55b",
     "title": "TWINBIRD(ツインバード) 匠クラフトドライヤー コード長3.0ｍ 風速7段階調節 ヘアケア TB-G009B30",
     "name": "TWINBIRD(ツインバード) 匠クラフトドライヤー コード長3.0ｍ 風速7段階調節 ヘアケア TB-G009B30.md",
@@ -6062,10 +6062,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T04:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T03:25:02.675706+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "2bf8a940-027d-4b51-83cc-e337d2c2f85e",
