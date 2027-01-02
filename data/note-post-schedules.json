@@ -5958,7 +5958,7 @@
   },
   {
     "id": "e6a88c98-f5ba-4da5-bf5e-755088d7555e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s874ec5b5fde44cee9a92104734813239",
     "title": "Generic 5層の高耐久ローリング収納カート - とツール用の多機能折りたたみ式トレイ ヘアドライヤー レビュー比較",
     "name": "Generic 5層の高耐久ローリング収納カート - とツール用の多機能折りたたみ式トレイ ヘアドライヤー レビュー比較.md",
@@ -5967,10 +5967,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T01:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T00:25:03.910207+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "12a109da-53f3-46c7-a893-3bf7ffc05b79",
