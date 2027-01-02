@@ -6072,7 +6072,7 @@
   },
   {
     "id": "2bf8a940-027d-4b51-83cc-e337d2c2f85e",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s6843619ad34c47b9bdfa413fe76e30fb",
     "title": "パナソニック NR-F50EX1-C レビュー比較まとめ",
     "name": "パナソニック NR-F50EX1-C レビュー比較まとめ.md",
@@ -6081,10 +6081,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T04:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T03:55:23.442626+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fa7e3a93-b512-458a-9feb-cd7b8e5be657",
