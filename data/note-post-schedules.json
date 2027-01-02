@@ -6243,7 +6243,7 @@
   },
   {
     "id": "6f7b1d8a-0a4d-4c70-bc0a-a82603ff9bdf",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!see08dfdfdaa34d2b950ea867eae72b0d",
     "title": "パナソニック NR-C33ES1-C レビュー比較まとめ",
     "name": "パナソニック NR-C33ES1-C レビュー比較まとめ.md",
@@ -6252,10 +6252,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T10:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T09:55:01.289083+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "bfd798af-7402-410f-a490-52b44cb4cb15",
