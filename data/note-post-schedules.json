@@ -6205,7 +6205,7 @@
   },
   {
     "id": "12328b95-523f-41ac-9552-ef9dca5c7563",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s03d474c798724665971ee9e92cf25aa6",
     "title": "Lapakey 自動調理器 レビュー比較まとめ",
     "name": "Lapakey 自動調理器 レビュー比較まとめ.md",
@@ -6214,10 +6214,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T09:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T08:55:11.952104+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "80e44a47-5f66-4bc4-8d70-f7c311eb0bde",
