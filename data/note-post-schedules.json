@@ -6262,7 +6262,7 @@
   },
   {
     "id": "bfd798af-7402-410f-a490-52b44cb4cb15",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8f13a8378bfb4613b6ec113c99313772",
     "title": "シャープ SJ-MF43R-H レビュー比較まとめ",
     "name": "シャープ SJ-MF43R-H レビュー比較まとめ.md",
@@ -6271,10 +6271,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T11:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T10:25:25.865606+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "7460b15c-8ef8-442a-9de5-9ec7a6479ce0",
