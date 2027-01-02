@@ -6376,7 +6376,7 @@
   },
   {
     "id": "ca698a9c-f866-4c2f-b323-f38dd7843117",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s277e85d305704eb3ac9ffb7349f4d215",
     "title": "FUNICE レビュー比較まとめ",
     "name": "FUNICE レビュー比較まとめ.md",
@@ -6385,10 +6385,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T14:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T13:25:05.679351+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "318cb740-9051-49c9-8445-2ec4504f79e2",
