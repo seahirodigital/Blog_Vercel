@@ -6338,7 +6338,7 @@
   },
   {
     "id": "0da75f69-0945-451d-bb5e-b2a76564d5cd",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s996755fba7b044d992772b6b2dadfd08",
     "title": "Gwrv オートクッカー 電気調理鍋 レビュー比較まとめ",
     "name": "Gwrv オートクッカー 電気調理鍋 レビュー比較まとめ.md",
@@ -6347,10 +6347,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T13:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T12:25:35.444103+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "8e48c651-74e1-4eb5-a752-31c640db4e62",
