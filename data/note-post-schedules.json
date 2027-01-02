@@ -6319,7 +6319,7 @@
   },
   {
     "id": "ec759124-70ea-4813-af03-4fb3f62ee8f7",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s355dc23e45424ec6ae3606e067953efa",
     "title": "GERRBG スマート 全自動 調理機 無煙調理 ( ) 自動調理鍋 レビュー比較まとめ",
     "name": "GERRBG スマート 全自動 調理機 無煙調理 ( ) 自動調理鍋 レビュー比較まとめ.md",
@@ -6328,10 +6328,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T12:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T11:55:20.069015+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "0da75f69-0945-451d-bb5e-b2a76564d5cd",
