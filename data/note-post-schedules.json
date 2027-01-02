@@ -6281,7 +6281,7 @@
   },
   {
     "id": "7460b15c-8ef8-442a-9de5-9ec7a6479ce0",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s84d8763051d5462e905756d3777dc795",
     "title": "T-Fal ティファール マルチクッカー クックフォーミー 6.0L CY7011JP レビュー比較まとめ",
     "name": "T-Fal ティファール マルチクッカー クックフォーミー 6.0L CY7011JP レビュー比較まとめ.md",
@@ -6290,10 +6290,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T11:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T10:55:50.329529+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "cde27128-1320-45b5-8a0c-3067d002da76",
