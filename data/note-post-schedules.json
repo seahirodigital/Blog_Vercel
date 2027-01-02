@@ -6091,7 +6091,7 @@
   },
   {
     "id": "fa7e3a93-b512-458a-9feb-cd7b8e5be657",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sac2d047278ce46e983d067064b187dcd",
     "title": "dinos(ディノス) AINX スマートオートクッカー WJ0864 調理家電 レビュー比較まとめ",
     "name": "dinos(ディノス) AINX スマートオートクッカー WJ0864 調理家電 レビュー比較まとめ.md",
@@ -6100,10 +6100,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T05:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T04:25:02.434238+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "e424bec6-fc4e-4b3c-a378-7c642cebd5d2",
