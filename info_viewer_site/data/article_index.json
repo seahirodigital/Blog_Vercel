@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2027-01-01T23:23:01.488699+00:00",
+  "generatedAt": "2027-01-02T09:23:06.356524+00:00",
   "articleList": [
+    {
+      "id": "c255961f80139f7653",
+      "url": "/articles/c255961f80139f7653/",
+      "title": "【2027年新NISA】正解はコレ。資産が少ない人ほどやりがちな、もったいない買い方｜成長投資枠の使い方を元機関投資家が資産別に徹底解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=i8YaOfTCJ_E",
+      "thumbnail": "https://i.ytimg.com/vi/i8YaOfTCJ_E/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2027-01-02T09:22:09.276818",
+      "recordedLabel": "2027.01.02 09:22",
+      "timeLabel": "2027.01.02 09:22",
+      "persons": [],
+      "lastModified": "2027-01-02T09:22:12Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s08e3db5a8d8642ccace256663edf8c70"
+    },
     {
       "id": "7d2b84ed17bf2a31c0",
       "url": "/articles/7d2b84ed17bf2a31c0/",
@@ -14488,6 +14507,25 @@
     }
   ],
   "articles": {
+    "c255961f80139f7653": {
+      "id": "c255961f80139f7653",
+      "url": "/articles/c255961f80139f7653/",
+      "title": "【2027年新NISA】正解はコレ。資産が少ない人ほどやりがちな、もったいない買い方｜成長投資枠の使い方を元機関投資家が資産別に徹底解説します",
+      "channelName": "げんたろうの投資ch【元機関投資家】",
+      "channelKey": "げんたろうの投資ch【元機関投資家】",
+      "channelTab": "げんたろ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=i8YaOfTCJ_E",
+      "thumbnail": "https://i.ytimg.com/vi/i8YaOfTCJ_E/hqdefault.jpg",
+      "publishedAt": "",
+      "publishedLabel": "",
+      "duration": "",
+      "recordedAt": "2027-01-02T09:22:09.276818",
+      "recordedLabel": "2027.01.02 09:22",
+      "timeLabel": "2027.01.02 09:22",
+      "persons": [],
+      "lastModified": "2027-01-02T09:22:12Z",
+      "sourceFileId": "FFCC26DEDBBA4E70!s08e3db5a8d8642ccace256663edf8c70"
+    },
     "7d2b84ed17bf2a31c0": {
       "id": "7d2b84ed17bf2a31c0",
       "url": "/articles/7d2b84ed17bf2a31c0/",
@@ -28976,14 +29014,14 @@
   },
   "channels": [
     {
+      "name": "げんたろうの投資ch【元機関投資家】",
+      "tab": "げんたろ",
+      "latestAt": "2027-01-02T09:22:09.276818"
+    },
+    {
       "name": "後田泰孝のマーケット解説",
       "tab": "後田泰孝",
       "latestAt": "2027-01-01T23:22:02.953655"
-    },
-    {
-      "name": "げんたろうの投資ch【元機関投資家】",
-      "tab": "げんたろ",
-      "latestAt": "2026-12-30T09:23:53.984180"
     },
     {
       "name": "イズミダイズム",
