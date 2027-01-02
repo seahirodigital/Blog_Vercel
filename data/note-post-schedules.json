@@ -5996,7 +5996,7 @@
   },
   {
     "id": "1cc56f7e-a105-4ab4-8628-90361d9fe8b4",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!se22dbf3dea8b4eddb66f096f318283fd",
     "title": "アイリスオーヤマ CHEF DRUM DAC-IA2-H 自動調理鍋 自動かくはん式調理機 シェフドラム 電気鍋 揚げ物",
     "name": "アイリスオーヤマ CHEF DRUM DAC-IA2-H 自動調理鍋 自動かくはん式調理機 シェフドラム 電気鍋 揚げ物.md",
@@ -6005,10 +6005,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T02:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T01:55:06.075170+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "29a89989-61bf-4d67-a72b-0bb0c4fa0aeb",
