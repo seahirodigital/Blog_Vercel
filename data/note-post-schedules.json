@@ -6395,7 +6395,7 @@
   },
   {
     "id": "318cb740-9051-49c9-8445-2ec4504f79e2",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s720196f4b1c7474f8a3812b0dcd1a2d7",
     "title": "AoForce オートクッカー 3.5L レビュー比較まとめ",
     "name": "AoForce オートクッカー 3.5L レビュー比較まとめ.md",
@@ -6404,10 +6404,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T14:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T13:55:21.699027+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "9ee093c9-14d3-439d-9dab-e18ef4751e43",
