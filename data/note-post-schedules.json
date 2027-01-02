@@ -6129,7 +6129,7 @@
   },
   {
     "id": "f84663f9-f30f-40f4-9829-1d48007f2816",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sedf651766f914117bc3eca3d6fac4fc5",
     "title": "パナソニック NT-D500-W オーブントースター レビュー比較まとめ",
     "name": "パナソニック NT-D500-W オーブントースター レビュー比較まとめ.md",
@@ -6138,10 +6138,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T07:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T06:55:34.937963+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "6eed37f7-ef4d-478d-bb40-66ef58fcabf4",
