@@ -6300,7 +6300,7 @@
   },
   {
     "id": "cde27128-1320-45b5-8a0c-3067d002da76",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!sc5c43774b6b343c6bcc7b438421d522a",
     "title": "Dyson(ダイソン) Dyson Airstrait™ (HT01 KP) ストレイトナー レビュー比較まとめ",
     "name": "Dyson(ダイソン) Dyson Airstrait™ (HT01 KP) ストレイトナー レビュー比較まとめ.md",
@@ -6309,10 +6309,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T12:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T11:25:05.104255+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-monitor",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "ec759124-70ea-4813-af03-4fb3f62ee8f7",
