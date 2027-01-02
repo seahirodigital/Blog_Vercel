@@ -6186,7 +6186,7 @@
   },
   {
     "id": "fb9fee5e-91eb-4dcd-a3a5-daa2761d6b2b",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s8bdcb38151014783957f4c683293e31b",
     "title": "orage RR35 コードレス掃除機 レビュー比較まとめ",
     "name": "orage RR35 コードレス掃除機 レビュー比較まとめ.md",
@@ -6195,10 +6195,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T09:00:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T08:25:49.181230+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "12328b95-523f-41ac-9552-ef9dca5c7563",
