@@ -6167,7 +6167,7 @@
   },
   {
     "id": "7f54ad58-85ba-4d8a-ac2b-bcb64952d137",
-    "status": "scheduled",
+    "status": "queued",
     "fileId": "FFCC26DEDBBA4E70!s4097abbb74894b8eb85a828c057ddc07",
     "title": "パナソニック NR-F55HY3-N レビュー比較まとめ",
     "name": "パナソニック NR-F55HY3-N レビュー比較まとめ.md",
@@ -6176,10 +6176,13 @@
     "noTopImage": false,
     "publishAt": "2027-01-02T08:30:00.000Z",
     "createdAt": "2026-12-28T05:19:50.311Z",
-    "queuedAt": "",
+    "queuedAt": "2027-01-02T07:55:24.018912+00:00",
     "publishedAt": "",
     "publishedUrl": "",
-    "error": ""
+    "error": "",
+    "queuedBy": "github-reservation-watchdog",
+    "dispatchAttempts": 1,
+    "autoRetryCount": 0
   },
   {
     "id": "fb9fee5e-91eb-4dcd-a3a5-daa2761d6b2b",
